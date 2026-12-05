@@ -6,14 +6,10 @@ node_modules/
 out/
 __pycache__/
 
-video-mockups/screens/
-video-mockups/phones/
-video-mockups/scenes/
-video-mockups/storyboard/img/
-video-mockups/remotion/characters/*/svg/
 video-mockups/remotion/footage/.*/
-video-mockups/remotion/project/public/
-video-mockups/remotion/ui/*.png
+video-mockups/remotion/project/public/chi-lin/
+video-mockups/remotion/project/public/chi-venue/
+video-mockups/remotion/project/public/fonts/
 video-mockups/src/*.woff2
 
 *.mp4

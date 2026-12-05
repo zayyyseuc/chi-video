@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="chi03-title">
+<title id="chi03-title">Step-free elevator corridor</title>
+<defs><pattern id="chi03-grain" width="34" height="34" patternUnits="userSpaceOnUse"><rect width="34" height="34" fill="#181818"/><path d="M19.36,33.26l0.30,-.18l-.07,0.30zM12.34,7.95l0.59,-.18l-.07,0.59zM13.68,24.15l0.66,-.18l-.07,0.66zM19.02,9.26l0.34,-.18l-.07,0.34zM11.38,10.65l0.69,-.18l-.07,0.69zM11.53,31.92l0.56,-.18l-.07,0.56zM33.62,12.85l0.53,-.18l-.07,0.53zM33.50,0.21l0.43,-.18l-.07,0.43zM16.89,0.87l0.65,-.18l-.07,0.65zM6.46,16.10l0.70,-.18l-.07,0.70zM19.44,19.00l0.55,-.18l-.07,0.55zM3.22,21.51l0.36,-.18l-.07,0.36zM5.62,28.57l0.23,-.18l-.07,0.23zM19.40,9.89l0.64,-.18l-.07,0.64zM22.42,6.11l0.32,-.18l-.07,0.32zM7.37,20.25l0.55,-.18l-.07,0.55zM9.41,27.16l0.62,-.18l-.07,0.62zM22.51,30.48l0.51,-.18l-.07,0.51zM18.96,1.74l0.71,-.18l-.07,0.71zM25.07,8.33l0.62,-.18l-.07,0.62zM11.39,2.00l0.48,-.18l-.07,0.48zM31.81,14.70l0.27,-.18l-.07,0.27zM7.37,33.35l0.28,-.18l-.07,0.28zM24.59,8.79l0.54,-.18l-.07,0.54zM15.41,21.78l0.26,-.18l-.07,0.26zM28.27,33.68l0.70,-.18l-.07,0.70zM33.29,23.47l0.27,-.18l-.07,0.27zM2.70,12.17l0.17,-.18l-.07,0.17zM11.29,30.99l0.32,-.18l-.07,0.32zM1.15,30.22l0.62,-.18l-.07,0.62zM1.44,32.49l0.51,-.18l-.07,0.51zM12.64,14.67l0.31,-.18l-.07,0.31zM22.44,3.42l0.13,-.18l-.07,0.13zM25.86,16.70l0.56,-.18l-.07,0.56zM16.74,23.02l0.63,-.18l-.07,0.63zM9.70,30.11l0.46,-.18l-.07,0.46zM27.03,30.10l0.48,-.18l-.07,0.48zM32.50,23.89l0.49,-.18l-.07,0.49zM2.97,22.54l0.35,-.18l-.07,0.35zM31.91,20.32l0.56,-.18l-.07,0.56zM7.83,14.62l0.37,-.18l-.07,0.37zM21.23,5.50l0.65,-.18l-.07,0.65zM12.96,16.97l0.69,-.18l-.07,0.69zM16.62,5.70l0.37,-.18l-.07,0.37zM17.37,18.23l0.43,-.18l-.07,0.43zM25.79,15.11l0.17,-.18l-.07,0.17zM21.43,27.97l0.35,-.18l-.07,0.35zM13.37,30.54l0.49,-.18l-.07,0.49zM2.09,11.59l0.69,-.18l-.07,0.69zM4.13,12.77l0.59,-.18l-.07,0.59zM15.51,21.33l0.23,-.18l-.07,0.23zM11.45,4.43l0.14,-.18l-.07,0.14zM16.83,8.40l0.45,-.18l-.07,0.45zM1.52,20.79l0.42,-.18l-.07,0.42zM15.85,25.49l0.39,-.18l-.07,0.39zM28.34,26.55l0.14,-.18l-.07,0.14zM32.06,4.14l0.70,-.18l-.07,0.70zM25.32,20.09l0.60,-.18l-.07,0.60zM10.19,24.63l0.64,-.18l-.07,0.64zM18.67,25.82l0.55,-.18l-.07,0.55zM10.60,14.11l0.47,-.18l-.07,0.47zM30.76,3.82l0.29,-.18l-.07,0.29zM14.85,2.53l0.36,-.18l-.07,0.36zM21.55,19.73l0.41,-.18l-.07,0.41zM32.63,4.62l0.55,-.18l-.07,0.55zM26.17,8.23l0.23,-.18l-.07,0.23zM14.32,12.33l0.27,-.18l-.07,0.27zM32.56,5.34l0.16,-.18l-.07,0.16zM2.10,3.30l0.26,-.18l-.07,0.26zM4.76,30.97l0.33,-.18l-.07,0.33zM14.28,0.57l0.34,-.18l-.07,0.34zM24.74,3.61l0.70,-.18l-.07,0.70zM5.79,14.63l0.14,-.18l-.07,0.14zM0.31,26.39l0.54,-.18l-.07,0.54zM20.36,6.43l0.63,-.18l-.07,0.63zM25.29,0.80l0.12,-.18l-.07,0.12zM20.89,11.80l0.49,-.18l-.07,0.49zM21.10,21.93l0.40,-.18l-.07,0.40zM14.27,26.91l0.14,-.18l-.07,0.14zM6.29,30.50l0.41,-.18l-.07,0.41zM14.24,6.91l0.68,-.18l-.07,0.68zM2.93,17.90l0.41,-.18l-.07,0.41zM22.01,18.25l0.15,-.18l-.07,0.15zM19.13,4.75l0.33,-.18l-.07,0.33zM5.92,15.09l0.40,-.18l-.07,0.40zM12.17,30.62l0.33,-.18l-.07,0.33zM8.81,20.32l0.65,-.18l-.07,0.65zM19.69,24.12l0.66,-.18l-.07,0.66zM13.37,25.60l0.14,-.18l-.07,0.14zM32.99,7.53l0.35,-.18l-.07,0.35zM8.83,20.61l0.36,-.18l-.07,0.36zM2.65,29.91l0.48,-.18l-.07,0.48zM11.75,3.92l0.38,-.18l-.07,0.38zM22.90,3.04l0.43,-.18l-.07,0.43zM22.75,30.66l0.19,-.18l-.07,0.19zM0.50,12.15l0.52,-.18l-.07,0.52zM14.63,8.12l0.57,-.18l-.07,0.57zM8.38,13.09l0.14,-.18l-.07,0.14zM2.13,20.64l0.71,-.18l-.07,0.71zM18.79,9.60l0.17,-.18l-.07,0.17zM29.00,9.77l0.57,-.18l-.07,0.57zM12.96,21.74l0.35,-.18l-.07,0.35zM13.73,10.85l0.33,-.18l-.07,0.33zM26.16,6.98l0.38,-.18l-.07,0.38zM14.80,13.68l0.66,-.18l-.07,0.66zM32.17,24.66l0.20,-.18l-.07,0.20zM23.76,16.86l0.39,-.18l-.07,0.39zM2.85,22.77l0.30,-.18l-.07,0.30zM14.97,3.53l0.16,-.18l-.07,0.16zM25.43,14.29l0.67,-.18l-.07,0.67zM16.86,28.02l0.21,-.18l-.07,0.21zM28.06,24.40l0.37,-.18l-.07,0.37zM7.13,23.88l0.71,-.18l-.07,0.71zM32.65,24.43l0.28,-.18l-.07,0.28zM24.77,6.33l0.39,-.18l-.07,0.39zM14.53,24.04l0.49,-.18l-.07,0.49zM5.39,13.38l0.70,-.18l-.07,0.70zM17.80,9.65l0.59,-.18l-.07,0.59zM21.36,4.09l0.37,-.18l-.07,0.37zM26.95,29.78l0.58,-.18l-.07,0.58zM15.95,3.45l0.68,-.18l-.07,0.68zM16.23,4.11l0.31,-.18l-.07,0.31zM15.88,13.79l0.71,-.18l-.07,0.71zM17.09,21.68l0.23,-.18l-.07,0.23zM18.74,25.78l0.30,-.18l-.07,0.30zM22.69,6.54l0.19,-.18l-.07,0.19zM32.16,21.77l0.65,-.18l-.07,0.65zM22.04,32.66l0.54,-.18l-.07,0.54zM6.72,9.21l0.68,-.18l-.07,0.68zM15.95,27.06l0.27,-.18l-.07,0.27zM6.05,30.39l0.60,-.18l-.07,0.60zM32.08,14.91l0.49,-.18l-.07,0.49zM1.56,27.67l0.54,-.18l-.07,0.54zM28.01,6.84l0.41,-.18l-.07,0.41zM24.74,12.07l0.45,-.18l-.07,0.45zM15.03,22.72l0.17,-.18l-.07,0.17zM20.23,15.64l0.23,-.18l-.07,0.23zM32.16,11.23l0.37,-.18l-.07,0.37zM27.83,20.43l0.42,-.18l-.07,0.42zM22.69,32.30l0.29,-.18l-.07,0.29zM1.81,21.87l0.35,-.18l-.07,0.35zM11.33,32.54l0.64,-.18l-.07,0.64zM22.45,4.53l0.50,-.18l-.07,0.50zM3.51,1.68l0.22,-.18l-.07,0.22zM10.09,18.50l0.64,-.18l-.07,0.64z" fill="#fff" opacity=".48"/></pattern></defs>
+<g id="chi03-corridor-lines" data-layer="corridor-lines" aria-label="Corridor and floor">
+<path d="M83,564 Q232,559 353,561 M865,561 L1194,562" fill="none" stroke="#181818" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M421,570 L382,618 M780,569 L817,612" fill="none" stroke="#181818" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M124,606 Q218.5,603.3 313,606" fill="none" stroke="#181818" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M290,261 L328,262 M906,260 L1147,260" fill="none" stroke="#181818" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="chi03-elevator-frame" data-layer="elevator-frame" data-pivot-x="623" data-pivot-y="562" aria-label="Elevator jamb and lintel">
+<path d="M354,559 L353,233 Q352,199 376,197 Q623,192 852,198 Q874,199 874,221 L875,560Z" fill="#fff" stroke="#181818" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M389,559 L388,233 Q389,223 401,223 L828,224 Q838,224 838,236 L839,558Z" fill="url(#chi03-grain)" stroke="#181818" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M366,543 L366,238 M861,237 L861,542" fill="none" stroke="#181818" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="chi03-elevator-cabin" data-layer="elevator-cabin" data-pivot-x="617" data-pivot-y="561" aria-label="Cabin behind sliding doors">
+<path d="M399,554 L400,234 L826,235 L827,554Z" fill="#fff" stroke="#181818" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M434,245 L465,297 L465,500 L432,547 M791,246 L764,297 L764,501 L792,548 M470,299 L758,300 M471,499 L759,500" fill="none" stroke="#181818" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M472,404 Q619,406 757,404" fill="none" stroke="#181818" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M474,419 Q621,421 755,419" fill="none" stroke="#181818" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<defs><clipPath id="chi03-opening"><path d="M396,231 L831,231 L831,557 L396,557Z"/></clipPath></defs>
+<g id="chi03-sliding-doors" data-layer="sliding-doors" data-pivot-x="614" data-pivot-y="398" clip-path="url(#chi03-opening)" aria-label="Sliding doors with opening mask">
+<g id="chi03-door-left" data-layer="door-left" data-pivot-x="505" data-pivot-y="397" aria-label="Left sliding door">
+<path d="M398,233 L613,233 L613,555 L398,555Z" fill="#fff" stroke="#181818" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M420,251 L420,535 M469,320 Q487,303 504,292 M468,343 L521,296" fill="none" stroke="#181818" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="chi03-door-right" data-layer="door-right" data-pivot-x="720" data-pivot-y="397" aria-label="Right sliding door">
+<path d="M614,234 L827,234 L829,555 L615,555Z" fill="#fff" stroke="#181818" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M805,255 L806,538 M703,358 Q733,331 762,305" fill="none" stroke="#181818" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<g id="chi03-threshold" data-layer="threshold" aria-label="Threshold and door tracks">
+<path d="M351,557 L875,557 L893,569 Q622,576 336,569Z" fill="#fff" stroke="#181818" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M375,566 Q627,568 855,566" fill="none" stroke="#181818" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="chi03-level-indicator" data-layer="level-indicator" data-pivot-x="614" data-pivot-y="162" aria-label="Floor indicator">
+<rect x="549" y="136" width="130" height="48" rx="10" fill="url(#chi03-grain)" stroke="#181818" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="614" y="167" font-size="21" fill="#fff" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="middle" letter-spacing="2">M2</text>
+<path d="M563,155 l5,-5 l5,5 M656,157 l5,5 l5,-5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="chi03-call-button-panel" data-layer="call-button-panel" data-pivot-x="929" data-pivot-y="388" aria-label="Call button panel">
+<rect x="904" y="336" width="49" height="101" rx="10" fill="#fff" stroke="#181818" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+<g id="chi03-call-up" data-layer="call-up" data-pivot-x="928" data-pivot-y="363" aria-label="Up button">
+<circle cx="928" cy="361" r="13" fill="#fff" stroke="#181818" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(928 361) rotate(-90) scale(0.54)"><path d="M-13,0 C-5,-.4 6,.7 13,0 M5,-8 L13,0 L5,8" fill="none" stroke="#181818" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+<g id="chi03-call-down" data-layer="call-down" data-pivot-x="928" data-pivot-y="411" aria-label="Down button">
+<circle cx="928" cy="412" r="13" fill="#fff" stroke="#181818" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(928 412) rotate(90) scale(0.54)"><path d="M-13,0 C-5,-.4 6,.7 13,0 M5,-8 L13,0 L5,8" fill="none" stroke="#181818" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+</g>
+<g id="chi03-step-free-sign" data-layer="step-free-sign" data-pivot-x="1081" data-pivot-y="326" aria-label="Step-free wayfinding sign">
+<rect x="990" y="287" width="183" height="76" rx="12" fill="#fff" stroke="#181818" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(1018 326) rotate(180) scale(0.95)"><path d="M-13,0 C-5,-.4 6,.7 13,0 M5,-8 L13,0 L5,8" fill="none" stroke="#181818" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1040" y="332" font-size="17" fill="#181818" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="start" letter-spacing="1">STEP-FREE</text>
+</g>
+<g id="chi03-route-line" data-layer="route-line" data-pivot-x="266" data-pivot-y="610" aria-label="Dotted route cue">
+<path d="M144,624 C247,626 272,605 320,596 Q355,590 391,585" fill="none" stroke="#181818" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 12"/>
+<path d="M381,580 L391,585 L383,594" fill="none" stroke="#181818" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

@@ -23,20 +23,22 @@ npm --prefix video-mockups/remotion/record run record -- playful dDisplay
 
 ## 素材与输出
 
-以下路径相对于 `video-mockups/`。人物和会场 SVG 从小组共享的原素材包导入，复用已剪好的版本时也从小组素材包取对应的录屏和音轨。
+图片随仓库提供。Lin 和会场目录里的 SVG 与图层清单是制作时使用的原文件。复用已剪好的版本时，从小组素材包取对应的录屏和音轨。
 
-| 素材 | 本机路径 |
+| 素材 | 路径 |
 | --- | --- |
-| Lin 的 16 个分层 SVG | `remotion/characters/lin/svg/` |
-| 会场的 8 个 SVG | `remotion/characters/venue/svg/` |
-| Geist 和 Geist Mono 可变字体 | `src/Geist-Variable.woff2`、`src/GeistMono-Variable.woff2`。可从 [Geist 字体发布页](https://github.com/vercel/geist-font/releases)获取并按此命名 |
-| 网页操作录屏和事件日志 | `remotion/footage/<clip>.mp4` 与 `remotion/footage/<clip>.json` |
-| 早期故事板缩略图和网页截图 | `storyboard/img/`、`screens/`。HTML 故事板可在本机浏览器打开 |
+| Lin 的 16 个分层场景 | [SVG 与图层清单](../video-mockups/remotion/characters/lin/) |
+| 参会者插画三组 | [分层 SVG 与 PNG](../video-mockups/remotion/characters/people/) |
+| 会场的 8 个分层场景 | [SVG 与图层清单](../video-mockups/remotion/characters/venue/) · [会场总览](../video-mockups/storyboard/venue-contact-sheet.jpg) |
+| UI 截图和元素坐标 | [制作静帧和坐标](../video-mockups/remotion/ui/) · [早期网页截图](../video-mockups/screens/) |
+| 样机与故事板 | [透明手机样机](../video-mockups/phones/) · [章节标题卡](../video-mockups/scenes/) · [故事板缩略图](../video-mockups/storyboard/img/) · [渲染预览帧](../video-mockups/storyboard/previews/) |
+| Geist 和 Geist Mono 可变字体 | `video-mockups/src/Geist-Variable.woff2`、`video-mockups/src/GeistMono-Variable.woff2`。可从 [Geist 字体发布页](https://github.com/vercel/geist-font/releases)获取并按此命名 |
+| 网页操作录屏和事件日志 | `video-mockups/remotion/footage/` 下同名的 MP4 和 JSON |
 | 导出视频 | 各 Remotion 工程的 `out/` |
 
 ## 2. 预览与渲染样片
 
-**动效样片。** 准备 `playful`、`dDisplay` 两组录屏和日志以及上表的两套 SVG、Geist 字体。Studio 启动脚本会把素材复制到动效工程。
+**动效样片。** 准备 `playful`、`dDisplay` 两组录屏和日志，以及 Geist 字体。Studio 启动脚本会把这些文件和仓库提供的 SVG 复制到动效工程。
 
 ```bash
 cd video-mockups/remotion/fx-demo
@@ -52,12 +54,18 @@ npx remotion render RefinedS08 out/chi-for-all-s08-refined-11s-helvetica.mp4
 npx remotion render DemoS16 out/demo-s16-desktop.mp4
 ```
 
-**开场工程。** 从仓库根目录进入 `video-mockups/remotion/project`，执行 `npm ci`。在此工程的 `public/` 下准备以下文件。若已有小组共享的 `project/public/`，可直接使用该目录中的对应文件。
+**开场工程。** 从仓库根目录进入 `video-mockups/remotion/project`，执行 `npm ci`。以下命令在工程目录运行，把仓库里的人物和会场源文件以及本机已准备好的字体、录屏复制到预览目录。
 
-- `chi-lin/svg/`、`chi-lin/layer-manifest.json` 接收人物包。
-- `chi-venue/svg/` 接收会场包。
-- `fonts/` 接收两个 WOFF2 文件。
-- `footage/` 接收 `playful.mp4`、`program.mp4`，以及 `program-first.jpg`、`program-after-scroll.jpg`、`dProgram-first.jpg`。三张静帧可从 `program` 和 `dProgram` 录屏的开头及 `program` 滚动结束后用 FFmpeg 提取。
+```bash
+mkdir -p public/chi-lin/svg public/chi-venue/svg public/fonts public/footage
+cp ../characters/lin/svg/*.svg public/chi-lin/svg/
+cp ../characters/lin/layer-manifest.json public/chi-lin/
+cp ../characters/venue/svg/*.svg public/chi-venue/svg/
+cp ../../src/Geist-Variable.woff2 ../../src/GeistMono-Variable.woff2 public/fonts/
+cp ../footage/playful.mp4 ../footage/program.mp4 public/footage/
+```
+
+仓库已提供 [三张产品登场静帧](../video-mockups/remotion/project/public/footage/)。界面更新后，可从 `program` 和 `dProgram` 录屏的开头及 `program` 滚动结束后用 FFmpeg 重新提取。
 
 在工程目录运行 `npm run studio`。现有合成可用下列命令输出。
 
@@ -86,4 +94,4 @@ npm install --no-save --no-package-lock puppeteer-core@26.0.0
 node remotion/ui/states.mjs
 ```
 
-截图脚本把 UI 静帧和坐标写入 `remotion/ui/`。早期样机另用 `screens/` 下的对应截图和 `src/` 下的字体。备好文件并创建 `phones/` 与 `scenes/` 后，从 `video-mockups/` 运行 `node src/build.mjs`。
+截图脚本把 UI 静帧和坐标写入 `remotion/ui/`。重做早期样机时，在 `src/` 放好字体，从 `video-mockups/` 运行 `node src/build.mjs`，使用仓库已有的 `screens/` 截图生成两套样机图片。
