@@ -10,9 +10,9 @@
 | 录音和中英文字幕 | [录音稿](video-mockups/SUBTITLES.md) · [英文 SRT](video-mockups/captions_en.srt) · [中文 SRT](video-mockups/captions_zh.srt) |
 | 查影片参考、连接 Figma | [MCP 接入与检查](docs/mcp.md) · [Codex 配置样例](config/codex-mcp.example.toml) |
 | 重录网页、预览样片 | [制作工具与命令](docs/workflow.md) · [录屏说明](video-mockups/remotion/record/README.md) |
-| 找人物、会场和图片素材 | [Lin 分层 SVG](video-mockups/remotion/characters/lin/) · [参会者素材](video-mockups/remotion/characters/people/) · [会场 SVG](video-mockups/remotion/characters/venue/) · [全部素材路径](docs/workflow.md#素材与输出) |
+| 找人物、会场和图片素材 | [Lin 分层 SVG](video-mockups/remotion/characters/lin/) · [参会者素材](video-mockups/remotion/characters/people/) · [淡灰线稿人群](video-mockups/remotion/characters/people/crowd/) · [原始参考图](video-mockups/remotion/characters/people/references/) · [会场 SVG](video-mockups/remotion/characters/venue/) · [全部素材路径](docs/workflow.md#素材与输出) |
 
-当前代码可预览开场、S08 冲突提醒和 S16 显示设置。三分钟完整合成还待制作。克隆仓库即可取得插画、截图和样机。录屏、字体和音频按[制作流程](docs/workflow.md)在本机准备。
+主 Remotion 工程包含从开场到结尾的分段合成和备用版本。克隆仓库后，按[制作流程](docs/workflow.md#2-预览与渲染片段)安装依赖即可逐段渲染。三分钟成片的拼接、全片音轨和字幕封装仍需在剪辑时完成。
 
 ## 小组协作
 

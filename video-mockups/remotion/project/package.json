@@ -2,7 +2,10 @@
   "name": "chi-for-all-video",
   "private": true,
   "scripts": {
+    "assets": "node scripts/sync-assets.mjs",
+    "prestudio": "npm run assets",
     "studio": "remotion studio",
+    "prerender": "npm run assets",
     "render": "remotion render"
   },
   "dependencies": {

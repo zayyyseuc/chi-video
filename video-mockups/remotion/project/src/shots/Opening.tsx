@@ -25,7 +25,7 @@ const SCENE = '01-arrival';
 const STAIRS = 43, NOISE = 63, TINY_TEXT = 81;
 const BADGE_CENTER = { x: 1554, y: 270 };
 const FOLD_POINT = { x: 1056, y: 530 };
-const READER_AT = S3 + 38;
+const WHITEOUT = S3 + 77;
 const CAM: CamKey[] = [
   { f: 0, x: 724, y: 535, z: 1.02 },
   { f: 35, x: 950, y: 534, z: 1.05, ease: EASE.arrive },
@@ -38,12 +38,7 @@ const CAM: CamKey[] = [
   { f: 287, x: 1056, y: 543, z: 1.27 },
   { f: 299, x: 1056, y: 543, z: 1.27 },
   { f: 315, x: 1056, y: 535, z: 1.31 },
-  { f: 342, x: 1058, y: 526, z: 1.22 },
-  { f: 374, x: 980, y: 521, z: 1.04 },
-  { f: 428, x: 1006, y: 511, z: 1.08 },
-  { f: 482, x: 1033, y: 509, z: 1.09 },
-  { f: 548, x: 960, y: 537, z: 1 },
-  { f: 629, x: 960, y: 537, z: 1 },
+  { f: 355, x: 1056, y: 530, z: 1.32 },
 ];
 
 const SLIDE = Easing.bezier(0.39, 0.14, 0.3, 1);
@@ -52,10 +47,10 @@ const cutout = (f: number) => addBody({ x: tween(f, 3, 47, -1530, 0, SLIDE) });
 export const Opening: React.FC = () => {
   const f = useCurrentFrame();
   const v1 = S01.venue as VenueSpec, v2 = S02.venue as VenueSpec;
-  const dim = tween(f, S2, S2 + 30, v1.dim, v2.dim) + tween(f, S3 + 35, S3 + 76, 0, 0.17)
-    - tween(f, S04.from_frame + 5, S04.from_frame + 51, 0, 0.33);
+  const dim = tween(f, S2, S2 + 30, v1.dim, v2.dim);
   const pan = tween(f, 0, 99, -46, 0);
-  const hideBase = ['stage-ground', 'effects', ...S01.venue.lin_hide_extra];
+  const hideBase = ['stage-ground', 'effects', ...(S01.venue?.lin_hide_extra ?? [])];
+  if (f >= WHITEOUT) return <ProductReveal introAt={S04.from_frame} />;
   return (
     <Paper>
       <BoilDefs />
@@ -66,17 +61,16 @@ export const Opening: React.FC = () => {
             if (g) {
               const k = sp(fr, 42, true);
               g.setAttribute('transform', `translate(0 ${(1 - k) * -145})`);
-              g.style.opacity = String(Math.min(1, k * 2) * (1 - 0.88 * prog(fr, S04.from_frame + 1, S04.from_frame + 29)));
+              g.style.opacity = String(Math.min(1, k * 2));
             }
           }} />
-        {f < READER_AT && <AbsoluteFill style={{ filter: 'drop-shadow(4px 3px 1px rgba(17,17,17,0.16))' }}>
+        <AbsoluteFill style={{ filter: 'drop-shadow(4px 3px 1px rgba(17,17,17,0.16))' }}>
           <LinScene scene={SCENE} box={BOX} hide={hideBase} body={cutout} breathe={false} />
-        </AbsoluteFill>}
-        {f >= READER_AT && <ProductReveal introAt={S04.from_frame} />}
+        </AbsoluteFill>
         <StressMarks x={975} y={300} at={S2 + 102} out={S3 + 9} />
 
         <Sequence from={S2} durationInFrames={S02.duration_frames + 35} name="S02 windows and S03 fold"><Windows /></Sequence>
-        {f >= S3 + 19 && f < S3 + 74 && <PaperBall frame={f - S3} />}
+        {f >= S3 + 19 && <PaperBall frame={f - S3} />}
         <Sequence durationInFrames={S2 + 16} name="S01 badge"><Badge /></Sequence>
       </Camera>
     </Paper>
@@ -154,10 +148,11 @@ const Windows: React.FC = () => {
   );
 };
 
+const ballOutline: [number, number][] = [[11, 54], [24, 25], [41, 22], [54, 6], [76, 14], [98, 8], [120, 28],
+  [142, 33], [151, 59], [139, 76], [142, 94], [119, 110], [104, 128], [74, 124], [49, 132],
+  [26, 114], [27, 97], [9, 81]];
 const crumpledPaper = [
-  R.polygon([[11, 54], [24, 25], [41, 22], [54, 6], [76, 14], [98, 8], [120, 28],
-    [142, 33], [151, 59], [139, 76], [142, 94], [119, 110], [104, 128], [74, 124], [49, 132],
-    [26, 114], [27, 97], [9, 81]], 711, { fill: '#fff', fillStyle: 'solid' }),
+  R.polygon(ballOutline, 711),
   R.linearPath([[28, 30], [45, 54], [40, 78], [65, 94], [50, 117]], 712, { strokeWidth: 2.3 }),
   R.linearPath([[58, 17], [74, 45], [94, 38], [116, 50], [135, 46]], 713, { strokeWidth: 2.1 }),
   R.linearPath([[96, 17], [94, 38], [84, 64], [106, 83], [101, 108]], 714, { strokeWidth: 2.3 }),
@@ -167,14 +162,16 @@ const crumpledPaper = [
 
 const PaperBall = ({ frame }: { frame: number }) => {
   const hatch = prog(frame, 19, 33, EASE.arrive);
-  const release = prog(frame, 34, 70, Easing.bezier(0.37, 0.11, 0.57, 1));
+  const expand = prog(frame, 32, 76, Easing.bezier(0.42, 0.06, 0.36, 1));
+  const scale = hatch * Math.exp(Math.log(36) * expand);
   const squeeze = Math.sin(Math.PI * prog(frame, 26, 42));
-  const center = arc(FOLD_POINT, { x: 2280, y: 240 }, -355, release);
+  const ink = 1 - prog(frame, 48, 68);
   return (
-    <svg width={160} height={140} style={{ position: 'absolute', left: center.x - 80, top: center.y - 70,
-      transform: `rotate(${-11 + release * 370}deg) scale(${hatch * (1 + 0.14 * squeeze)}, ${hatch * (1 - 0.2 * squeeze)})`,
-      opacity: Math.min(1, 5 * hatch), overflow: 'visible', filter: 'drop-shadow(5px 7px 5px #1113)' }}>
-      <g filter="url(#boil)"><RoughShapes shapes={crumpledPaper} p={1} /></g>
+    <svg width={160} height={140} style={{ position: 'absolute', left: FOLD_POINT.x - 80, top: FOLD_POINT.y - 70,
+      transform: `rotate(${-11 + expand * 11}deg) scale(${scale * (1 + 0.14 * squeeze)}, ${scale * (1 - 0.2 * squeeze)})`,
+      opacity: Math.min(1, 5 * hatch), overflow: 'visible' }}>
+      <polygon points={ballOutline.map(([x, y]) => `${x},${y}`).join(' ')} fill="#fff" />
+      <g opacity={ink} filter="url(#boil)"><RoughShapes shapes={crumpledPaper} p={1} /></g>
     </svg>
   );
 };

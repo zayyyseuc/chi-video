@@ -136,20 +136,22 @@
    "voiceover": "",
    "on_screen_text": "",
    "beats": [
-    "0–30 fold the overlapping windows into one paper ball",
-    "30–90 clear the stage and reveal Lin holding the phone"
+    "0–32 fold the overlapping windows into one crumpled paper ball",
+    "32–77 expand the paper toward camera as the ink creases fade",
+    "77–90 hold the white frame"
    ],
-   "lin_scene": "01-arrival → 14-save-researcher",
+   "lin_scene": "01-arrival",
    "lin_hidden_at_start": [
-    "bookmark-emphasis",
-    "effects"
+    "stage-ground",
+    "effects",
+    "props"
    ],
    "footage": [],
    "venue": {
     "venue": "01-arrival-lobby",
     "off": -40,
     "floor": 577,
-    "dim": 1,
+    "dim": 0.55,
     "mask": null,
     "venue_hide": [],
     "lin_hide_extra": []
@@ -172,34 +174,25 @@
    "duration_frames": 240,
    "start": "0:13",
    "end": "0:21",
-   "layout": "A",
+   "layout": "dual-device",
    "ui_states": [
     "program"
    ],
    "voiceover": "CHI for All is a conference companion. Your access needs shape what you see.",
    "on_screen_text": "CHI for All",
    "beats": [
-    "0–120 grow the phone from Lin’s hand and reveal the title",
-    "120–240 reveal the desktop view alongside it"
+    "1–58 gently reveal centered CHI for All in Helvetica Regular on white",
+    "58–112 peel the paper from top to bottom",
+    "79–133 slide the rounded desktop frame in from the right; 82–122 raise mobile on the left",
+    "82–240 play the mobile Program recording from the real scroll onset as the phone appears"
    ],
-   "lin_scene": "14-save-researcher",
-   "lin_hidden_at_start": [
-    "bookmark-emphasis",
-    "effects"
-   ],
+   "lin_scene": null,
+   "lin_hidden_at_start": [],
    "footage": [
     "program",
     "dProgram"
    ],
-   "venue": {
-    "venue": "01-arrival-lobby",
-    "off": 0,
-    "floor": 577,
-    "dim": 1,
-    "mask": "A",
-    "venue_hide": [],
-    "lin_hide_extra": []
-   },
+   "venue": null,
    "device": "both",
    "caption_cues": [
     {
@@ -233,7 +226,7 @@
     "welcomeNeeds3"
    ],
    "voiceover": "Lin is a PhD student at her first CHI. During setup, she chooses step-free routes, quieter spaces, and captions. Sharing these needs is optional.",
-   "on_screen_text": "Access needs are optional",
+   "on_screen_text": "",
    "beats": [
     "0–120 cut across the name, role, and interest screens",
     "120–390 show the three real taps and hold on optionalLine",

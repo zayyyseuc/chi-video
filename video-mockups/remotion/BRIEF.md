@@ -3,7 +3,7 @@
 - 成片：1920×1080，30 fps，**3:00 = 5400 帧**
 - 主角：**Lin**，第一次来 CHI 的博士生。她的三项需求：**避开楼梯（无障碍路线）、低感官刺激、字幕**。素材见 `characters/lin/`（16 个分层场景 SVG + `layer-manifest.json`）。
 - 结构参考 Notion《What is Notion Projects?》：Hook → Problem → Product intro → 功能 → 收尾口号 → CTA。节奏放慢：每次 UI 变化后至少停 1 秒。
-- 机读版本：[`timeline.json`](timeline.json)。[UI 元素坐标](ui/ui-coords.json)与[本机素材路径](../../docs/workflow.md#素材与输出)见仓库说明。
+- 机读版本：[`timeline.json`](timeline.json)。UI 截图与元素坐标：[`ui/`](ui)。
 - **UI 用实机录屏**：`record/record.mjs`（Playwright）录下线上网站的真实操作，输出 `footage/<clip>.mp4` + 事件日志 `footage/<clip>.json`。手、涟漪、圈注和推近按日志里的时间和坐标制作。浮出的卡片优先从录屏对应帧裁切；`ui/` 提供静帧参考和元素坐标。网站更新后用 `cd record && npm run record` 重录。
 - **会场环境**：`characters/venue/svg/` 里 8 个无人场景（大厅签到、日程板、无台阶电梯、安静室、无障碍设施走廊、字幕讲座厅、显示设置工作台、交流区信息台），和 Lin 同一画风。每个镜头用哪个、怎么摆，写在 `timeline.json` 每个镜头的 `venue` 字段里（已逐个渲染核对）。
 
@@ -166,7 +166,7 @@ Lin 的关节只能小幅转动（实测：头 ±12°、上臂 ±8°、前臂 ±
 | 镜头 | 录屏片段（秒） | 关键事件 | 会场背景 |
 |---|---|---|---|
 | S01–S03 | — | — | `01-arrival-lobby` |
-| S04 | **手机 + 电脑**：`program`（手机）与 `dProgram`（浏览器）同时播放，说明同一个网站两端都能用 | — | `01-arrival-lobby` |
+| S04 | **手机 + 电脑**：左侧 `program` 保留一次真实向上滚动；右侧 `dProgram` 使用录屏稳定帧，浏览器框从右滑入 | scroll | 白纸揭开后的浅纸底 |
 | S06 | `welcome` 前三步跳剪；`needsStep` 后保留三次真实勾选 | needsStep、stepFree、lowSensory、captions、optionalLine、finish | `08-meetup-info-corner` |
 | S07 | `program` 全段，结尾 `<Freeze>` | scroll | `06-captioned-session-hall` |
 | S08 | `playful` 实录；用 `flags` 的坐标标出警示、裁出两个重点标签；真实点击后从 `toast` 的位置抬出提示卡 | flags、addButton、toast | `08-meetup-info-corner` |
@@ -205,7 +205,7 @@ Lin 的关节只能小幅转动（实测：头 ±12°、上臂 ±8°、前臂 ±
 
 ### 4.6 录屏上的动效（已实现，可直接复用）
 
-`fx-demo/` 用真实录屏演示 S08 手机冲突提醒和 S16 电脑显示设置，见[样片渲染命令](../../docs/workflow.md#2-预览与渲染样片)。通用组件在 `fx-demo/src/fx/`。S08 的人物、会场和界面联动采用第 4.7 节的样片。
+`fx-demo/` 用真实录屏演示 S08 手机冲突提醒和 [S16 电脑显示设置](fx-demo/out/demo-s16-desktop.mp4)。通用组件在 `fx-demo/src/fx/`。S08 的人物、会场和界面联动采用第 4.7 节的样片。
 
 所有动效都由录屏的事件日志自动驱动，不用手写帧号：
 
@@ -230,7 +230,7 @@ Lin 的关节只能小幅转动（实测：头 ±12°、上臂 ±8°、前臂 ±
 
 ### 4.7 人物、会场与 UI 的场景运镜
 
-以已确认的 11 秒 S08 样片为动效基准。主合成在 [RefinedS08.tsx](fx-demo/src/shots/RefinedS08.tsx)，人物关节和表情在 [s08-acting.ts](fx-demo/src/shots/s08-acting.ts)。[样片渲染命令](../../docs/workflow.md#2-预览与渲染样片)
+以 [S08 已确认的 11 秒样片](fx-demo/out/chi-for-all-s08-refined-11s-helvetica.mp4) 为动效基准。主合成在 [RefinedS08.tsx](fx-demo/src/shots/RefinedS08.tsx)，人物关节和表情在 [s08-acting.ts](fx-demo/src/shots/s08-acting.ts)。
 
 1. **先建立人物与场景的关系。** 用全景交代 Lin 在会场里的位置。她先抬腕，放大的手机从手中手机的锚点沿弧线展开，接上真实录屏。起点跟随人物的动作。
 2. **把注意力交给她正在看的东西。** Lin 前倾、扫读，虚拟摄影机用缩放加位移把整个场景推近。把会场、Lin、手机和浮出的卡片放进同一个相机容器，会场背景可有少量视差。手机内的裁切仅用于读清局部 UI，保留推近前后的空间关系。
@@ -260,8 +260,8 @@ S08 的运镜以 Lin 的动作和真实 UI 状态为节拍。参考 Notion 影�
 |---|---|---|---|
 | S01 · Lin 到达会场 | 0:00–0:04 | 复用皮影拼贴版。Lin 整张剪影从左侧平移入场，落位后保持姿势；镜头从全景推近，带出会场招牌和胸牌。 | At CHI, thousands of people share one schedule — |
 | S02 · 同一份日程，不同需求 | 0:04–0:10 | 沿用同一版开场。日程从右上、楼梯从左上、噪声从左下、小字从右下入场。窗口放大并叠向画面中间，几乎遮住 Lin。 | — but not the same needs. Stairs, noise, tiny text: the schedule wasn't built for her. |
-| S03 · 转折 | 0:10–0:13 | 承接叠压的末帧。把四个窗口聚成纸团带出画面，露出微笑拿手机的 Lin，用手机的位置接下一镜。 | （揉纸声） |
-| S04 · 产品亮相 | 0:13–0:21 | 0:13–0:17 从 Lin 手中的手机展开 Program；0:17–0:21 补出同一页面的电脑画面。用 program 和 dProgram，保留一次滚动并让产品名可读。 | CHI for All is a conference companion. Your access needs shape what you see. |
+| S03 · 转折 | 0:10–0:13 | 承接四窗叠压的末帧，把窗口揉成纸团。纸团朝镜头放大，皱纹逐渐淡去，整幅画面变成白场。 | （揉纸声） |
+| S04 · 产品亮相 | 0:13–0:21 | 0:13–0:15 白场中央出现“CHI for All”，用 Helvetica Regular 缓慢落定；0:15–0:17 白纸的上沿卷起并向下揭开。手机一露出就从左侧上移，页面同时开始真实滚动；网页露出时从右侧滑入。网页版用圆角线框并占满主要画面，两台设备无投影，同框停到 0:21。 | CHI for All is a conference companion. Your access needs shape what you see. |
 | S06 · 一次设置需求 | 0:21–0:36 | 0:21–0:25 跳剪 welcome 的姓名、身份和兴趣；0:25–0:34 接 needsStep 后的实录，依次勾选无台阶路线、低感官刺激和实时字幕，推近 optionalLine；0:34–0:36 用 finish 接 Program。 | Lin is a PhD student at her first CHI. During setup, she chooses step-free routes, quieter spaces, and captions. Sharing these needs is optional. |
 | S07 · Program 跟着 Lin 变 | 0:36–0:45 | 只跟一张 Program 场次卡。滚动后停在清楚的无障碍图标，推近已加重显示的图标和旁边的文字；用同一个手机构图切进 Playful Bodies。 | The program highlights the access details that matter to her. Each icon has a text label. |
 | S08 · 冲突提醒，决定权留给 Lin | 0:45–1:06 | 0:45–0:49 抬腕展开 playful；0:49–0:55 推近 flags，标出警示并浮出两条真实标签；0:55–0:59 对齐 addButton，保留“In My plan”；0:59–1:03 提示卡沿弧线抬出，镜头跟回 Lin；1:03–1:06 将卡片与 Lin 同框停住。批注用 Helvetica Bold。 | Playful Bodies is loud, crowded, and has flashing lights. The app flags the conditions she asked to avoid. She can still add it to her plan. It gives her a heads-up. She still decides. |
@@ -277,8 +277,8 @@ S08 的运镜以 Lin 的动作和真实 UI 状态为节拍。参考 Notion 影�
 
 ### 素材与剪辑取舍
 
-- 开场 0:00–0:10 沿用皮影拼贴版。四角窗口叠到 Lin 前面，S03 从这个构图接纸团转折。 [开场样片渲染命令](../../docs/workflow.md#2-预览与渲染样片)
-- 冲突提醒以确认过的 11 秒样片为动效参考，正式段落留 21 秒。电梯路线也留 21 秒。两个段落的关键画面各停 3 秒。 [S08 样片渲染命令](../../docs/workflow.md#2-预览与渲染样片)
+- 开场 0:00–0:10 沿用皮影拼贴版。S03 从四角窗口叠压的构图接到白场，S04 揭纸后直接进入双端页面。 [开场样片](project/out/chi-for-all-opening-paper-10s.mp4) · [第二段样片](project/out/chi-for-all-010-020-paper-peel-rounded.mp4)
+- 冲突提醒以确认过的 11 秒样片为动效参考，正式段落留 21 秒。电梯路线也留 21 秒。两个段落的关键画面各停 3 秒。 [S08 动效样片](fx-demo/out/chi-for-all-s08-refined-11s-helvetica.mp4)
 - Welcome 前三步并入 S06。推荐、212 房间、独立章节卡和 FAQ 留作备用素材。显示段取大字号和高对比度，键盘段用现有实录。
 - 手机与电脑都优先使用现有 Playwright 录屏。跳剪等待，点击、滚动和输入保持原速；读屏时间用真实画面停留来补。
 

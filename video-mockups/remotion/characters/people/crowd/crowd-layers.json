@@ -1,0 +1,1165 @@
+{
+  "assets": [
+    {
+      "shot": "s02",
+      "title": "S02 演示大厅四头身人群",
+      "viewBox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "overlay": "overlays/s02-four-head-crowd.svg",
+      "layers": [
+        {
+          "id": "four-head-s02-background-crowd",
+          "name": "background-crowd",
+          "pivot": [
+            640,
+            550
+          ]
+        },
+        {
+          "id": "four-head-s02-rear-crowd",
+          "name": "rear-crowd",
+          "parent": "background-crowd",
+          "pivot": [
+            628,
+            450
+          ]
+        },
+        {
+          "id": "four-head-s02-rear-crowd-01",
+          "name": "rear-crowd-01",
+          "parent": "rear-crowd",
+          "pivot": [
+            396,
+            451
+          ],
+          "visibleHeight": 168.08,
+          "topY": 282.92,
+          "floorY": 451,
+          "sourceFigure": "05-stand-back",
+          "gender": "woman",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-s02-rear-crowd-02",
+          "name": "rear-crowd-02",
+          "parent": "rear-crowd",
+          "pivot": [
+            461,
+            449
+          ],
+          "visibleHeight": 172.48,
+          "topY": 276.52,
+          "floorY": 449,
+          "sourceFigure": "04-stand-front",
+          "gender": "man",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-s02-rear-crowd-03",
+          "name": "rear-crowd-03",
+          "parent": "rear-crowd",
+          "pivot": [
+            532,
+            451
+          ],
+          "visibleHeight": 171.6,
+          "topY": 279.4,
+          "floorY": 451,
+          "sourceFigure": "03-walk-away-backpack",
+          "gender": "woman",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-s02-rear-crowd-04",
+          "name": "rear-crowd-04",
+          "parent": "rear-crowd",
+          "pivot": [
+            599,
+            450
+          ],
+          "visibleHeight": 169.84,
+          "topY": 280.16,
+          "floorY": 450,
+          "sourceFigure": "07-conversation",
+          "gender": "woman",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-s02-rear-crowd-05",
+          "name": "rear-crowd-05",
+          "parent": "rear-crowd",
+          "pivot": [
+            662,
+            452
+          ],
+          "visibleHeight": 172.48,
+          "topY": 279.52,
+          "floorY": 452,
+          "sourceFigure": "05-stand-back",
+          "gender": "woman",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-s02-rear-crowd-06",
+          "name": "rear-crowd-06",
+          "parent": "rear-crowd",
+          "pivot": [
+            728,
+            450
+          ],
+          "visibleHeight": 168.96,
+          "topY": 281.04,
+          "floorY": 450,
+          "sourceFigure": "09-read-program",
+          "gender": "man",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-s02-rear-crowd-07",
+          "name": "rear-crowd-07",
+          "parent": "rear-crowd",
+          "pivot": [
+            790,
+            449
+          ],
+          "visibleHeight": 169.84,
+          "topY": 279.16,
+          "floorY": 449,
+          "sourceFigure": "04-stand-front",
+          "gender": "man",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-s02-rear-crowd-08",
+          "name": "rear-crowd-08",
+          "parent": "rear-crowd",
+          "pivot": [
+            859,
+            450
+          ],
+          "visibleHeight": 172.48,
+          "topY": 277.52,
+          "floorY": 450,
+          "sourceFigure": "04-stand-front",
+          "gender": "man",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-s02-mid-crowd",
+          "name": "mid-crowd",
+          "parent": "background-crowd",
+          "pivot": [
+            635,
+            546
+          ]
+        },
+        {
+          "id": "four-head-s02-mid-crowd-01",
+          "name": "mid-crowd-01",
+          "parent": "mid-crowd",
+          "pivot": [
+            174,
+            542
+          ],
+          "visibleHeight": 214.72,
+          "topY": 327.28,
+          "floorY": 542,
+          "sourceFigure": "08-coffee-standing",
+          "gender": "man",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-s02-mid-crowd-02",
+          "name": "mid-crowd-02",
+          "parent": "mid-crowd",
+          "pivot": [
+            263,
+            540
+          ],
+          "visibleHeight": 220.0,
+          "topY": 320.0,
+          "floorY": 540,
+          "sourceFigure": "05-stand-back",
+          "gender": "woman",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-s02-mid-crowd-03",
+          "name": "mid-crowd-03",
+          "parent": "mid-crowd",
+          "pivot": [
+            356,
+            551
+          ],
+          "visibleHeight": 221.76,
+          "topY": 329.24,
+          "floorY": 551,
+          "sourceFigure": "09-read-program",
+          "gender": "man",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-s02-mid-crowd-04",
+          "name": "mid-crowd-04",
+          "parent": "mid-crowd",
+          "pivot": [
+            448,
+            548
+          ],
+          "visibleHeight": 219.12,
+          "topY": 328.88,
+          "floorY": 548,
+          "sourceFigure": "01-walk-right",
+          "gender": "woman",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-s02-mid-crowd-05",
+          "name": "mid-crowd-05",
+          "parent": "mid-crowd",
+          "pivot": [
+            555,
+            557
+          ],
+          "visibleHeight": 217.36,
+          "topY": 339.64,
+          "floorY": 557,
+          "sourceFigure": "12-stand-with-program",
+          "gender": "woman",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-s02-mid-crowd-07",
+          "name": "mid-crowd-07",
+          "parent": "mid-crowd",
+          "pivot": [
+            824,
+            548
+          ],
+          "visibleHeight": 215.6,
+          "topY": 332.4,
+          "floorY": 548,
+          "sourceFigure": "07-conversation",
+          "gender": "woman",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-s02-mid-crowd-08",
+          "name": "mid-crowd-08",
+          "parent": "mid-crowd",
+          "pivot": [
+            910,
+            536
+          ],
+          "visibleHeight": 211.2,
+          "topY": 324.8,
+          "floorY": 536,
+          "sourceFigure": "02-walk-with-tote",
+          "gender": "man",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-s02-mid-crowd-09",
+          "name": "mid-crowd-09",
+          "parent": "mid-crowd",
+          "pivot": [
+            1008,
+            553
+          ],
+          "visibleHeight": 220.88,
+          "topY": 332.12,
+          "floorY": 553,
+          "sourceFigure": "09-read-program",
+          "gender": "man",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-s02-mid-crowd-10",
+          "name": "mid-crowd-10",
+          "parent": "mid-crowd",
+          "pivot": [
+            1095,
+            539
+          ],
+          "visibleHeight": 209.44,
+          "topY": 329.56,
+          "floorY": 539,
+          "sourceFigure": "05-stand-back",
+          "gender": "woman",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-s02-foreground-crowd",
+          "name": "foreground-crowd",
+          "parent": "background-crowd",
+          "pivot": [
+            645,
+            722
+          ]
+        },
+        {
+          "id": "four-head-s02-foreground-crowd-01",
+          "name": "foreground-crowd-01",
+          "parent": "foreground-crowd",
+          "pivot": [
+            39,
+            731
+          ],
+          "visibleHeight": 293.04,
+          "topY": 437.96,
+          "floorY": 731,
+          "sourceFigure": "12-stand-with-program",
+          "gender": "woman",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-s02-foreground-crowd-02",
+          "name": "foreground-crowd-02",
+          "parent": "foreground-crowd",
+          "pivot": [
+            156,
+            717
+          ],
+          "visibleHeight": 287.76,
+          "topY": 429.24,
+          "floorY": 717,
+          "sourceFigure": "05-stand-back",
+          "gender": "woman",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-s02-foreground-crowd-03",
+          "name": "foreground-crowd-03",
+          "parent": "foreground-crowd",
+          "pivot": [
+            285,
+            710
+          ],
+          "visibleHeight": 286.88,
+          "topY": 423.12,
+          "floorY": 710,
+          "sourceFigure": "02-walk-with-tote",
+          "gender": "man",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-s02-foreground-crowd-04",
+          "name": "foreground-crowd-04",
+          "parent": "foreground-crowd",
+          "pivot": [
+            1003,
+            716
+          ],
+          "visibleHeight": 286.0,
+          "topY": 430.0,
+          "floorY": 716,
+          "sourceFigure": "04-stand-front",
+          "gender": "man",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-s02-foreground-crowd-05",
+          "name": "foreground-crowd-05",
+          "parent": "foreground-crowd",
+          "pivot": [
+            1138,
+            735
+          ],
+          "visibleHeight": 307.12,
+          "topY": 427.88,
+          "floorY": 735,
+          "sourceFigure": "12-stand-with-program",
+          "gender": "woman",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-s02-foreground-crowd-06",
+          "name": "foreground-crowd-06",
+          "parent": "foreground-crowd",
+          "pivot": [
+            1248,
+            725
+          ],
+          "visibleHeight": 286.88,
+          "topY": 438.12,
+          "floorY": 725,
+          "sourceFigure": "09-read-program",
+          "gender": "man",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "paperVisible": true
+        }
+      ],
+      "venueScene": "09-s02-busy-demo-hall.svg",
+      "combined": "scenes-with-crowd/09-s02-busy-demo-hall-four-head-crowd.svg"
+    },
+    {
+      "shot": "s10-s13",
+      "title": "S10 / S13 走廊四头身人群",
+      "viewBox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "overlay": "overlays/s10-s13-four-head-crowd.svg",
+      "layers": [
+        {
+          "id": "four-head-s10-s13-background-crowd",
+          "name": "background-crowd",
+          "pivot": [
+            640,
+            550
+          ]
+        },
+        {
+          "id": "four-head-s10-s13-back-door-plane",
+          "name": "back-door-plane",
+          "parent": "background-crowd",
+          "pivot": [
+            652,
+            505
+          ]
+        },
+        {
+          "id": "four-head-s10-s13-back-door-plane-01",
+          "name": "back-door-plane-01",
+          "parent": "back-door-plane",
+          "pivot": [
+            457,
+            505
+          ],
+          "visibleHeight": 180.4,
+          "topY": 324.6,
+          "floorY": 505,
+          "sourceFigure": "01-walk-right",
+          "gender": "woman",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "referenceDoor": "M217",
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-s10-s13-back-door-plane-02",
+          "name": "back-door-plane-02",
+          "parent": "back-door-plane",
+          "pivot": [
+            711,
+            505
+          ],
+          "visibleHeight": 180.4,
+          "topY": 324.6,
+          "floorY": 505,
+          "sourceFigure": "08-coffee-standing",
+          "gender": "man",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "referenceDoor": "M217",
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-s10-s13-back-door-plane-03",
+          "name": "back-door-plane-03",
+          "parent": "back-door-plane",
+          "pivot": [
+            787,
+            505
+          ],
+          "visibleHeight": 180.4,
+          "topY": 324.6,
+          "floorY": 505,
+          "sourceFigure": "09-read-program",
+          "gender": "man",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "referenceDoor": "M217",
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-s10-s13-near-door-plane",
+          "name": "near-door-plane",
+          "parent": "background-crowd",
+          "pivot": [
+            629,
+            563
+          ]
+        },
+        {
+          "id": "four-head-s10-s13-near-door-plane-01",
+          "name": "near-door-plane-01",
+          "parent": "near-door-plane",
+          "pivot": [
+            341,
+            564
+          ],
+          "visibleHeight": 280.72,
+          "topY": 283.28,
+          "floorY": 564,
+          "sourceFigure": "07-conversation",
+          "gender": "woman",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "referenceDoor": "M215/216",
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-s10-s13-near-door-plane-02",
+          "name": "near-door-plane-02",
+          "parent": "near-door-plane",
+          "pivot": [
+            413,
+            564
+          ],
+          "visibleHeight": 280.72,
+          "topY": 283.28,
+          "floorY": 564,
+          "sourceFigure": "02-walk-with-tote",
+          "gender": "man",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "referenceDoor": "M215/216",
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-s10-s13-near-door-plane-03",
+          "name": "near-door-plane-03",
+          "parent": "near-door-plane",
+          "pivot": [
+            842,
+            562
+          ],
+          "visibleHeight": 283.36,
+          "topY": 278.64,
+          "floorY": 562,
+          "sourceFigure": "03-walk-away-backpack",
+          "gender": "woman",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "referenceDoor": "M219",
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-s10-s13-near-door-plane-04",
+          "name": "near-door-plane-04",
+          "parent": "near-door-plane",
+          "pivot": [
+            920,
+            562
+          ],
+          "visibleHeight": 283.36,
+          "topY": 278.64,
+          "floorY": 562,
+          "sourceFigure": "05-stand-back",
+          "gender": "woman",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "referenceDoor": "M219",
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-s10-s13-foreground-edges",
+          "name": "foreground-edges",
+          "parent": "background-crowd",
+          "pivot": [
+            649,
+            696
+          ]
+        },
+        {
+          "id": "four-head-s10-s13-foreground-edges-01",
+          "name": "foreground-edges-01",
+          "parent": "foreground-edges",
+          "pivot": [
+            24,
+            682
+          ],
+          "visibleHeight": 308.88,
+          "topY": 373.12,
+          "floorY": 682,
+          "sourceFigure": "12-stand-with-program",
+          "gender": "woman",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-s10-s13-foreground-edges-02",
+          "name": "foreground-edges-02",
+          "parent": "foreground-edges",
+          "pivot": [
+            116,
+            699
+          ],
+          "visibleHeight": 308.88,
+          "topY": 390.12,
+          "floorY": 699,
+          "sourceFigure": "02-walk-with-tote",
+          "gender": "man",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-s10-s13-foreground-edges-03",
+          "name": "foreground-edges-03",
+          "parent": "foreground-edges",
+          "pivot": [
+            1194,
+            695
+          ],
+          "visibleHeight": 303.6,
+          "topY": 391.4,
+          "floorY": 695,
+          "sourceFigure": "09-read-program",
+          "gender": "man",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-s10-s13-foreground-edges-04",
+          "name": "foreground-edges-04",
+          "parent": "foreground-edges",
+          "pivot": [
+            1263,
+            708
+          ],
+          "visibleHeight": 313.28,
+          "topY": 394.72,
+          "floorY": 708,
+          "sourceFigure": "05-stand-back",
+          "gender": "woman",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "paperVisible": true
+        }
+      ],
+      "venueScene": "10-s10-s13-numbered-corridor.svg",
+      "combined": "scenes-with-crowd/10-s10-s13-numbered-corridor-four-head-crowd.svg"
+    },
+    {
+      "shot": "s12",
+      "title": "S12 电梯厅四头身人群",
+      "viewBox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "overlay": "overlays/s12-four-head-crowd.svg",
+      "layers": [
+        {
+          "id": "four-head-s12-background-crowd",
+          "name": "background-crowd",
+          "pivot": [
+            640,
+            550
+          ]
+        },
+        {
+          "id": "four-head-s12-a-door-plane",
+          "name": "a-door-plane",
+          "parent": "background-crowd",
+          "pivot": [
+            124,
+            551
+          ]
+        },
+        {
+          "id": "four-head-s12-a-door-plane-01",
+          "name": "a-door-plane-01",
+          "parent": "a-door-plane",
+          "pivot": [
+            73,
+            551
+          ],
+          "visibleHeight": 311.52,
+          "topY": 239.48,
+          "floorY": 551,
+          "sourceFigure": "07-conversation",
+          "gender": "woman",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "referenceDoor": "Elevator A",
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-s12-a-door-plane-02",
+          "name": "a-door-plane-02",
+          "parent": "a-door-plane",
+          "pivot": [
+            175,
+            551
+          ],
+          "visibleHeight": 311.52,
+          "topY": 239.48,
+          "floorY": 551,
+          "sourceFigure": "12-stand-with-program",
+          "gender": "woman",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "referenceDoor": "Elevator A",
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-s12-b-door-plane",
+          "name": "b-door-plane",
+          "parent": "background-crowd",
+          "pivot": [
+            1152,
+            551
+          ]
+        },
+        {
+          "id": "four-head-s12-b-door-plane-01",
+          "name": "b-door-plane-01",
+          "parent": "b-door-plane",
+          "pivot": [
+            1100,
+            551
+          ],
+          "visibleHeight": 311.52,
+          "topY": 239.48,
+          "floorY": 551,
+          "sourceFigure": "02-walk-with-tote",
+          "gender": "man",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "referenceDoor": "Elevator B",
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-s12-b-door-plane-02",
+          "name": "b-door-plane-02",
+          "parent": "b-door-plane",
+          "pivot": [
+            1203,
+            551
+          ],
+          "visibleHeight": 311.52,
+          "topY": 239.48,
+          "floorY": 551,
+          "sourceFigure": "09-read-program",
+          "gender": "man",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "referenceDoor": "Elevator B",
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-s12-foreground-edges",
+          "name": "foreground-edges",
+          "parent": "background-crowd",
+          "pivot": [
+            620,
+            700
+          ]
+        },
+        {
+          "id": "four-head-s12-foreground-edges-01",
+          "name": "foreground-edges-01",
+          "parent": "foreground-edges",
+          "pivot": [
+            30,
+            701
+          ],
+          "visibleHeight": 334.4,
+          "topY": 366.6,
+          "floorY": 701,
+          "sourceFigure": "05-stand-back",
+          "gender": "woman",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-s12-foreground-edges-02",
+          "name": "foreground-edges-02",
+          "parent": "foreground-edges",
+          "pivot": [
+            1210,
+            700
+          ],
+          "visibleHeight": 332.64,
+          "topY": 367.36,
+          "floorY": 700,
+          "sourceFigure": "04-stand-front",
+          "gender": "man",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "paperVisible": true
+        }
+      ],
+      "venueScene": "11-s12-elevator-a-b-lobby.svg",
+      "combined": "scenes-with-crowd/11-s12-elevator-a-b-lobby-four-head-crowd.svg"
+    },
+    {
+      "shot": "closeup",
+      "title": "通用四头身背景人群",
+      "viewBox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "overlay": "overlays/closeup-four-head-crowd.svg",
+      "layers": [
+        {
+          "id": "four-head-closeup-background-crowd",
+          "name": "background-crowd",
+          "pivot": [
+            640,
+            550
+          ]
+        },
+        {
+          "id": "four-head-closeup-rear-crowd",
+          "name": "rear-crowd",
+          "parent": "background-crowd",
+          "pivot": [
+            594,
+            546
+          ]
+        },
+        {
+          "id": "four-head-closeup-rear-crowd-01",
+          "name": "rear-crowd-01",
+          "parent": "rear-crowd",
+          "pivot": [
+            150,
+            540
+          ],
+          "visibleHeight": 282.48,
+          "topY": 257.52,
+          "floorY": 540,
+          "sourceFigure": "01-walk-right",
+          "gender": "woman",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-closeup-rear-crowd-02",
+          "name": "rear-crowd-02",
+          "parent": "rear-crowd",
+          "pivot": [
+            282,
+            546
+          ],
+          "visibleHeight": 297.44,
+          "topY": 248.56,
+          "floorY": 546,
+          "sourceFigure": "02-walk-with-tote",
+          "gender": "man",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-closeup-rear-crowd-03",
+          "name": "rear-crowd-03",
+          "parent": "rear-crowd",
+          "pivot": [
+            469,
+            545
+          ],
+          "visibleHeight": 283.36,
+          "topY": 261.64,
+          "floorY": 545,
+          "sourceFigure": "08-coffee-standing",
+          "gender": "man",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-closeup-rear-crowd-04",
+          "name": "rear-crowd-04",
+          "parent": "rear-crowd",
+          "pivot": [
+            704,
+            544
+          ],
+          "visibleHeight": 283.36,
+          "topY": 260.64,
+          "floorY": 544,
+          "sourceFigure": "01-walk-right",
+          "gender": "woman",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-closeup-rear-crowd-05",
+          "name": "rear-crowd-05",
+          "parent": "rear-crowd",
+          "pivot": [
+            852,
+            554
+          ],
+          "visibleHeight": 287.76,
+          "topY": 266.24,
+          "floorY": 554,
+          "sourceFigure": "07-conversation",
+          "gender": "woman",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-closeup-rear-crowd-06",
+          "name": "rear-crowd-06",
+          "parent": "rear-crowd",
+          "pivot": [
+            1104,
+            544
+          ],
+          "visibleHeight": 292.16,
+          "topY": 251.84,
+          "floorY": 544,
+          "sourceFigure": "02-walk-with-tote",
+          "gender": "man",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-closeup-mid-crowd",
+          "name": "mid-crowd",
+          "parent": "background-crowd",
+          "pivot": [
+            593,
+            576
+          ]
+        },
+        {
+          "id": "four-head-closeup-mid-crowd-01",
+          "name": "mid-crowd-01",
+          "parent": "mid-crowd",
+          "pivot": [
+            88,
+            569
+          ],
+          "visibleHeight": 315.04,
+          "topY": 253.96,
+          "floorY": 569,
+          "sourceFigure": "01-walk-right",
+          "gender": "woman",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-closeup-mid-crowd-02",
+          "name": "mid-crowd-02",
+          "parent": "mid-crowd",
+          "pivot": [
+            204,
+            571
+          ],
+          "visibleHeight": 321.2,
+          "topY": 249.8,
+          "floorY": 571,
+          "sourceFigure": "02-walk-with-tote",
+          "gender": "man",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-closeup-mid-crowd-03",
+          "name": "mid-crowd-03",
+          "parent": "mid-crowd",
+          "pivot": [
+            400,
+            577
+          ],
+          "visibleHeight": 329.12,
+          "topY": 247.88,
+          "floorY": 577,
+          "sourceFigure": "03-walk-away-backpack",
+          "gender": "woman",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-closeup-mid-crowd-04",
+          "name": "mid-crowd-04",
+          "parent": "mid-crowd",
+          "pivot": [
+            607,
+            570
+          ],
+          "visibleHeight": 318.56,
+          "topY": 251.44,
+          "floorY": 570,
+          "sourceFigure": "02-walk-with-tote",
+          "gender": "man",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-closeup-mid-crowd-05",
+          "name": "mid-crowd-05",
+          "parent": "mid-crowd",
+          "pivot": [
+            761,
+            578
+          ],
+          "visibleHeight": 321.2,
+          "topY": 256.8,
+          "floorY": 578,
+          "sourceFigure": "01-walk-right",
+          "gender": "woman",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-closeup-mid-crowd-06",
+          "name": "mid-crowd-06",
+          "parent": "mid-crowd",
+          "pivot": [
+            919,
+            583
+          ],
+          "visibleHeight": 330.88,
+          "topY": 252.12,
+          "floorY": 583,
+          "sourceFigure": "09-read-program",
+          "gender": "man",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-closeup-mid-crowd-07",
+          "name": "mid-crowd-07",
+          "parent": "mid-crowd",
+          "pivot": [
+            1174,
+            581
+          ],
+          "visibleHeight": 322.08,
+          "topY": 258.92,
+          "floorY": 581,
+          "sourceFigure": "04-stand-front",
+          "gender": "man",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-closeup-foreground-crowd",
+          "name": "foreground-crowd",
+          "parent": "background-crowd",
+          "pivot": [
+            611,
+            607
+          ]
+        },
+        {
+          "id": "four-head-closeup-foreground-crowd-01",
+          "name": "foreground-crowd-01",
+          "parent": "foreground-crowd",
+          "pivot": [
+            249,
+            603
+          ],
+          "visibleHeight": 337.92,
+          "topY": 265.08,
+          "floorY": 603,
+          "sourceFigure": "01-walk-right",
+          "gender": "woman",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-closeup-foreground-crowd-02",
+          "name": "foreground-crowd-02",
+          "parent": "foreground-crowd",
+          "pivot": [
+            541,
+            610
+          ],
+          "visibleHeight": 346.72,
+          "topY": 263.28,
+          "floorY": 610,
+          "sourceFigure": "03-walk-away-backpack",
+          "gender": "woman",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "paperVisible": true
+        },
+        {
+          "id": "four-head-closeup-foreground-crowd-03",
+          "name": "foreground-crowd-03",
+          "parent": "foreground-crowd",
+          "pivot": [
+            1043,
+            608
+          ],
+          "visibleHeight": 346.72,
+          "topY": 261.28,
+          "floorY": 608,
+          "sourceFigure": "02-walk-with-tote",
+          "gender": "man",
+          "ink": "#cacaca",
+          "placementScale": 0.88,
+          "paperVisible": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+ "clip": "route",
+ "device": "mobile",
+ "fps": 30,
+ "width": 1170,
+ "height": 2532,
+ "css": {
+  "width": 390,
+  "height": 844
+ },
+ "duration": 17.309,
+ "duration_frames": 519,
+ "start_url": "map/?from=P1%20-%20Room%20123&room=P2%20-%20Room%20211",
+ "events": [
+  {
+   "t": 1.541,
+   "type": "scroll",
+   "from": 0,
+   "to": 452,
+   "t1": 3.057
+  },
+  {
+   "t": 4.559,
+   "type": "mark",
+   "label": "elevatorB",
+   "rects": [
+    {
+     "x": 31,
+     "y": 287,
+     "w": 102,
+     "h": 23
+    }
+   ]
+  },
+  {
+   "t": 6.745,
+   "type": "tap",
+   "x": 195,
+   "y": 379,
+   "w": 354,
+   "h": 64,
+   "label": "elevatorA"
+  },
+  {
+   "t": 9.475,
+   "type": "tap",
+   "x": 195,
+   "y": 309,
+   "w": 354,
+   "h": 64,
+   "label": "elevatorB"
+  },
+  {
+   "t": 10.699,
+   "type": "scroll",
+   "from": 452,
+   "to": 784,
+   "t1": 12.906
+  }
+ ],
+ "error": null
+}

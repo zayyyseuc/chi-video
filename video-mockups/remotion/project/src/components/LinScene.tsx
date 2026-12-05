@@ -11,8 +11,8 @@ const POSE_LAYER = { head: 'lin-head', armA: 'lin-arm-a', armB: 'lin-arm-b', for
 // `body` moves the whole drawing about Lin's feet (walk, lean, recoil, hop, shrink).
 export const LinScene: React.FC<{
   scene: string; box: Box; pose?: (f: number) => Pose; body?: (f: number) => Body; hide?: string[]; popAt?: Record<string, number>;
-  enter?: 'wipe' | 'none'; enterAt?: number; breathe?: number | false; opacity?: number; mirror?: boolean;
-}> = ({ scene, box, pose, body, hide = [], popAt = {}, enter = 'none', enterAt = 0, breathe = 72, opacity = 1, mirror = false }) => {
+  enter?: 'wipe' | 'none'; enterAt?: number; breathe?: number | false; torsoBreathe?: boolean; opacity?: number; mirror?: boolean;
+}> = ({ scene, box, pose, body, hide = [], popAt = {}, enter = 'none', enterAt = 0, breathe = 72, torsoBreathe = false, opacity = 1, mirror = false }) => {
   const frame = useCurrentFrame();
   const s = box.h / T.lin.vbH;
   const w = T.lin.vbW * s;
@@ -29,12 +29,15 @@ export const LinScene: React.FC<{
         for (const l of hide) showLayer(svg, l, false);
         for (const [l, at] of Object.entries(popAt)) scaleLayer(svg, l, pop(f, at));
         const phase = breathe === false ? 0 : (f / breathe) * Math.PI * 2;
-        const br = Math.sin(phase);
-        translateLayer(svg, 'lin-torso', 0, (1.2 / s) * br);
         const p = pose?.(f) ?? {};
         for (const [k, name] of Object.entries(POSE_LAYER)) {
           const idle = k === 'head' && breathe !== false ? 1.2 * Math.sin(phase + 1) : 0;
-          rotateLayer(svg, name, (p[k as keyof Pose] ?? 0) + idle);
+          const angle = p[k as keyof Pose];
+          if (k === 'torso' && torsoBreathe && angle === undefined) {
+            translateLayer(svg, name, 0, (1.2 / s) * Math.sin(phase));
+          } else {
+            rotateLayer(svg, name, (angle ?? 0) + idle);
+          }
         }
       }}
     />

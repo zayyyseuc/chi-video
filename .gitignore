@@ -10,7 +10,6 @@ video-mockups/remotion/footage/.*/
 video-mockups/remotion/project/public/chi-lin/
 video-mockups/remotion/project/public/chi-venue/
 video-mockups/remotion/project/public/fonts/
-video-mockups/src/*.woff2
 
 *.mp4
 *.webm
@@ -21,3 +20,7 @@ video-mockups/src/*.woff2
 *.aiff
 *.flac
 *.zip
+
+!video-mockups/remotion/footage/*.mp4
+!video-mockups/remotion/project/public/audio/welcome-setup.m4a
+!video-mockups/remotion/characters/people/crowd/CHI-淡灰线稿人群分层SVG.zip
