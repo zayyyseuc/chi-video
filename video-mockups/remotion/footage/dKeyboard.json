@@ -1,0 +1,72 @@
+{
+ "clip": "dKeyboard",
+ "device": "desktop",
+ "fps": 30,
+ "width": 2880,
+ "height": 1800,
+ "css": {
+  "width": 1440,
+  "height": 900
+ },
+ "duration": 9.979,
+ "duration_frames": 299,
+ "start_url": "my/",
+ "events": [
+  {
+   "t": 1.001,
+   "type": "key",
+   "key": "Tab"
+  },
+  {
+   "t": 1.677,
+   "type": "key",
+   "key": "Tab"
+  },
+  {
+   "t": 2.334,
+   "type": "key",
+   "key": "Tab"
+  },
+  {
+   "t": 2.989,
+   "type": "key",
+   "key": "Tab"
+  },
+  {
+   "t": 3.644,
+   "type": "key",
+   "key": "Tab"
+  },
+  {
+   "t": 4.3,
+   "type": "key",
+   "key": "Tab"
+  },
+  {
+   "t": 4.957,
+   "type": "key",
+   "key": "Tab"
+  },
+  {
+   "t": 5.611,
+   "type": "key",
+   "key": "Tab"
+  },
+  {
+   "t": 6.264,
+   "type": "key",
+   "key": "Tab"
+  },
+  {
+   "t": 6.917,
+   "type": "key",
+   "key": "Tab"
+  },
+  {
+   "t": 7.571,
+   "type": "key",
+   "key": "Enter"
+  }
+ ],
+ "error": null
+}

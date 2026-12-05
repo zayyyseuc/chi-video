@@ -1,0 +1,32 @@
+{
+ "clip": "recommended",
+ "fps": 30,
+ "width": 1170,
+ "height": 2532,
+ "css": {
+  "width": 390,
+  "height": 844
+ },
+ "duration": 8.215,
+ "duration_frames": 246,
+ "start_url": "program/",
+ "events": [
+  {
+   "t": 1.566,
+   "type": "tap",
+   "x": 273,
+   "y": 812,
+   "w": 78,
+   "h": 64,
+   "label": "navRecommended"
+  },
+  {
+   "t": 2.806,
+   "type": "scroll",
+   "from": 0,
+   "to": 240,
+   "t1": 5.812
+  }
+ ],
+ "error": null
+}

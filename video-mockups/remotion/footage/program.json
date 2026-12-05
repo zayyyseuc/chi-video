@@ -1,0 +1,23 @@
+{
+ "clip": "program",
+ "fps": 30,
+ "width": 1170,
+ "height": 2532,
+ "css": {
+  "width": 390,
+  "height": 844
+ },
+ "duration": 6.714,
+ "duration_frames": 201,
+ "start_url": "program/",
+ "events": [
+  {
+   "t": 1.202,
+   "type": "scroll",
+   "from": 0,
+   "to": 280,
+   "t1": 3.812
+  }
+ ],
+ "error": null
+}

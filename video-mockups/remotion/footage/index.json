@@ -1,0 +1,175 @@
+[
+ {
+  "clip": "ask",
+  "file": "ask.mp4",
+  "duration": 13.435,
+  "duration_frames": 403,
+  "error": null
+ },
+ {
+  "clip": "dDisplay",
+  "device": "desktop",
+  "file": "dDisplay.mp4",
+  "duration": 19.721,
+  "duration_frames": 592,
+  "error": null
+ },
+ {
+  "clip": "dKeyboard",
+  "device": "desktop",
+  "file": "dKeyboard.mp4",
+  "duration": 9.979,
+  "duration_frames": 299,
+  "error": null
+ },
+ {
+  "clip": "dLang",
+  "device": "desktop",
+  "file": "dLang.mp4",
+  "duration": 12.374,
+  "duration_frames": 371,
+  "error": null
+ },
+ {
+  "clip": "dMyLin",
+  "device": "desktop",
+  "file": "dMyLin.mp4",
+  "duration": 8.373,
+  "duration_frames": 251,
+  "error": null
+ },
+ {
+  "clip": "dMyNone",
+  "device": "desktop",
+  "file": "dMyNone.mp4",
+  "duration": 5.125,
+  "duration_frames": 154,
+  "error": null
+ },
+ {
+  "clip": "dProgram",
+  "device": "desktop",
+  "file": "dProgram.mp4",
+  "duration": 6.467,
+  "duration_frames": 194,
+  "error": null
+ },
+ {
+  "clip": "display",
+  "file": "display.mp4",
+  "duration": 22.632,
+  "duration_frames": 679,
+  "error": null
+ },
+ {
+  "clip": "faq",
+  "file": "faq.mp4",
+  "duration": 6.544,
+  "duration_frames": 196,
+  "error": null
+ },
+ {
+  "clip": "handoffs",
+  "device": "mobile",
+  "file": "handoffs.mp4",
+  "duration": 7.581,
+  "duration_frames": 227,
+  "error": null
+ },
+ {
+  "clip": "keyboard",
+  "file": "keyboard.mp4",
+  "duration": 8.576,
+  "duration_frames": 257,
+  "error": null
+ },
+ {
+  "clip": "langAr",
+  "file": "langAr.mp4",
+  "duration": 5.814,
+  "duration_frames": 174,
+  "error": null
+ },
+ {
+  "clip": "langEn",
+  "file": "langEn.mp4",
+  "duration": 5.813,
+  "duration_frames": 174,
+  "error": null
+ },
+ {
+  "clip": "langZh",
+  "file": "langZh.mp4",
+  "duration": 5.823,
+  "duration_frames": 175,
+  "error": null
+ },
+ {
+  "clip": "mapM2",
+  "device": "mobile",
+  "file": "mapM2.mp4",
+  "duration": 6.389,
+  "duration_frames": 192,
+  "error": null
+ },
+ {
+  "clip": "myMoveLin",
+  "device": "mobile",
+  "file": "myMoveLin.mp4",
+  "duration": 9.047,
+  "duration_frames": 271,
+  "error": null
+ },
+ {
+  "clip": "myMoveNone",
+  "device": "mobile",
+  "file": "myMoveNone.mp4",
+  "duration": 6.363,
+  "duration_frames": 191,
+  "error": null
+ },
+ {
+  "clip": "myPlan",
+  "file": "myPlan.mp4",
+  "duration": 7.018,
+  "duration_frames": 211,
+  "error": null
+ },
+ {
+  "clip": "playful",
+  "device": "mobile",
+  "file": "playful.mp4",
+  "duration": 10.952,
+  "duration_frames": 329,
+  "error": null
+ },
+ {
+  "clip": "program",
+  "file": "program.mp4",
+  "duration": 6.714,
+  "duration_frames": 201,
+  "error": null
+ },
+ {
+  "clip": "recommended",
+  "file": "recommended.mp4",
+  "duration": 8.215,
+  "duration_frames": 246,
+  "error": null
+ },
+ {
+  "clip": "route",
+  "device": "mobile",
+  "file": "route.mp4",
+  "duration": 17.342,
+  "duration_frames": 520,
+  "error": null
+ },
+ {
+  "clip": "welcome",
+  "file": "welcome.mp4",
+  "duration": 22.879,
+  "duration_frames": 686,
+  "error": null
+ }
+]

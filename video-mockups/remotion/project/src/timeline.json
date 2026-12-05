@@ -1,0 +1,964 @@
+{
+ "fps": 30,
+ "width": 1920,
+ "height": 1080,
+ "duration_frames": 5400,
+ "duration": "3:00",
+ "safe_area": {
+  "captions_bottom_px": 162,
+  "title_margin_px": 96
+ },
+ "theme": {
+  "paper": "#FAF8F3",
+  "ink": "#111111",
+  "lime": "#D8FE5C",
+  "grey": "#E9E6DF",
+  "mid": "#6B6B6B",
+  "font_ui": "Geist",
+  "font_annotation": "Helvetica",
+  "stroke_px": 3
+ },
+ "acts": {
+  "hook": "Hook / Problem / Intro",
+  "tell": "Tell it once",
+  "route": "Step-free by default",
+  "read": "Read it your way",
+  "ask": "Ask CHI",
+  "end": "Private + CTA"
+ },
+ "beats_note": "beat strings are '<frame relative to shot start> <action>'; full detail in BRIEF.md",
+ "shots": [
+  {
+   "id": "S01",
+   "act": "hook",
+   "title": "Hook",
+   "from_frame": 0,
+   "duration_frames": 120,
+   "start": "0:00",
+   "end": "0:04",
+   "layout": "hero",
+   "ui_states": [],
+   "voiceover": "At CHI, thousands of people share one schedule —",
+   "on_screen_text": "",
+   "beats": [
+    "0–47 slide Lin’s paper cutout in from the left",
+    "42–111 push in to the arrival sign and badge"
+   ],
+   "lin_scene": "01-arrival",
+   "lin_hidden_at_start": [
+    "stage-ground",
+    "effects"
+   ],
+   "footage": [],
+   "venue": {
+    "venue": "01-arrival-lobby",
+    "off": -40,
+    "floor": 577,
+    "dim": 1,
+    "mask": null,
+    "venue_hide": [],
+    "lin_hide_extra": [
+     "props"
+    ]
+   },
+   "device": null,
+   "caption_cues": [
+    {
+     "start_frame": 9,
+     "end_frame": 108,
+     "en": "At CHI, thousands of people share one schedule —",
+     "zh": "在 CHI，成千上万的人共用一份日程——"
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "act": "hook",
+   "title": "Problem",
+   "from_frame": 120,
+   "duration_frames": 180,
+   "start": "0:04",
+   "end": "0:10",
+   "layout": "A",
+   "ui_states": [],
+   "voiceover": "— but not the same needs. Stairs, noise, tiny text: the schedule wasn't built for her.",
+   "on_screen_text": "",
+   "beats": [
+    "0/43/63/81 schedule, stairs, noise, and tiny-text windows enter from the four corners",
+    "92–172 windows scale up and overlap in front of Lin"
+   ],
+   "lin_scene": "01-arrival",
+   "lin_hidden_at_start": [],
+   "footage": [],
+   "venue": {
+    "venue": "01-arrival-lobby",
+    "off": -40,
+    "floor": 577,
+    "dim": 0.55,
+    "mask": null,
+    "venue_hide": [],
+    "lin_hide_extra": [
+     "props"
+    ]
+   },
+   "device": null,
+   "caption_cues": [
+    {
+     "start_frame": 9,
+     "end_frame": 56,
+     "en": "— but not the same needs.",
+     "zh": "——但需求各不相同。"
+    },
+    {
+     "start_frame": 57,
+     "end_frame": 104,
+     "en": "Stairs, noise, tiny text:",
+     "zh": "楼梯、噪音、小字："
+    },
+    {
+     "start_frame": 105,
+     "end_frame": 168,
+     "en": "the schedule wasn't built for her.",
+     "zh": "这份日程没有照顾到她的需求。"
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "act": "hook",
+   "title": "Problem → turn",
+   "from_frame": 300,
+   "duration_frames": 90,
+   "start": "0:10",
+   "end": "0:13",
+   "layout": "A",
+   "ui_states": [],
+   "voiceover": "",
+   "on_screen_text": "",
+   "beats": [
+    "0–30 fold the overlapping windows into one paper ball",
+    "30–90 clear the stage and reveal Lin holding the phone"
+   ],
+   "lin_scene": "01-arrival → 14-save-researcher",
+   "lin_hidden_at_start": [
+    "bookmark-emphasis",
+    "effects"
+   ],
+   "footage": [],
+   "venue": {
+    "venue": "01-arrival-lobby",
+    "off": -40,
+    "floor": 577,
+    "dim": 1,
+    "mask": null,
+    "venue_hide": [],
+    "lin_hide_extra": []
+   },
+   "device": null,
+   "caption_cues": [
+    {
+     "start_frame": 3,
+     "end_frame": 54,
+     "en": "[paper crumples]",
+     "zh": "[纸团揉皱声]"
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "act": "hook",
+   "title": "Product intro",
+   "from_frame": 390,
+   "duration_frames": 240,
+   "start": "0:13",
+   "end": "0:21",
+   "layout": "A",
+   "ui_states": [
+    "program"
+   ],
+   "voiceover": "CHI for All is a conference companion. Your access needs shape what you see.",
+   "on_screen_text": "CHI for All",
+   "beats": [
+    "0–120 grow the phone from Lin’s hand and reveal the title",
+    "120–240 reveal the desktop view alongside it"
+   ],
+   "lin_scene": "14-save-researcher",
+   "lin_hidden_at_start": [
+    "bookmark-emphasis",
+    "effects"
+   ],
+   "footage": [
+    "program",
+    "dProgram"
+   ],
+   "venue": {
+    "venue": "01-arrival-lobby",
+    "off": 0,
+    "floor": 577,
+    "dim": 1,
+    "mask": "A",
+    "venue_hide": [],
+    "lin_hide_extra": []
+   },
+   "device": "both",
+   "caption_cues": [
+    {
+     "start_frame": 12,
+     "end_frame": 106,
+     "en": "CHI for All is a conference companion.",
+     "zh": "CHI for All 是一款参会助手。"
+    },
+    {
+     "start_frame": 112,
+     "end_frame": 216,
+     "en": "Your access needs shape what you see.",
+     "zh": "你的无障碍需求会影响你看到的内容。"
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "act": "tell",
+   "title": "Step 4: access needs",
+   "from_frame": 630,
+   "duration_frames": 450,
+   "start": "0:21",
+   "end": "0:36",
+   "layout": "A",
+   "ui_states": [
+    "welcomeStart",
+    "welcomeNeeds0",
+    "welcomeNeeds1",
+    "welcomeNeeds2",
+    "welcomeNeeds3"
+   ],
+   "voiceover": "Lin is a PhD student at her first CHI. During setup, she chooses step-free routes, quieter spaces, and captions. Sharing these needs is optional.",
+   "on_screen_text": "Access needs are optional",
+   "beats": [
+    "0–120 cut across the name, role, and interest screens",
+    "120–390 show the three real taps and hold on optionalLine",
+    "390–450 finish and cut to Program"
+   ],
+   "lin_scene": "02-access-preferences",
+   "lin_hidden_at_start": [
+    "access-icons",
+    "effects"
+   ],
+   "footage": [
+    "welcome"
+   ],
+   "venue": {
+    "venue": "08-meetup-info-corner",
+    "off": 130,
+    "floor": 577,
+    "dim": 0.6,
+    "mask": "A",
+    "venue_hide": [
+     "networking-sign"
+    ],
+    "lin_hide_extra": []
+   },
+   "device": "mobile",
+   "caption_cues": [
+    {
+     "start_frame": 10,
+     "end_frame": 125,
+     "en": "Lin is a PhD student at her first CHI.",
+     "zh": "Lin 是第一次参加 CHI 的博士生。"
+    },
+    {
+     "start_frame": 134,
+     "end_frame": 225,
+     "en": "During setup, she chooses",
+     "zh": "设置时，她选择了"
+    },
+    {
+     "start_frame": 234,
+     "end_frame": 368,
+     "en": "step-free routes, quieter spaces, and captions.",
+     "zh": "无台阶路线、低感官刺激环境和实时字幕。"
+    },
+    {
+     "start_frame": 376,
+     "end_frame": 441,
+     "en": "Sharing these needs is optional.",
+     "zh": "无障碍需求可自愿填写。"
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "act": "tell",
+   "title": "Program: icons become hers",
+   "from_frame": 1080,
+   "duration_frames": 270,
+   "start": "0:36",
+   "end": "0:45",
+   "layout": "A",
+   "ui_states": [
+    "program",
+    "programScrolled"
+   ],
+   "voiceover": "The program highlights the access details that matter to her. Each icon has a text label.",
+   "on_screen_text": "",
+   "beats": [
+    "0–120 scroll once in Program",
+    "120–270 hold on the relevant icons and their text labels"
+   ],
+   "lin_scene": "13-captioned-talk",
+   "lin_hidden_at_start": [
+    "effects"
+   ],
+   "footage": [
+    "program"
+   ],
+   "venue": {
+    "venue": "06-captioned-session-hall",
+    "off": 175,
+    "floor": 547,
+    "dim": 0.6,
+    "mask": "A",
+    "venue_hide": [
+     "audience-seats"
+    ],
+    "lin_hide_extra": []
+   },
+   "device": "mobile",
+   "caption_cues": [
+    {
+     "start_frame": 10,
+     "end_frame": 144,
+     "en": "The program highlights the access details that matter to her.",
+     "zh": "日程会突出显示对她重要的无障碍信息。"
+    },
+    {
+     "start_frame": 153,
+     "end_frame": 243,
+     "en": "Each icon has a text label.",
+     "zh": "每个图标旁都有文字标签。"
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "act": "tell",
+   "title": "Conflict heads-up (KEY)",
+   "from_frame": 1350,
+   "duration_frames": 630,
+   "start": "0:45",
+   "end": "1:06",
+   "layout": "A→C",
+   "ui_states": [
+    "playful",
+    "playfulAdded"
+   ],
+   "voiceover": "Playful Bodies is loud, crowded, and has flashing lights. The app flags the conditions she asked to avoid. She can still add it to her plan. It gives her a heads-up. She still decides.",
+   "on_screen_text": "She still decides.",
+   "beats": [
+    "0–120 unfold the playful recording from Lin’s hand",
+    "120–300 push into flags and lift the real labels",
+    "300–420 align real addButton and In My plan",
+    "420–540 follow the real toast back to Lin",
+    "540–630 hold the decision for three seconds"
+   ],
+   "lin_scene": "03-session-choice",
+   "lin_hidden_at_start": [
+    "session-icons",
+    "effects"
+   ],
+   "footage": [
+    "playful"
+   ],
+   "venue": {
+    "venue": "08-meetup-info-corner",
+    "off": 0,
+    "floor": 577,
+    "dim": 0.6,
+    "mask": "A",
+    "venue_hide": [
+     "networking-sign",
+     "seat-left"
+    ],
+    "lin_hide_extra": []
+   },
+   "device": "mobile",
+   "caption_cues": [
+    {
+     "start_frame": 10,
+     "end_frame": 132,
+     "en": "Playful Bodies is loud, crowded, and has flashing lights.",
+     "zh": "Playful Bodies 场次嘈杂、人多，而且有闪光。"
+    },
+    {
+     "start_frame": 144,
+     "end_frame": 267,
+     "en": "The app flags the conditions she asked to avoid.",
+     "zh": "应用标出她想避开的情况。"
+    },
+    {
+     "start_frame": 285,
+     "end_frame": 387,
+     "en": "She can still add it to her plan.",
+     "zh": "她仍然可以把这个场次加进日程。"
+    },
+    {
+     "start_frame": 404,
+     "end_frame": 495,
+     "en": "It gives her a heads-up.",
+     "zh": "应用会提前提醒她。"
+    },
+    {
+     "start_frame": 534,
+     "end_frame": 615,
+     "en": "She still decides.",
+     "zh": "决定权仍在她手里。"
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "act": "tell",
+   "title": "Travel time 6 → 9 min",
+   "from_frame": 1980,
+   "duration_frames": 330,
+   "start": "1:06",
+   "end": "1:17",
+   "layout": "D",
+   "ui_states": [
+    "myMoveNone",
+    "myMoveMei"
+   ],
+   "voiceover": "Her plan gives her nine minutes between sessions, instead of six. That includes time to take the elevator.",
+   "on_screen_text": "6 min → 9 min by elevator",
+   "beats": [
+    "0–210 wipe between the real six- and nine-minute states",
+    "210–330 hold the elevator estimate and tap directions"
+   ],
+   "lin_scene": "07-transition-time",
+   "lin_hidden_at_start": [
+    "clock",
+    "schedule-emphasis"
+   ],
+   "footage": [
+    "dMyNone",
+    "dMyLin"
+   ],
+   "venue": {
+    "venue": "05-access-facilities",
+    "off": 0,
+    "floor": 580,
+    "dim": 0.6,
+    "mask": "D",
+    "venue_hide": [],
+    "lin_hide_extra": []
+   },
+   "device": "desktop",
+   "caption_cues": [
+    {
+     "start_frame": 12,
+     "end_frame": 159,
+     "en": "Her plan gives her nine minutes between sessions, instead of six.",
+     "zh": "两场之间，她的日程从预留六分钟改为九分钟。"
+    },
+    {
+     "start_frame": 172,
+     "end_frame": 288,
+     "en": "That includes time to take the elevator.",
+     "zh": "这把坐电梯的时间也算在内。"
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "act": "route",
+   "title": "Route 123 → 211 (KEY)",
+   "from_frame": 2310,
+   "duration_frames": 630,
+   "start": "1:17",
+   "end": "1:38",
+   "layout": "A",
+   "ui_states": [
+    "routeTop",
+    "route"
+   ],
+   "voiceover": "From Room 123 to 211, her route goes through Elevator B. If B is busy, she can switch to Elevator A. She can see both floors before she sets off.",
+   "on_screen_text": "123 → 211 via Elevator B · Elevator A available",
+   "beats": [
+    "0–150 establish Room 123, Room 211 and default Elevator B",
+    "150–360 select Elevator A as the alternate",
+    "360–540 return to B and reveal the two-floor map",
+    "540–630 hold the destination"
+   ],
+   "lin_scene": "05-elevator-route",
+   "lin_hidden_at_start": [
+    "elevator-buttons"
+   ],
+   "footage": [
+    "route"
+   ],
+   "venue": {
+    "venue": "03-step-free-elevator",
+    "off": 366,
+    "floor": 580,
+    "dim": 0.6,
+    "mask": "A",
+    "venue_hide": [],
+    "lin_hide_extra": [
+     "props"
+    ]
+   },
+   "device": "mobile",
+   "caption_cues": [
+    {
+     "start_frame": 14,
+     "end_frame": 165,
+     "en": "From Room 123 to 211, her route goes through Elevator B.",
+     "zh": "从 123 室到 211 室，她的路线经过 B 电梯。"
+    },
+    {
+     "start_frame": 192,
+     "end_frame": 336,
+     "en": "If B is busy, she can switch to Elevator A.",
+     "zh": "如果 B 电梯太忙，她可以换乘 A 电梯。"
+    },
+    {
+     "start_frame": 390,
+     "end_frame": 522,
+     "en": "She can see both floors before she sets off.",
+     "zh": "出发前，她就能看清两层楼怎么走。"
+    }
+   ]
+  },
+  {
+   "id": "S14",
+   "act": "route",
+   "title": "Quiet room",
+   "from_frame": 2940,
+   "duration_frames": 300,
+   "start": "1:38",
+   "end": "1:48",
+   "layout": "A",
+   "ui_states": [
+    "mapM2"
+   ],
+   "voiceover": "When Lin needs a break, the map shows a quiet room. She finds it in Room M219.",
+   "on_screen_text": "Quiet room · M219",
+   "beats": [
+    "0–150 spotlight M219 in the map recording",
+    "150–300 match the map label to the quiet-room sign and Lin"
+   ],
+   "lin_scene": "06-quiet-room",
+   "lin_hidden_at_start": [
+    "quiet-room-door",
+    "effects"
+   ],
+   "footage": [
+    "mapM2"
+   ],
+   "venue": {
+    "venue": "04-quiet-room",
+    "off": 692,
+    "floor": 569,
+    "dim": 0.6,
+    "mask": "A",
+    "venue_hide": [],
+    "lin_hide_extra": [
+     "quiet-room-door"
+    ]
+   },
+   "device": "mobile",
+   "caption_cues": [
+    {
+     "start_frame": 10,
+     "end_frame": 146,
+     "en": "When Lin needs a break, the map shows a quiet room.",
+     "zh": "Lin 想休息时，可以在地图上找安静房间。"
+    },
+    {
+     "start_frame": 159,
+     "end_frame": 246,
+     "en": "She finds it in Room M219.",
+     "zh": "她找到了 M219。"
+    }
+   ]
+  },
+  {
+   "id": "S16",
+   "act": "read",
+   "title": "Display presets (KEY)",
+   "from_frame": 3240,
+   "duration_frames": 390,
+   "start": "1:48",
+   "end": "2:01",
+   "layout": "D",
+   "ui_states": [
+    "display",
+    "larger",
+    "highContrast"
+   ],
+   "voiceover": "Lin opens the display panel. One click makes the text larger. Another switches the page to high contrast.",
+   "on_screen_text": "Larger text · High contrast",
+   "beats": [
+    "0–105 open Display settings",
+    "105–225 click larger text and high contrast in the recording",
+    "225–390 hold the resulting page"
+   ],
+   "lin_scene": "11-keyboard",
+   "lin_hidden_at_start": [
+    "keyboard-emphasis",
+    "keyboard-emphasis-b"
+   ],
+   "footage": [
+    "dDisplay"
+   ],
+   "venue": {
+    "venue": "07-access-workstation",
+    "off": -40,
+    "floor": 570,
+    "dim": 0.6,
+    "mask": "D",
+    "venue_hide": [
+     "table",
+     "laptop",
+     "external-keyboard",
+     "empty-chair",
+     "voiceover-waves"
+    ],
+    "lin_hide_extra": []
+   },
+   "device": "desktop",
+   "caption_cues": [
+    {
+     "start_frame": 9,
+     "end_frame": 90,
+     "en": "Lin opens the display panel.",
+     "zh": "Lin 打开显示设置。"
+    },
+    {
+     "start_frame": 98,
+     "end_frame": 188,
+     "en": "One click makes the text larger.",
+     "zh": "点一下，文字就变大。"
+    },
+    {
+     "start_frame": 196,
+     "end_frame": 310,
+     "en": "Another switches the page to high contrast.",
+     "zh": "再点一下，整个页面切到高对比度。"
+    }
+   ]
+  },
+  {
+   "id": "S17",
+   "act": "read",
+   "title": "16 languages + RTL",
+   "from_frame": 3630,
+   "duration_frames": 300,
+   "start": "2:01",
+   "end": "2:11",
+   "layout": "D",
+   "ui_states": [
+    "program",
+    "chinese",
+    "arabic"
+   ],
+   "voiceover": "The interface comes in sixteen languages. In Arabic, the layout reads right to left.",
+   "on_screen_text": "16 languages · Right to left",
+   "beats": [
+    "0–145 show English and Simplified Chinese at native speed",
+    "145–240 switch to Arabic in the real page",
+    "240–300 hold the right-to-left layout"
+   ],
+   "lin_scene": "12-language-rtl",
+   "lin_hidden_at_start": [
+    "rtl-icon",
+    "rtl-emphasis",
+    "effects"
+   ],
+   "footage": [
+    "dLang"
+   ],
+   "venue": {
+    "venue": "07-access-workstation",
+    "off": 0,
+    "floor": 570,
+    "dim": 0.5,
+    "mask": "D",
+    "venue_hide": [],
+    "lin_hide_extra": []
+   },
+   "device": "desktop",
+   "caption_cues": [
+    {
+     "start_frame": 12,
+     "end_frame": 128,
+     "en": "The interface comes in sixteen languages.",
+     "zh": "整个界面支持十六种语言。"
+    },
+    {
+     "start_frame": 146,
+     "end_frame": 264,
+     "en": "In Arabic, the layout reads right to left.",
+     "zh": "切到阿拉伯语时，布局从右向左排列。"
+    }
+   ]
+  },
+  {
+   "id": "S18",
+   "act": "read",
+   "title": "Keyboard & screen reader (placeholder → real recording)",
+   "from_frame": 3930,
+   "duration_frames": 240,
+   "start": "2:11",
+   "end": "2:19",
+   "layout": "D",
+   "ui_states": [
+    "myPlan"
+   ],
+   "voiceover": "Tab moves the visible focus ring. Enter activates the focused item.",
+   "on_screen_text": "Tab · Enter",
+   "beats": [
+    "0–165 show real Tab focus movement",
+    "165–240 show Enter and its result"
+   ],
+   "lin_scene": "11-keyboard",
+   "lin_hidden_at_start": [
+    "keyboard-emphasis",
+    "keyboard-emphasis-b"
+   ],
+   "footage": [
+    "dKeyboard"
+   ],
+   "venue": {
+    "venue": "07-access-workstation",
+    "off": 426,
+    "floor": 570,
+    "dim": 0.6,
+    "mask": "D",
+    "venue_hide": [
+     "table",
+     "laptop",
+     "external-keyboard",
+     "empty-chair"
+    ],
+    "lin_hide_extra": []
+   },
+   "device": "desktop",
+   "caption_cues": [
+    {
+     "start_frame": 12,
+     "end_frame": 105,
+     "en": "Tab moves the visible focus ring.",
+     "zh": "按 Tab，焦点框会依次移动。"
+    },
+    {
+     "start_frame": 116,
+     "end_frame": 218,
+     "en": "Enter activates the focused item.",
+     "zh": "按 Enter，激活当前聚焦的项目。"
+    }
+   ]
+  },
+  {
+   "id": "S20",
+   "act": "ask",
+   "title": "Ask CHI",
+   "from_frame": 4170,
+   "duration_frames": 570,
+   "start": "2:19",
+   "end": "2:38",
+   "layout": "A+C",
+   "ui_states": [
+    "askOpen",
+    "askAnswer",
+    "mapM2"
+   ],
+   "voiceover": "Lin asks, “Which AI session today is step-free and quiet?” The answer links to the room. She can check the source herself. The public site runs in demo mode.",
+   "on_screen_text": "Demo mode on the public site",
+   "beats": [
+    "0–210 open Ask CHI and type the real question",
+    "210–390 hold the answer and lift one actual source card",
+    "390–570 click sourceCard and hold the actual destination"
+   ],
+   "lin_scene": "15-ask-chi",
+   "lin_hidden_at_start": [
+    "question-bubble",
+    "source-link-bubble",
+    "effects"
+   ],
+   "footage": [
+    "ask"
+   ],
+   "venue": {
+    "venue": "08-meetup-info-corner",
+    "off": 100,
+    "floor": 577,
+    "dim": 0.6,
+    "mask": "A",
+    "venue_hide": [
+     "networking-sign"
+    ],
+    "lin_hide_extra": []
+   },
+   "device": "mobile",
+   "caption_cues": [
+    {
+     "start_frame": 10,
+     "end_frame": 186,
+     "en": "Lin asks, “Which AI session today is step-free and quiet?”",
+     "zh": "Lin 问：“今天哪场 AI 活动有无台阶通道，而且比较安静？”"
+    },
+    {
+     "start_frame": 195,
+     "end_frame": 322,
+     "en": "The answer links to the room.",
+     "zh": "回答附有房间链接。"
+    },
+    {
+     "start_frame": 332,
+     "end_frame": 434,
+     "en": "She can check the source herself.",
+     "zh": "她可以自己查看来源。"
+    },
+    {
+     "start_frame": 442,
+     "end_frame": 543,
+     "en": "The public site runs in demo mode.",
+     "zh": "公开网站运行的是演示模式。"
+    }
+   ]
+  },
+  {
+   "id": "S21",
+   "act": "end",
+   "title": "Private by design",
+   "from_frame": 4740,
+   "duration_frames": 300,
+   "start": "2:38",
+   "end": "2:48",
+   "layout": "A",
+   "ui_states": [
+    "myPlan"
+   ],
+   "voiceover": "Her profile, plan, and settings stay in this browser. There’s no account, and the code is open source.",
+   "on_screen_text": "Stays in your browser · No account · Open source",
+   "beats": [
+    "0–120 show My Plan in Lin’s device frame",
+    "120–300 hold the local storage, no-account, and open-source copy"
+   ],
+   "lin_scene": "14-save-researcher",
+   "lin_hidden_at_start": [
+    "bookmark-emphasis",
+    "effects"
+   ],
+   "footage": [
+    "myPlan"
+   ],
+   "venue": {
+    "venue": "01-arrival-lobby",
+    "off": 0,
+    "floor": 577,
+    "dim": 0.6,
+    "mask": "A",
+    "venue_hide": [],
+    "lin_hide_extra": []
+   },
+   "device": "mobile",
+   "caption_cues": [
+    {
+     "start_frame": 10,
+     "end_frame": 148,
+     "en": "Her profile, plan, and settings stay in this browser.",
+     "zh": "她的资料、日程和设置都留在这个浏览器里。"
+    },
+    {
+     "start_frame": 156,
+     "end_frame": 279,
+     "en": "There’s no account, and the code is open source.",
+     "zh": "应用无需账号，代码也已开源。"
+    }
+   ]
+  },
+  {
+   "id": "S22",
+   "act": "end",
+   "title": "Closing + CTA",
+   "from_frame": 5040,
+   "duration_frames": 360,
+   "start": "2:48",
+   "end": "3:00",
+   "layout": "end",
+   "ui_states": [],
+   "voiceover": "CHI for All. Built for every attendee. Try it now.",
+   "on_screen_text": "CHI for All · Try it now · huanggedv.github.io/CHI-Website-optimization-Accessibility-Award/chi_v2/",
+   "beats": [
+    "0–180 reveal the product name and closing line",
+    "180–360 hold the full URL and CTA for six seconds"
+   ],
+   "lin_scene": "16-greet-attendee",
+   "lin_hidden_at_start": [],
+   "footage": [],
+   "venue": {
+    "venue": "01-arrival-lobby",
+    "off": 100,
+    "floor": 577,
+    "dim": 1,
+    "mask": null,
+    "venue_hide": [],
+    "lin_hide_extra": []
+   },
+   "device": null,
+   "caption_cues": [
+    {
+     "start_frame": 10,
+     "end_frame": 63,
+     "en": "CHI for All.",
+     "zh": "CHI for All。"
+    },
+    {
+     "start_frame": 68,
+     "end_frame": 152,
+     "en": "Built for every attendee.",
+     "zh": "为每位参会者打造。"
+    },
+    {
+     "start_frame": 184,
+     "end_frame": 240,
+     "en": "Try it now.",
+     "zh": "现在就试试。"
+    }
+   ]
+  }
+ ],
+ "character": {
+  "name": "Lin",
+  "pack": "characters/lin",
+  "viewBox": "-20 -20 764 591",
+  "safe_rotation_deg": {
+   "lin-head": 12,
+   "lin-arm-a": 8,
+   "lin-arm-b": 8,
+   "lin-forearm-a": 12,
+   "lin-forearm-b": 12
+  }
+ },
+ "footage_dir": "footage",
+ "venue_dir": "characters/venue/svg",
+ "venue_rules": {
+  "canvas": [
+   1280,
+   720
+  ],
+  "scale": "1.44 × Lin box scale (box.h/591)",
+  "align": "venue floor y × scale = Lin feet y on screen; Lin layer stage-ground hidden",
+  "off": "venue x shown at screen x=0",
+  "mask_A": "fade venue to transparent from x=950 to 1120 (behind the phone)",
+  "mask_E": "fade from x=560 to 780",
+  "mask_D": "desktop layouts: fade from x=560 to 700 (browser starts at x≈690)"
+ },
+ "layouts": {
+  "A": "mobile: Lin box {x:40,y:150,h:780}; phone x=1118 y=60 width=404 (≈840 tall)",
+  "D": "desktop: Lin box {x:-60,y:440,h:560}; browser x=690 y=80 width=1180 (≈786 tall incl. 46 px toolbar)",
+  "R": "S04 responsive: browser width 980 at x=760,y=120 plus phone width 300 overlapping its lower-left corner"
+ }
+}

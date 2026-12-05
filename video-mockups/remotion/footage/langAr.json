@@ -1,0 +1,23 @@
+{
+ "clip": "langAr",
+ "fps": 30,
+ "width": 1170,
+ "height": 2532,
+ "css": {
+  "width": 390,
+  "height": 844
+ },
+ "duration": 5.814,
+ "duration_frames": 174,
+ "start_url": "program/",
+ "events": [
+  {
+   "t": 1.502,
+   "type": "scroll",
+   "from": 0,
+   "to": 283,
+   "t1": 3.911
+  }
+ ],
+ "error": null
+}

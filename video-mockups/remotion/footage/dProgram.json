@@ -1,0 +1,24 @@
+{
+ "clip": "dProgram",
+ "device": "desktop",
+ "fps": 30,
+ "width": 2880,
+ "height": 1800,
+ "css": {
+  "width": 1440,
+  "height": 900
+ },
+ "duration": 6.467,
+ "duration_frames": 194,
+ "start_url": "program/",
+ "events": [
+  {
+   "t": 1.541,
+   "type": "scroll",
+   "from": 0,
+   "to": 238,
+   "t1": 4.564
+  }
+ ],
+ "error": null
+}

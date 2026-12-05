@@ -1,0 +1,30 @@
+{
+ "clip": "dMyNone",
+ "device": "desktop",
+ "fps": 30,
+ "width": 2880,
+ "height": 1800,
+ "css": {
+  "width": 1440,
+  "height": 900
+ },
+ "duration": 5.125,
+ "duration_frames": 154,
+ "start_url": "my/",
+ "events": [
+  {
+   "t": 1.202,
+   "type": "mark",
+   "label": "moveText",
+   "rects": [
+    {
+     "x": 280,
+     "y": 549,
+     "w": 1128,
+     "h": 34
+    }
+   ]
+  }
+ ],
+ "error": null
+}

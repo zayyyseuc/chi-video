@@ -1,0 +1,30 @@
+{
+ "clip": "mapM2",
+ "device": "mobile",
+ "fps": 30,
+ "width": 1170,
+ "height": 2532,
+ "css": {
+  "width": 390,
+  "height": 844
+ },
+ "duration": 6.389,
+ "duration_frames": 192,
+ "start_url": "map/?level=M2",
+ "events": [
+  {
+   "t": 1.202,
+   "type": "mark",
+   "label": "m219",
+   "rects": [
+    {
+     "x": 195,
+     "y": 453,
+     "w": 29,
+     "h": 14
+    }
+   ]
+  }
+ ],
+ "error": null
+}

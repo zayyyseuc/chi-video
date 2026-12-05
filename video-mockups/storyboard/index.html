@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CHI for All 视频故事板</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap">
+<style>
+/* VOICE: a production call sheet — exact, calm, black on white like the app itself
+   IDEA: a film editor's storyboard strip, one ruled row per shot, the app's own lime as the "record" marker
+   PICTURE: a proportional timeline strip of all 22 shots at the top, coloured by chapter
+   COLOUR and TYPE: white, ink black, lime #D8FE5C accent (the app's), Geist throughout
+   LAYOUT: timeline first, then chapters; each shot = thumbnail | timing | screen action | voice-over */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c0c0c);--ink:light-dark(#000,#f4f4f4);--mute:light-dark(#5e5e5e,#a8a8a8);--rule:light-dark(#e3e3e3,#2a2a2a);--soft:light-dark(#f4f4f4,#161616);--lime:#D8FE5C;--c1:light-dark(#000,#f4f4f4);--c2:light-dark(#4a4a4a,#bdbdbd);--c3:light-dark(#8a8a8a,#7c7c7c);--c4:light-dark(#bcbcbc,#4f4f4f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Geist,system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.05;margin:0 0 12px;font-weight:700;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.1;margin:0;font-weight:650;letter-spacing:-.01em;text-wrap:balance}
+.lede{font-size:17px;color:var(--mute);max-width:68ch;margin:0}
+.meta{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:18px;font-size:14px}
+.meta b{font-weight:600}
+mark{background:var(--lime);color:#000;padding:0 .2em}
+
+/* timeline strip */
+.strip{margin-top:30px}
+.bar{display:flex;height:78px;border:2px solid var(--ink)}
+.bar a{display:flex;align-items:flex-end;padding:6px;font-size:13px;font-weight:600;color:#fff;text-decoration:none;border-right:1px solid var(--bg);overflow:hidden;white-space:nowrap}
+.bar a:last-child{border-right:0}
+.bar a.k0{background:#000}.bar a.k1{background:#000}.bar a.k2{background:#3c3c3c}.bar a.k3{background:#6a6a6a}.bar a.k4{background:#2a2a2a}.bar a.k5{background:#8c8c8c}
+.bar a.hero{background:var(--lime);color:#000}
+.bar a:focus-visible,.bar a:hover{outline:3px solid var(--lime);outline-offset:-3px}
+.ticks{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin-top:6px;font-variant-numeric:tabular-nums}
+.legend{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:14px;font-size:14px}
+.legend span{display:inline-flex;align-items:center;gap:8px}
+.legend i{width:14px;height:14px;display:inline-block;border:1px solid var(--ink)}
+.chaps{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0;margin-top:22px;border-top:2px solid var(--ink)}
+.chaps div{padding:12px 14px 12px 0;border-bottom:1px solid var(--rule)}
+.chaps b{display:block;font-size:15px}
+.chaps small{color:var(--mute);font-size:13px;font-variant-numeric:tabular-nums}
+
+.nav{display:flex;gap:6px;overflow-x:auto;padding:10px max(5vw,16px);border-block:1px solid var(--rule);background:var(--bg)}
+.nav a{flex:none;color:var(--ink);text-decoration:none;font-size:14px;padding:10px 14px;border:1px solid var(--rule);min-height:44px;display:inline-flex;align-items:center}
+.nav a:hover,.nav a:focus-visible{border-color:var(--ink);outline:none}
+@media(min-width:900px){.nav{position:sticky;top:0;z-index:5}}
+html{scroll-padding-top:80px}
+
+/* chapters & shots */
+.chap{border-top:2px solid var(--ink);padding-top:22px;margin-top:44px}
+.chap:first-child{margin-top:0}
+.chap header{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 20px;margin-bottom:6px}
+.chap header p{margin:0;color:var(--mute);font-size:15px;max-width:60ch}
+.when{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:600}
+.shot{display:grid;grid-template-columns:260px minmax(0,1fr) minmax(0,1.05fr);gap:22px;padding:22px 0;border-bottom:1px solid var(--rule)}
+.shot.wide{grid-template-columns:260px minmax(0,1fr) minmax(0,1.05fr)}
+.thumb img{width:100%;height:auto;display:block;border:1px solid var(--rule)}
+.card{aspect-ratio:9/16;display:flex;align-items:center;justify-content:center;text-align:center;padding:12px;background:#000;color:#fff;font-weight:600;font-size:14px;line-height:1.3}
+.card.rec{background:var(--soft);color:var(--ink);border:2px dashed var(--ink);font-weight:500}
+.head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.num{font-size:28px;font-weight:700;line-height:1;font-variant-numeric:tabular-nums}
+.head h3{margin:0;font-size:19px;font-weight:650}
+.time{font-size:14px;color:var(--mute);font-variant-numeric:tabular-nums;white-space:nowrap}
+.do{margin:10px 0 0;padding-left:1.1em}
+.do li{margin:3px 0}
+.lin{font-size:13px;color:var(--mute);margin-top:8px}.lin code{color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.chip{font-size:13px;border:1px solid var(--ink);padding:2px 8px}
+.chip.key{background:var(--lime);color:#000;border-color:#000;font-weight:600}
+.vo{align-self:start;background:var(--soft);padding:14px 16px;border-left:4px solid var(--ink)}
+.vo .lab{font-size:13px;color:var(--mute);display:flex;justify-content:space-between;gap:10px}
+.vo p{margin:6px 0 0;font-size:17px;line-height:1.5}
+.cap{margin-top:10px;font-size:14px}
+.cap b{font-weight:600}
+.must{margin-top:10px;font-size:14px;background:var(--lime);color:#000;padding:6px 10px;display:inline-block}
+
+/* checklists */
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px}
+.cols h3{font-size:19px;margin:0 0 8px}
+.cols ul{margin:0;padding-left:1.1em}.cols li{margin:5px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;border-bottom:2px solid var(--ink)}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.scroll{overflow-x:auto}
+footer{color:var(--mute);font-size:14px}
+
+@media(max-width:860px){.shot,.shot.wide{grid-template-columns:200px minmax(0,1fr)}.shot .vo{grid-column:1/-1}}
+@media(max-width:600px){.shot,.shot.wide{grid-template-columns:1fr;gap:14px}.bar{height:56px}.bar a{font-size:0;padding:0}.num{font-size:22px}}
+@media(prefers-reduced-motion:no-preference){.bar a{transition:filter .15s}.bar a:hover{filter:brightness(1.2)}}
+</style>
+</head>
+<body>
+
+<section class="band"><div class="wrap">
+  <h1>CHI for All：4 分 46 秒视频故事板（Lin 版）</h1>
+  <p class="lede">22 个镜头，用手绘动画跟随参会者 Lin 走完一天，网站界面放在手绘手机框里。<mark>约 3/4 的时间</mark>用在三个最强的点上：无障碍需求驱动全站、默认无障碍路线、按你的方式阅读。这三点对应 Inclusion、UX、Novelty 三个各占 25% 的评分项。每个镜头的完整动效写在 <code>remotion/BRIEF.md</code>，帧数在 <code>remotion/timeline.json</code>。</p>
+  <div class="meta"><span><b>人物</b> Lin，第一次来 CHI 的博士生：避开楼梯、低感官刺激、需要字幕</span><span><b>上限</b> 5:00，留 14 秒余量</span><span><b>画面</b> 1920×1080 · 30 fps · Remotion</span><span><b>字幕</b> captions_en.srt（可开关，不烧录）</span></div>
+
+  <div class="strip" aria-label="Timeline of all 22 shots, width proportional to duration">
+    <div class="bar" id="bar"></div>
+    <div class="ticks"><span>0:00</span><span>1:00</span><span>2:00</span><span>3:00</span><span>4:00</span><span>4:46</span></div>
+    <div class="legend"><span><i style="background:var(--lime)"></i>关键镜头（停留最久）</span><span><i style="background:#000"></i>开场和需求驱动全站</span><span><i style="background:#3c3c3c"></i>无障碍路线</span><span><i style="background:#6a6a6a"></i>按你的方式阅读</span><span><i style="background:#2a2a2a"></i>Ask CHI</span><span><i style="background:#8c8c8c"></i>隐私和收尾</span></div>
+  </div>
+  <div class="chaps" id="chaps"></div>
+</div></section>
+
+<nav class="nav" id="nav" aria-label="Chapters"></nav>
+
+<main class="band"><div class="wrap" id="board"></div></main>
+
+<section class="band" style="background:var(--soft)"><div class="wrap">
+  <h2 style="margin-bottom:18px">时间是怎么分配给评分项的</h2>
+  <div class="scroll"><table>
+    <thead><tr><th>评分项</th><th>权重</th><th>主要靠哪些镜头</th><th class="n">约占时长</th></tr></thead>
+    <tbody id="crit"></tbody>
+  </table></div>
+  <p style="font-size:14px;color:var(--mute);margin:10px 0 0">一个镜头可能同时服务几个评分项，所以各项时长加起来会超过总时长。</p>
+</div></section>
+
+<section class="band"><div class="wrap cols">
+  <div><h3>Lin 素材的限制</h3><ul>
+    <li>16 个分层场景，每个镜头选一个；换表情就换场景（8 帧交叉淡化）</li>
+    <li>转动上限：头 ±12°，上臂 ±8°，前臂 ±12°，超出会露出白色切口</li>
+    <li>不能眨眼、不能换嘴形，也不能一笔笔画出来，用自下而上擦出代替</li>
+    <li>她手里的手机只是小图标，大手机从它"长出来"</li>
+    <li>每个场景的小图标（CC、时钟、电梯按钮等）可以先藏起来，再按节拍弹出</li>
+  </ul></div>
+  <div><h3>视频本身也要无障碍</h3><ul>
+    <li>英文字幕 .srt 上传为 YouTube 隐藏式字幕（CC），不烧进画面</li>
+    <li>画面底部 162 px 留给字幕；手机底部导航不低于 y=918</li>
+    <li>旁白描述画面，不说"看这里"</li>
+    <li>章节卡停留 4 秒，不用闪光转场，没有每秒 3 次以上的闪烁</li>
+    <li>配乐压到旁白以下 −18 dB</li>
+  </ul></div>
+  <div><h3>网站定稿后要换的</h3><ul>
+    <li>重跑 <code>remotion/ui/states.mjs</code>，截图和坐标一起更新，镜头代码不动</li>
+    <li>镜头 18（键盘和读屏）现在是示意动画，换成真实录屏</li>
+    <li>镜头 12 的路线可以换成真实录屏，手绘路线叠在上面</li>
+    <li>Ask CHI 在线上是 Demo mode，镜头 20 必须出现标签</li>
+    <li>会议数据、人物、拥挤度都是虚构的示例，表单里如实说明</li>
+  </ul></div>
+</div></section>
+
+<footer class="band" style="padding-top:0"><div class="wrap">缩略图是用 Lin 素材包和线上原型截图拼出的静帧，表示每个镜头的主画面；动效以 BRIEF.md 为准。截图数据为虚构示例。</div></footer>
+
+<script>
+{
+const L = n => 'img/l-S' + String(n).padStart(2,'0') + '.jpg';
+const chapters = [
+  { id:'open', k:'k0', name:'开场', sub:'Hook、问题、产品亮相' },
+  { id:'tell', k:'k1', name:'说一次，全站都听', sub:'无障碍需求驱动全站（最强卖点）' },
+  { id:'route', k:'k2', name:'默认无障碍路线', sub:'地图、无通道提示、安静房间' },
+  { id:'read', k:'k3', name:'按你的方式阅读', sub:'显示预设、16 种语言、键盘与读屏' },
+  { id:'ask', k:'k4', name:'Ask CHI', sub:'带来源的回答' },
+  { id:'end', k:'k5', name:'隐私与收尾', sub:'无账号、开源、网址' },
+];
+// [chapter, seconds, title, linScene, kind, actions[], VO, caption, criteria[], keyNote]
+const shots = [
+  ['open',4,'Hook：Lin 到了会场','01-arrival','',['Lin 从下往上擦出，路标弹入','她慢慢转头张望，右上画出会议胸牌 "CHI 2027 · Pittsburgh"'],
+    'At CHI, thousands of people share one schedule —','',['Relevance']],
+  ['open',6,'问题：环境不是为她设计的','01-arrival','',['四个手绘窗口滑进来围住她：密集日程、楼梯、噪音、小字','窗口越收越近，但不碰到她；楼梯、喇叭、小字上各弹出 "!"','她左右转头看'],
+    '— but not the same needs. Stairs, noise, tiny text: the schedule wasn’t built for her.','',['Relevance']],
+  ['open',3,'转折','01-arrival → 14-save-researcher','',['四个窗口揉成纸团，弹一下飞出画面','Lin 换成拿着手机微笑的样子'],'','',[]],
+  ['open',7,'产品亮相','14-save-researcher','',['Lin 移到左边，大手机从她手里的手机"长出来"（Program 页）','标题 CHI for All 逐词出现，"All" 下亮绿荧光笔','三个标签：16 languages · Step-free routes · No account'],
+    'CHI for All is a companion where your access needs shape every page. No sign-in needed.','CHI for All · 16 languages · Step-free routes · No account',[]],
+  ['tell',12,'Welcome 前三步','02-access-preferences','',['点 Name 输入 "Lin"，语言下拉弹出 16 种语言','进度条走完前三步','Lin 头上弹出三张卡：PhD student、Human-AI Interaction、Accessibility'],
+    'Meet Lin, a first-time PhD attendee. Setup takes four short steps: name and language, role, interests…','Step 1–3 · name, language, role, interests',['UX']],
+  ['tell',16,'第 4 步：无障碍需求','02-access-preferences','',['依次点 Step-free routes、Low sensory、Live captions，每次 Lin 身边弹出对应图标（电梯、耳机、CC）','推近 "Optional. Saved only on this device."，下划线 + 批注 "stays on your phone"','点 Save，Lin 点头'],
+    '…and, if she wants, her access needs. Lin avoids stairs, gets overwhelmed by noise, and relies on captions. This stays on her device.','Access needs are optional and stay on your device',['Inclusion','UX']],
+  ['tell',16,'Program：图标变成她自己的','13-captioned-talk','',['Program 慢慢向下滚','推近一张卡片：和她相关的图标被填黑，圈出 + 批注 "matters to you"','浮出图例：空心 = 无关，黑底 = 和你相关'],
+    'Now every session card shows the access icons that matter to her — filled in black, with labels, not colour alone.','Icons that matter to you are filled in',['Inclusion','UX']],
+  ['tell',22,'冲突提醒：只提醒，不替她决定','03-session-choice','hero',['Playful Bodies 的四个 "!" 依次被圈出：拥挤、不适合感官敏感、声音大、闪光','点 Add，按钮变成 "✓ In My plan"，提示条 "Heads-up · Sensory warning · Likely crowded" 出现','提示条被"撕"下来飘到 Lin 身边，她看一眼、点两下头','批注 "She still decides."'],
+    'Playful Bodies is loud, flashing and crowded. The app marks exactly what she asked to avoid. She can still add it — it just gives her a heads-up. It informs; it doesn’t decide.','Flags what you asked to avoid. You still decide.',['Novelty','Inclusion'],'全片最重要的镜头：提示条停留 ≥ 3 秒。'],
+  ['tell',14,'Recommended：推荐因人而异','04-compare-programs','',['Lin 和同伴 Sam 拿着手机对比','切到 Recommended 慢慢滚动','两人头上的思考气泡兴趣不同；Lin 的气泡画虚线连到推荐卡片'],
+    'Recommendations come from her interests, and only show the access icons that concern her.','Picked from your interests',['Novelty','UX']],
+  ['tell',16,'换场时间 6 → 9 分钟','07-transition-time','',['两台手机并排：左 "No access needs"，右 "Lin · step-free"','都推近到换场那一行，圈出 "about 6 min" 和 "about 9 min by elevator"','中间批注 "6 → 9 min"；Lin 指着时钟','点右边的 Directions'],
+    'Between two sessions on different floors, her plan allows about nine minutes by elevator instead of six, because step-free routes take longer. One tap gives directions.','6 min → 9 min by elevator',['UX','Relevance']],
+  ['route',4,'章节卡：Step-free by default','05-elevator-route','',['标题 + 下划线画出，右边 Lin 走进电梯，▲▼ 闪两下（无旁白）'],'','Step-free by default.',[]],
+  ['route',26,'从 123 到 211 的路线','05-elevator-route','hero',['Directions 页：Room 123 → Room 211','圈出 Via Elevator B','楼层图上画出手绘路线，Lin 的小头像沿线移动：P1 → 电梯上升 → P2','点 Via Elevator A，批注 "B busy? → A"'],
+    'The route from Room 123 to 211 goes by elevator — and if Elevator B is busy or out of service, there’s a second option. No stairs, no guessing.','Via elevator, with a backup',['Inclusion','Relevance'],'第二个关键镜头。网站定稿后可以换成真实录屏，手绘路线叠在上面。'],
+  ['route',14,'没有无障碍通道的提前提醒','01-arrival','',['Clinical Handoffs（P2 · Room 212）：圈出 "No step-free access"','路标上方弹出楼梯图标并被划掉，Lin 转头看','细线圈出好的一项：Live captions'],
+    'Room 212 has no step-free access, so this session is flagged before she gets there — not at the door.','Flagged before you get there',['Inclusion','Relevance']],
+  ['route',12,'安静房间','06-quiet-room','',['地图推近 M219 · Quiet，亮绿描边','门和叶子标志出现，Lin 闭眼放松，呼吸放慢','图例依次打勾：安静房间、电梯、卫生间、哺乳室、祈祷室'],
+    'And when it’s all too much: quiet rooms, accessible restrooms, nursing and prayer rooms, all on the map.','Quiet rooms · restrooms · nursing · prayer',['Inclusion','Relevance']],
+  ['read',4,'章节卡：Read it your way','09-display-text','',['标题 + 下划线，右边 Lin 看手机，A→A 图标弹出（无旁白）'],'','Read it your way.',[]],
+  ['read',22,'显示面板：一键预设','09-display-text','hero',['依次点 Larger text → High contrast → Easy reading → Calm','过渡成四台手机并排，展示四种效果','批注 "OpenDyslexic, too"'],
+    'The display panel is on every page. One tap for larger text, high contrast, easier reading or a calmer screen — or fine-tune the font, down to OpenDyslexic.','One tap: larger · high contrast · easy reading · calm',['Inclusion','UX'],'画面对比最强的一段。'],
+  ['read',16,'16 种语言，阿拉伯语从右到左','12-language-rtl','',['三台手机依次进场：English、简体中文、العربية','第三台翻转一下，RTL 图标弹出','下方双向箭头 + 批注 "right-to-left"'],
+    'The whole interface comes in sixteen languages, with local dates and times. In Arabic, the layout flips right-to-left.','16 languages · right-to-left',['Inclusion']],
+  ['read',10,'键盘和读屏（示意，之后换实拍）','11-keyboard → 10-voiceover','',['前半：Lin 在电脑前，每按一次 Tab，焦点框在 My plan 上移一格','后半：换成 Lin 坐着听手机，声波轻轻跳动，气泡显示读屏内容'],
+    'And it all works with a keyboard and a screen reader.','Keyboard · screen reader',['Inclusion'],'这是示意动画，网站定稿后换成真实 VoiceOver / 键盘录屏。'],
+  ['read',8,'FAQ 已按需求筛选','08-access-faq','',['Accessibility FAQ：Mobility、Sensory 上打亮绿勾','批注 "already filtered for Lin"'],
+    'The access FAQ opens already filtered to her needs.','FAQ filtered to your needs',['Inclusion']],
+  ['ask',26,'Ask CHI 带来源的回答','15-ask-chi','',['Lin 托腮，头上问号气泡写着问题 "Which AI session today is step-free and quiet?"','问题飞进输入框，回答出现','四张来源卡被"撕"出来竖排；点第一张跳到地图','右上角灰色标签 "Demo mode on the public site"'],
+    'Ask CHI answers questions across the schedule, rooms and people — and every answer links back to its source. On the public site it runs in a clearly labelled demo mode.','Answers link to their source · Demo mode on the public site',['Novelty'],'"Demo mode" 标签必须出现。'],
+  ['end',18,'隐私：本来就不收集','14-save-researcher','',['从 Lin 的手机长出 My plan，外面画一个"小屋"','账号、云、眼睛三个图标飞过来撞到小屋弹开，被划掉','右侧三行：No account · Stays in your browser · No third-party requests，最后 Open source'],
+    'There’s no account and no server. Her profile, plan and settings stay in her browser, and the app makes no third-party requests. It’s open source.','No account · stays in your browser · open source',['Tech']],
+  ['end',10,'收尾口号和网址','16-greet-attendee','',['Lin 挥手，另一位参会者挥手回应','"Plan. Find. Read. Ask." 逐词出现，接 "Built for every attendee."','切到 CHI for All + 网址 + No sign-in，Lin 在左下角继续挥手'],
+    'CHI for All. Built for every attendee — try it now.','',[]],
+];
+const fmt = s => Math.floor(s/60) + ':' + String(s%60).padStart(2,'0');
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let t = 0;
+const rows = shots.map((s, i) => { const r = { i:i+1, ch:s[0], sec:s[1], title:s[2], img:L(i+1), lin:s[3], kind:s[4], act:s[5], vo:s[6], cap:s[7], crit:s[8], key:s[9], from:t, to:t+s[1] }; t += s[1]; return r; });
+const total = t, chOf = id => chapters.find(c => c.id === id);
+
+document.getElementById('bar').innerHTML = rows.map(r =>
+  `<a href="#shot-${r.i}" class="${r.kind==='hero'?'hero':chOf(r.ch).k}" style="flex:${r.sec} 1 0" title="${r.i}. ${esc(r.title)} · ${fmt(r.from)}–${fmt(r.to)}">${r.i}</a>`).join('');
+
+const span = id => { const rs = rows.filter(r => r.ch === id); return [rs[0].from, rs[rs.length-1].to]; };
+document.getElementById('chaps').innerHTML = chapters.map(c => { const [a,b] = span(c.id); return `<div><b>${esc(c.name)}</b><small>${fmt(a)}–${fmt(b)} · ${b-a} 秒</small></div>`; }).join('');
+document.getElementById('nav').innerHTML = chapters.map(c => `<a href="#${c.id}">${esc(c.name)}</a>`).join('');
+
+const thumb = r => {
+  if (r.img) return `<img src="${r.img}" alt="${esc(r.title)} 缩略图" loading="lazy">`;
+  const [type, text] = r.kind.split(/:(.*)/s);
+  return `<div class="card ${type==='rec'?'rec':''}">${esc(text).replace(/\n/g,'<br>')}</div>`;
+};
+document.getElementById('board').innerHTML = chapters.map(c => {
+  const [a,b] = span(c.id);
+  return `<section class="chap" id="${c.id}"><header><h2>${esc(c.name)}</h2><span class="when">${fmt(a)}–${fmt(b)}</span><p>${esc(c.sub)}</p></header>` +
+    rows.filter(r => r.ch === c.id).map(r => `
+    <article class="shot" id="shot-${r.i}">
+      <div class="thumb">${thumb(r)}</div>
+      <div>
+        <div class="head"><span class="num">${r.i}</span><h3>${esc(r.title)}</h3><span class="time">${fmt(r.from)}–${fmt(r.to)} · ${r.sec} 秒</span></div>
+        <ul class="do">${r.act.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+        <div class="lin">Lin 场景：<code>${esc(r.lin)}</code></div>
+        ${r.crit.length ? `<div class="chips">${r.crit.map(x => `<span class="chip ${r.kind==='hero'?'key':''}">${esc(x)}</span>`).join('')}</div>` : ''}
+        ${r.key ? `<div class="must">${esc(r.key)}</div>` : ''}
+      </div>
+      <div class="vo">
+        <div class="lab"><span>旁白</span><span>${r.vo ? r.vo.split(/\s+/).length + ' 词' : '无旁白'}</span></div>
+        <p>${r.vo ? esc(r.vo) : '<span style="color:var(--mute)">只有音乐</span>'}</p>
+        ${r.cap ? `<div class="cap"><b>画面字幕：</b>${esc(r.cap)}</div>` : ''}
+      </div>
+    </article>`).join('') + '</section>';
+}).join('');
+const crits = [['Inclusion & Accessibility','Inclusion','25%'],['User Experience','UX','25%'],['Novelty & Creativity','Novelty','25%'],['Relevance to CHI','Relevance','15%'],['Technical Execution','Tech','10%']];
+document.getElementById('crit').innerHTML = crits.map(([n,k,w]) => { const rs = rows.filter(r => r.crit.includes(k)); const sec = rs.reduce((a,r)=>a+r.sec,0);
+  return `<tr><td>${esc(n)}</td><td class="n">${w}</td><td>${rs.map(r=>r.i).join('、')}</td><td class="n">${fmt(sec)}</td></tr>`; }).join('');
+}
+</script>
+</body>
+</html>

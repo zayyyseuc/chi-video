@@ -1,0 +1,85 @@
+{
+ "clip": "dDisplay",
+ "device": "desktop",
+ "fps": 30,
+ "width": 2880,
+ "height": 1800,
+ "css": {
+  "width": 1440,
+  "height": 900
+ },
+ "duration": 19.721,
+ "duration_frames": 592,
+ "start_url": "program/",
+ "events": [
+  {
+   "t": 1.749,
+   "type": "click",
+   "x": 172,
+   "y": 855,
+   "w": 30,
+   "h": 32,
+   "label": "displayButton"
+  },
+  {
+   "t": 3.482,
+   "type": "click",
+   "x": 186,
+   "y": 557,
+   "w": 98,
+   "h": 93,
+   "label": "presetLarger"
+  },
+  {
+   "t": 6.033,
+   "type": "click",
+   "x": 377,
+   "y": 467,
+   "w": 128,
+   "h": 121,
+   "label": "presetContrast"
+  },
+  {
+   "t": 8.565,
+   "type": "click",
+   "x": 82,
+   "y": 656,
+   "w": 98,
+   "h": 93,
+   "label": "presetReading"
+  },
+  {
+   "t": 11.115,
+   "type": "click",
+   "x": 186,
+   "y": 656,
+   "w": 98,
+   "h": 93,
+   "label": "presetCalm"
+  },
+  {
+   "t": 13.65,
+   "type": "click",
+   "x": 186,
+   "y": 738,
+   "w": 306,
+   "h": 43,
+   "label": "customize"
+  },
+  {
+   "t": 15.285,
+   "type": "click",
+   "x": 262,
+   "y": 503,
+   "w": 152,
+   "h": 56,
+   "label": "fontOpenDyslexic"
+  },
+  {
+   "t": 16.813,
+   "type": "key",
+   "key": "Escape"
+  }
+ ],
+ "error": null
+}

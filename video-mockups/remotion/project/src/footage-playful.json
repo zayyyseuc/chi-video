@@ -1,0 +1,77 @@
+{
+ "clip": "playful",
+ "device": "mobile",
+ "fps": 30,
+ "width": 1170,
+ "height": 2532,
+ "css": {
+  "width": 390,
+  "height": 844
+ },
+ "duration": 10.952,
+ "duration_frames": 329,
+ "start_url": "program/?session=playful-bodies",
+ "events": [
+  {
+   "t": 0.841,
+   "type": "scroll",
+   "from": 0,
+   "to": 394,
+   "t1": 2.256
+  },
+  {
+   "t": 2.256,
+   "type": "mark",
+   "label": "flags",
+   "rects": [
+    {
+     "x": 44,
+     "y": 90,
+     "w": 126,
+     "h": 22
+    },
+    {
+     "x": 44,
+     "y": 120,
+     "w": 164,
+     "h": 22
+    },
+    {
+     "x": 44,
+     "y": 280,
+     "w": 201,
+     "h": 22
+    },
+    {
+     "x": 44,
+     "y": 310,
+     "w": 124,
+     "h": 22
+    }
+   ]
+  },
+  {
+   "t": 6.763,
+   "type": "tap",
+   "x": 195,
+   "y": 397,
+   "w": 358,
+   "h": 44,
+   "label": "addButton"
+  },
+  {
+   "t": 6.792,
+   "type": "mark",
+   "label": "toast",
+   "rects": [
+    {
+     "x": 98,
+     "y": 682,
+     "w": 195,
+     "h": 83
+    }
+   ]
+  }
+ ],
+ "error": null
+}

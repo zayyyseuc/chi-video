@@ -1,0 +1,1102 @@
+{
+  "width": 1280,
+  "height": 720,
+  "scenes": [
+    {
+      "file": "svg/01-arrival-lobby.svg",
+      "title": "会场入口与签到台",
+      "description": "Arrival and registration lobby",
+      "storyboard": "S2–S3",
+      "layers": [
+        {
+          "name": "floor-lines",
+          "label": "Floor lines",
+          "id": "chi01-floor-lines",
+          "parent": null,
+          "pivot": null,
+          "opacity": 1
+        },
+        {
+          "name": "entry-architecture",
+          "label": "Entrance and glazing",
+          "id": "chi01-entry-architecture",
+          "parent": null,
+          "pivot": [
+            297,
+            579
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "entry-sign",
+          "label": "Conference entrance sign",
+          "id": "chi01-entry-sign",
+          "parent": null,
+          "pivot": [
+            269,
+            201
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "queue-left",
+          "label": "Queue post left",
+          "id": "chi01-queue-left",
+          "parent": null,
+          "pivot": [
+            488,
+            609
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "queue-strap",
+          "label": "Queue strap",
+          "id": "chi01-queue-strap",
+          "parent": null,
+          "pivot": [
+            547,
+            481
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "queue-right",
+          "label": "Queue post right",
+          "id": "chi01-queue-right",
+          "parent": null,
+          "pivot": [
+            606,
+            609
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "registration-counter",
+          "label": "Registration counter",
+          "id": "chi01-registration-counter",
+          "parent": null,
+          "pivot": [
+            896,
+            589
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "information-placard",
+          "label": "Information desk sign",
+          "id": "chi01-information-placard",
+          "parent": null,
+          "pivot": [
+            1009,
+            415
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "lanyards",
+          "label": "Badges and lanyards",
+          "id": "chi01-lanyards",
+          "parent": null,
+          "pivot": [
+            819,
+            411
+          ],
+          "opacity": 1
+        }
+      ],
+      "viewBox": [
+        0,
+        0,
+        1280,
+        720
+      ]
+    },
+    {
+      "file": "svg/02-program-board.svg",
+      "title": "会议日程与字幕提示",
+      "description": "Program board with caption indicators",
+      "storyboard": "S4–S5",
+      "layers": [
+        {
+          "name": "floor-lines",
+          "label": "Floor lines",
+          "id": "chi02-floor-lines",
+          "parent": null,
+          "pivot": null,
+          "opacity": 1
+        },
+        {
+          "name": "program-board",
+          "label": "Schedule board and supports",
+          "id": "chi02-program-board",
+          "parent": null,
+          "pivot": [
+            474,
+            594
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "time-grid",
+          "label": "Schedule time guides",
+          "id": "chi02-time-grid",
+          "parent": null,
+          "pivot": null,
+          "opacity": 1
+        },
+        {
+          "name": "opening-card",
+          "label": "Opening session",
+          "id": "chi02-opening-card",
+          "parent": null,
+          "pivot": [
+            498,
+            272
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "papers-card",
+          "label": "Paper session",
+          "id": "chi02-papers-card",
+          "parent": null,
+          "pivot": [
+            498,
+            353
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "community-card",
+          "label": "Community meetup",
+          "id": "chi02-community-card",
+          "parent": null,
+          "pivot": [
+            498,
+            434
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "legend-stand",
+          "label": "Caption and route legend stand",
+          "id": "chi02-legend-stand",
+          "parent": null,
+          "pivot": [
+            966,
+            586
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "caption-legend",
+          "label": "Live captions symbol",
+          "id": "chi02-caption-legend",
+          "parent": null,
+          "pivot": [
+            952,
+            387
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "route-legend",
+          "label": "Step-free route symbol",
+          "id": "chi02-route-legend",
+          "parent": null,
+          "pivot": [
+            955,
+            451
+          ],
+          "opacity": 1
+        }
+      ],
+      "viewBox": [
+        0,
+        0,
+        1280,
+        720
+      ]
+    },
+    {
+      "file": "svg/03-step-free-elevator.svg",
+      "title": "无台阶路线与电梯",
+      "description": "Step-free elevator corridor",
+      "storyboard": "S6",
+      "layers": [
+        {
+          "name": "corridor-lines",
+          "label": "Corridor and floor",
+          "id": "chi03-corridor-lines",
+          "parent": null,
+          "pivot": null,
+          "opacity": 1
+        },
+        {
+          "name": "elevator-frame",
+          "label": "Elevator jamb and lintel",
+          "id": "chi03-elevator-frame",
+          "parent": null,
+          "pivot": [
+            623,
+            562
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "elevator-cabin",
+          "label": "Cabin behind sliding doors",
+          "id": "chi03-elevator-cabin",
+          "parent": null,
+          "pivot": [
+            617,
+            561
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "sliding-doors",
+          "label": "Sliding doors with opening mask",
+          "id": "chi03-sliding-doors",
+          "parent": null,
+          "pivot": [
+            614,
+            398
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "door-left",
+          "label": "Left sliding door",
+          "id": "chi03-door-left",
+          "parent": "sliding-doors",
+          "pivot": [
+            505,
+            397
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "door-right",
+          "label": "Right sliding door",
+          "id": "chi03-door-right",
+          "parent": "sliding-doors",
+          "pivot": [
+            720,
+            397
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "threshold",
+          "label": "Threshold and door tracks",
+          "id": "chi03-threshold",
+          "parent": null,
+          "pivot": null,
+          "opacity": 1
+        },
+        {
+          "name": "level-indicator",
+          "label": "Floor indicator",
+          "id": "chi03-level-indicator",
+          "parent": null,
+          "pivot": [
+            614,
+            162
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "call-button-panel",
+          "label": "Call button panel",
+          "id": "chi03-call-button-panel",
+          "parent": null,
+          "pivot": [
+            929,
+            388
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "call-up",
+          "label": "Up button",
+          "id": "chi03-call-up",
+          "parent": "call-button-panel",
+          "pivot": [
+            928,
+            363
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "call-down",
+          "label": "Down button",
+          "id": "chi03-call-down",
+          "parent": "call-button-panel",
+          "pivot": [
+            928,
+            411
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "step-free-sign",
+          "label": "Step-free wayfinding sign",
+          "id": "chi03-step-free-sign",
+          "parent": null,
+          "pivot": [
+            1081,
+            326
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "route-line",
+          "label": "Dotted route cue",
+          "id": "chi03-route-line",
+          "parent": null,
+          "pivot": [
+            266,
+            610
+          ],
+          "opacity": 1
+        }
+      ],
+      "viewBox": [
+        0,
+        0,
+        1280,
+        720
+      ]
+    },
+    {
+      "file": "svg/04-quiet-room.svg",
+      "title": "安静室",
+      "description": "Quiet room and seating",
+      "storyboard": "S6",
+      "layers": [
+        {
+          "name": "floor-lines",
+          "label": "Room horizon and floor",
+          "id": "chi04-floor-lines",
+          "parent": null,
+          "pivot": null,
+          "opacity": 1
+        },
+        {
+          "name": "quiet-room-door",
+          "label": "Quiet room door and frame",
+          "id": "chi04-quiet-room-door",
+          "parent": null,
+          "pivot": [
+            962,
+            570
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "quiet-room-sign",
+          "label": "Quiet room sign",
+          "id": "chi04-quiet-room-sign",
+          "parent": null,
+          "pivot": [
+            970,
+            283
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "rug",
+          "label": "Rug under seating",
+          "id": "chi04-rug",
+          "parent": null,
+          "pivot": [
+            460,
+            584
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "floor-lamp",
+          "label": "Floor lamp",
+          "id": "chi04-floor-lamp",
+          "parent": null,
+          "pivot": [
+            191,
+            573
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "seat-left",
+          "label": "Left lounge chair",
+          "id": "chi04-seat-left",
+          "parent": null,
+          "pivot": [
+            320,
+            493
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "seat-right",
+          "label": "Right lounge chair",
+          "id": "chi04-seat-right",
+          "parent": null,
+          "pivot": [
+            593,
+            493
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "side-table",
+          "label": "Quiet room side table",
+          "id": "chi04-side-table",
+          "parent": null,
+          "pivot": [
+            453,
+            538
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "table-book",
+          "label": "Book on the side table",
+          "id": "chi04-table-book",
+          "parent": null,
+          "pivot": [
+            450,
+            519
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "room-plant",
+          "label": "Plant beside the door",
+          "id": "chi04-room-plant",
+          "parent": null,
+          "pivot": [
+            755,
+            572
+          ],
+          "opacity": 1
+        }
+      ],
+      "viewBox": [
+        0,
+        0,
+        1280,
+        720
+      ]
+    },
+    {
+      "file": "svg/05-access-facilities.svg",
+      "title": "无障碍设施走廊",
+      "description": "Accessible facilities corridor",
+      "storyboard": "S6–S7",
+      "layers": [
+        {
+          "name": "floor-lines",
+          "label": "Hallway and floor",
+          "id": "chi05-floor-lines",
+          "parent": null,
+          "pivot": null,
+          "opacity": 1
+        },
+        {
+          "name": "access-placard",
+          "label": "Facilities direction placard",
+          "id": "chi05-access-placard",
+          "parent": null,
+          "pivot": [
+            631,
+            131
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "restroom",
+          "label": "Accessible Restroom assembly",
+          "id": "chi05-restroom",
+          "parent": null,
+          "pivot": [
+            288,
+            551
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "restroom-frame",
+          "label": "Door frame",
+          "id": "chi05-restroom-frame",
+          "parent": "restroom",
+          "pivot": null,
+          "opacity": 1
+        },
+        {
+          "name": "restroom-leaf",
+          "label": "Door leaf",
+          "id": "chi05-restroom-leaf",
+          "parent": "restroom",
+          "pivot": [
+            179,
+            398
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "restroom-sign",
+          "label": "Accessible Restroom door sign",
+          "id": "chi05-restroom-sign",
+          "parent": "restroom-leaf",
+          "pivot": [
+            287,
+            347
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "prayer",
+          "label": "Prayer Room assembly",
+          "id": "chi05-prayer",
+          "parent": null,
+          "pivot": [
+            638,
+            551
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "prayer-frame",
+          "label": "Door frame",
+          "id": "chi05-prayer-frame",
+          "parent": "prayer",
+          "pivot": null,
+          "opacity": 1
+        },
+        {
+          "name": "prayer-leaf",
+          "label": "Door leaf",
+          "id": "chi05-prayer-leaf",
+          "parent": "prayer",
+          "pivot": [
+            529,
+            398
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "prayer-sign",
+          "label": "Prayer Room door sign",
+          "id": "chi05-prayer-sign",
+          "parent": "prayer-leaf",
+          "pivot": [
+            637,
+            347
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "lactation",
+          "label": "Lactation Room assembly",
+          "id": "chi05-lactation",
+          "parent": null,
+          "pivot": [
+            989,
+            551
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "lactation-frame",
+          "label": "Door frame",
+          "id": "chi05-lactation-frame",
+          "parent": "lactation",
+          "pivot": null,
+          "opacity": 1
+        },
+        {
+          "name": "lactation-leaf",
+          "label": "Door leaf",
+          "id": "chi05-lactation-leaf",
+          "parent": "lactation",
+          "pivot": [
+            880,
+            398
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "lactation-sign",
+          "label": "Lactation Room door sign",
+          "id": "chi05-lactation-sign",
+          "parent": "lactation-leaf",
+          "pivot": [
+            988,
+            347
+          ],
+          "opacity": 1
+        }
+      ],
+      "viewBox": [
+        0,
+        0,
+        1280,
+        720
+      ]
+    },
+    {
+      "file": "svg/06-captioned-session-hall.svg",
+      "title": "讲座厅与实时字幕投影",
+      "description": "Session hall and captioned projection",
+      "storyboard": "S4 / S7 场景延伸",
+      "layers": [
+        {
+          "name": "floor-lines",
+          "label": "Lecture hall floor",
+          "id": "chi06-floor-lines",
+          "parent": null,
+          "pivot": null,
+          "opacity": 1
+        },
+        {
+          "name": "stage",
+          "label": "Stage riser",
+          "id": "chi06-stage",
+          "parent": null,
+          "pivot": [
+            667,
+            543
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "projection-screen",
+          "label": "Projection screen assembly",
+          "id": "chi06-projection-screen",
+          "parent": null,
+          "pivot": [
+            505,
+            147
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "screen-frame",
+          "label": "Screen housing and canvas",
+          "id": "chi06-screen-frame",
+          "parent": "projection-screen",
+          "pivot": [
+            508,
+            165
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "slide-content",
+          "label": "Presentation content",
+          "id": "chi06-slide-content",
+          "parent": "projection-screen",
+          "pivot": [
+            512,
+            253
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "captions",
+          "label": "Independent caption overlay",
+          "id": "chi06-captions",
+          "parent": "projection-screen",
+          "pivot": [
+            505,
+            363
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "lectern",
+          "label": "Lectern body",
+          "id": "chi06-lectern",
+          "parent": null,
+          "pivot": [
+            956,
+            485
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "lectern-microphone",
+          "label": "Gooseneck microphone",
+          "id": "chi06-lectern-microphone",
+          "parent": null,
+          "pivot": [
+            963,
+            344
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "audience-seats",
+          "label": "Empty audience seating",
+          "id": "chi06-audience-seats",
+          "parent": null,
+          "pivot": [
+            919,
+            600
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "seat-1",
+          "label": "Empty chair 1",
+          "id": "chi06-seat-1",
+          "parent": "audience-seats",
+          "pivot": [
+            712,
+            531
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "seat-2",
+          "label": "Empty chair 2",
+          "id": "chi06-seat-2",
+          "parent": "audience-seats",
+          "pivot": [
+            859,
+            527
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "seat-3",
+          "label": "Empty chair 3",
+          "id": "chi06-seat-3",
+          "parent": "audience-seats",
+          "pivot": [
+            1007,
+            523
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "seat-4",
+          "label": "Empty chair 4",
+          "id": "chi06-seat-4",
+          "parent": "audience-seats",
+          "pivot": [
+            604,
+            594
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "seat-5",
+          "label": "Empty chair 5",
+          "id": "chi06-seat-5",
+          "parent": "audience-seats",
+          "pivot": [
+            778,
+            593
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "seat-6",
+          "label": "Empty chair 6",
+          "id": "chi06-seat-6",
+          "parent": "audience-seats",
+          "pivot": [
+            954,
+            591
+          ],
+          "opacity": 1
+        }
+      ],
+      "viewBox": [
+        0,
+        0,
+        1280,
+        720
+      ]
+    },
+    {
+      "file": "svg/07-access-workstation.svg",
+      "title": "显示设置与读屏工作台",
+      "description": "Display and screen-reader workstation",
+      "storyboard": "S8–S10",
+      "layers": [
+        {
+          "name": "floor-lines",
+          "label": "Wall and floor lines",
+          "id": "chi07-floor-lines",
+          "parent": null,
+          "pivot": null,
+          "opacity": 1
+        },
+        {
+          "name": "table",
+          "label": "Work table",
+          "id": "chi07-table",
+          "parent": null,
+          "pivot": [
+            679,
+            575
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "empty-chair",
+          "label": "Empty task chair",
+          "id": "chi07-empty-chair",
+          "parent": null,
+          "pivot": [
+            176,
+            585
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "laptop",
+          "label": "Laptop assembly",
+          "id": "chi07-laptop",
+          "parent": null,
+          "pivot": [
+            565,
+            443
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "laptop-body",
+          "label": "Laptop screen and casing",
+          "id": "chi07-laptop-body",
+          "parent": "laptop",
+          "pivot": [
+            560,
+            416
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "display-preview",
+          "label": "Large text screen overlay",
+          "id": "chi07-display-preview",
+          "parent": "laptop",
+          "pivot": [
+            548,
+            307
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "rtl-preview",
+          "label": "Optional RTL screen overlay",
+          "id": "chi07-rtl-preview",
+          "parent": "laptop",
+          "pivot": [
+            551,
+            300
+          ],
+          "opacity": 0
+        },
+        {
+          "name": "external-keyboard",
+          "label": "External keyboard for keyboard-only demo",
+          "id": "chi07-external-keyboard",
+          "parent": null,
+          "pivot": [
+            629,
+            461
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "phone-stand",
+          "label": "Mobile device stand",
+          "id": "chi07-phone-stand",
+          "parent": null,
+          "pivot": [
+            959,
+            428
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "phone",
+          "label": "VoiceOver phone assembly",
+          "id": "chi07-phone",
+          "parent": null,
+          "pivot": [
+            960,
+            400
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "voiceover-waves",
+          "label": "VoiceOver feedback accents",
+          "id": "chi07-voiceover-waves",
+          "parent": null,
+          "pivot": [
+            1019,
+            310
+          ],
+          "opacity": 1
+        }
+      ],
+      "viewBox": [
+        0,
+        0,
+        1280,
+        720
+      ]
+    },
+    {
+      "file": "svg/08-meetup-info-corner.svg",
+      "title": "交流区与会议信息台",
+      "description": "Networking lounge and conference information",
+      "storyboard": "S11",
+      "layers": [
+        {
+          "name": "floor-lines",
+          "label": "Lounge floor",
+          "id": "chi08-floor-lines",
+          "parent": null,
+          "pivot": null,
+          "opacity": 1
+        },
+        {
+          "name": "networking-sign",
+          "label": "Meetup area sign",
+          "id": "chi08-networking-sign",
+          "parent": null,
+          "pivot": [
+            343,
+            234
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "lounge-rug",
+          "label": "Lounge rug",
+          "id": "chi08-lounge-rug",
+          "parent": null,
+          "pivot": [
+            458,
+            583
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "seat-left",
+          "label": "Empty lounge chair left",
+          "id": "chi08-seat-left",
+          "parent": null,
+          "pivot": [
+            309,
+            481
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "seat-right",
+          "label": "Empty lounge chair right",
+          "id": "chi08-seat-right",
+          "parent": null,
+          "pivot": [
+            621,
+            481
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "coffee-table",
+          "label": "Coffee table",
+          "id": "chi08-coffee-table",
+          "parent": null,
+          "pivot": [
+            465,
+            562
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "notepad",
+          "label": "Meeting notepad",
+          "id": "chi08-notepad",
+          "parent": null,
+          "pivot": [
+            432,
+            526
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "cup",
+          "label": "Cup on the coffee table",
+          "id": "chi08-cup",
+          "parent": null,
+          "pivot": [
+            500,
+            522
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "info-kiosk",
+          "label": "Conference info kiosk",
+          "id": "chi08-info-kiosk",
+          "parent": null,
+          "pivot": [
+            961,
+            575
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "people-bookmark",
+          "label": "People recommendation and bookmark cue",
+          "id": "chi08-people-bookmark",
+          "parent": null,
+          "pivot": [
+            949,
+            332
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "ask-chi-link",
+          "label": "Ask CHI source-link cue",
+          "id": "chi08-ask-chi-link",
+          "parent": null,
+          "pivot": [
+            954,
+            410
+          ],
+          "opacity": 1
+        },
+        {
+          "name": "info-plant",
+          "label": "Networking area plant",
+          "id": "chi08-info-plant",
+          "parent": null,
+          "pivot": [
+            1151,
+            581
+          ],
+          "opacity": 1
+        }
+      ],
+      "viewBox": [
+        0,
+        0,
+        1280,
+        720
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+ "clip": "handoffs",
+ "device": "mobile",
+ "fps": 30,
+ "width": 1170,
+ "height": 2532,
+ "css": {
+  "width": 390,
+  "height": 844
+ },
+ "duration": 7.581,
+ "duration_frames": 227,
+ "start_url": "program/?session=healthcare-handoffs",
+ "events": [
+  {
+   "t": 0.817,
+   "type": "scroll",
+   "from": 0,
+   "to": 444,
+   "t1": 2.424
+  },
+  {
+   "t": 2.424,
+   "type": "mark",
+   "label": "noStepFree",
+   "rects": [
+    {
+     "x": 44,
+     "y": 90,
+     "w": 163,
+     "h": 22
+    }
+   ]
+  }
+ ],
+ "error": null
+}

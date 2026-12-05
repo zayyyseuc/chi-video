@@ -1,0 +1,59 @@
+{
+ "clip": "ask",
+ "fps": 30,
+ "width": 1170,
+ "height": 2532,
+ "css": {
+  "width": 390,
+  "height": 844
+ },
+ "duration": 13.435,
+ "duration_frames": 403,
+ "start_url": "program/",
+ "events": [
+  {
+   "t": 1.543,
+   "type": "tap",
+   "x": 348,
+   "y": 742,
+   "w": 52,
+   "h": 52,
+   "label": "askLauncher"
+  },
+  {
+   "t": 3.314,
+   "type": "tap",
+   "x": 177,
+   "y": 802,
+   "w": 304,
+   "h": 51,
+   "label": "askInput"
+  },
+  {
+   "t": 3.547,
+   "type": "type",
+   "text": "Which AI session today is step-free and quiet?",
+   "t1": 6.244
+  },
+  {
+   "t": 6.244,
+   "type": "key",
+   "key": "Enter"
+  },
+  {
+   "t": 6.259,
+   "type": "mark",
+   "label": "answer"
+  },
+  {
+   "t": 10.497,
+   "type": "tap",
+   "x": 104,
+   "y": 551,
+   "w": 175,
+   "h": 105,
+   "label": "sourceCard"
+  }
+ ],
+ "error": null
+}

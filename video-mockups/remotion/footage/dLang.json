@@ -1,0 +1,49 @@
+{
+ "clip": "dLang",
+ "device": "desktop",
+ "fps": 30,
+ "width": 2880,
+ "height": 1800,
+ "css": {
+  "width": 1440,
+  "height": 900
+ },
+ "duration": 12.374,
+ "duration_frames": 371,
+ "start_url": "program/",
+ "events": [
+  {
+   "t": 1.958,
+   "type": "click",
+   "x": 206,
+   "y": 855,
+   "w": 30,
+   "h": 32,
+   "label": "languageButton"
+  },
+  {
+   "t": 3.408,
+   "type": "click",
+   "x": 124,
+   "y": 450,
+   "w": 217,
+   "h": 39,
+   "label": "langZh"
+  },
+  {
+   "t": 6.92,
+   "type": "mark",
+   "label": "languageButton2"
+  },
+  {
+   "t": 8.457,
+   "type": "click",
+   "x": 124,
+   "y": 631,
+   "w": 217,
+   "h": 39,
+   "label": "langAr"
+  }
+ ],
+ "error": null
+}

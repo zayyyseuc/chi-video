@@ -1,0 +1,56 @@
+{
+ "clip": "keyboard",
+ "fps": 30,
+ "width": 1170,
+ "height": 2532,
+ "css": {
+  "width": 390,
+  "height": 844
+ },
+ "duration": 8.576,
+ "duration_frames": 257,
+ "start_url": "my/",
+ "events": [
+  {
+   "t": 1.001,
+   "type": "key",
+   "key": "Tab"
+  },
+  {
+   "t": 1.72,
+   "type": "key",
+   "key": "Tab"
+  },
+  {
+   "t": 2.429,
+   "type": "key",
+   "key": "Tab"
+  },
+  {
+   "t": 3.134,
+   "type": "key",
+   "key": "Tab"
+  },
+  {
+   "t": 3.843,
+   "type": "key",
+   "key": "Tab"
+  },
+  {
+   "t": 4.55,
+   "type": "key",
+   "key": "Tab"
+  },
+  {
+   "t": 5.258,
+   "type": "key",
+   "key": "Tab"
+  },
+  {
+   "t": 5.963,
+   "type": "key",
+   "key": "Tab"
+  }
+ ],
+ "error": null
+}

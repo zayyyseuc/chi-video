@@ -1,0 +1,131 @@
+{
+ "clip": "welcome",
+ "fps": 30,
+ "width": 1170,
+ "height": 2532,
+ "css": {
+  "width": 390,
+  "height": 844
+ },
+ "duration": 22.879,
+ "duration_frames": 686,
+ "start_url": "welcome/",
+ "events": [
+  {
+   "t": 1.547,
+   "type": "tap",
+   "x": 195,
+   "y": 271,
+   "w": 358,
+   "h": 48,
+   "label": "nameInput"
+  },
+  {
+   "t": 1.768,
+   "type": "type",
+   "text": "Lin",
+   "t1": 2.043
+  },
+  {
+   "t": 3.464,
+   "type": "tap",
+   "x": 311,
+   "y": 529,
+   "w": 127,
+   "h": 48,
+   "label": "continue"
+  },
+  {
+   "t": 5.096,
+   "type": "tap",
+   "x": 104,
+   "y": 421,
+   "w": 175,
+   "h": 87,
+   "label": "rolePhd"
+  },
+  {
+   "t": 6.731,
+   "type": "tap",
+   "x": 311,
+   "y": 816,
+   "w": 127,
+   "h": 48,
+   "label": "continue"
+  },
+  {
+   "t": 8.365,
+   "type": "tap",
+   "x": 104,
+   "y": 317,
+   "w": 175,
+   "h": 48,
+   "label": "interestHai"
+  },
+  {
+   "t": 9.497,
+   "type": "tap",
+   "x": 287,
+   "y": 317,
+   "w": 175,
+   "h": 48,
+   "label": "interestAccess"
+  },
+  {
+   "t": 11.132,
+   "type": "tap",
+   "x": 311,
+   "y": 661,
+   "w": 127,
+   "h": 48,
+   "label": "continue"
+  },
+  {
+   "t": 12.041,
+   "type": "mark",
+   "label": "needsStep"
+  },
+  {
+   "t": 13.562,
+   "type": "tap",
+   "x": 104,
+   "y": 369,
+   "w": 175,
+   "h": 87,
+   "label": "stepFree"
+  },
+  {
+   "t": 15.197,
+   "type": "tap",
+   "x": 287,
+   "y": 464,
+   "w": 175,
+   "h": 87,
+   "label": "lowSensory"
+  },
+  {
+   "t": 16.83,
+   "type": "tap",
+   "x": 287,
+   "y": 369,
+   "w": 175,
+   "h": 87,
+   "label": "captions"
+  },
+  {
+   "t": 17.735,
+   "type": "mark",
+   "label": "optionalLine"
+  },
+  {
+   "t": 20.964,
+   "type": "tap",
+   "x": 255,
+   "y": 677,
+   "w": 239,
+   "h": 48,
+   "label": "finish"
+  }
+ ],
+ "error": null
+}

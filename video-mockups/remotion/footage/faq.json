@@ -1,0 +1,23 @@
+{
+ "clip": "faq",
+ "fps": 30,
+ "width": 1170,
+ "height": 2532,
+ "css": {
+  "width": 390,
+  "height": 844
+ },
+ "duration": 6.544,
+ "duration_frames": 196,
+ "start_url": "accessibility/",
+ "events": [
+  {
+   "t": 0.834,
+   "type": "scroll",
+   "from": 0,
+   "to": 656,
+   "t1": 2.64
+  }
+ ],
+ "error": null
+}

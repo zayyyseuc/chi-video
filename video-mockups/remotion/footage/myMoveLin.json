@@ -1,0 +1,46 @@
+{
+ "clip": "myMoveLin",
+ "device": "mobile",
+ "fps": 30,
+ "width": 1170,
+ "height": 2532,
+ "css": {
+  "width": 390,
+  "height": 844
+ },
+ "duration": 9.047,
+ "duration_frames": 271,
+ "start_url": "my/",
+ "events": [
+  {
+   "t": 0.816,
+   "type": "scroll",
+   "from": 0,
+   "to": 449,
+   "t1": 2.422
+  },
+  {
+   "t": 2.422,
+   "type": "mark",
+   "label": "moveText",
+   "rects": [
+    {
+     "x": 16,
+     "y": 283,
+     "w": 358,
+     "h": 59
+    }
+   ]
+  },
+  {
+   "t": 6.641,
+   "type": "tap",
+   "x": 103,
+   "y": 324,
+   "w": 62,
+   "h": 17,
+   "label": "directions"
+  }
+ ],
+ "error": null
+}

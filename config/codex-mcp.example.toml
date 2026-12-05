@@ -1,0 +1,13 @@
+# Pick the servers needed for the work and merge their tables into Codex config.
+[mcp_servers.launchscene]
+url = "https://launchscene.app/api/mcp"
+
+[mcp_servers.TalkToFigma]
+command = "bunx"
+args = ["cursor-talk-to-figma-mcp@0.3.5"]
+enabled = false
+
+[mcp_servers.Vibma]
+command = "npx"
+args = ["-y", "@ufira/vibma@1.1.5"]
+enabled = false

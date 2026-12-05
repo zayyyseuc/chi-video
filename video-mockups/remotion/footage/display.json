@@ -1,0 +1,97 @@
+{
+ "clip": "display",
+ "fps": 30,
+ "width": 1170,
+ "height": 2532,
+ "css": {
+  "width": 390,
+  "height": 844
+ },
+ "duration": 22.632,
+ "duration_frames": 679,
+ "start_url": "program/",
+ "events": [
+  {
+   "t": 1.568,
+   "type": "tap",
+   "x": 352,
+   "y": 29,
+   "w": 44,
+   "h": 44,
+   "label": "menu"
+  },
+  {
+   "t": 3.034,
+   "type": "tap",
+   "x": 224,
+   "y": 799,
+   "w": 30,
+   "h": 32,
+   "label": "displayButton"
+  },
+  {
+   "t": 4.817,
+   "type": "tap",
+   "x": 193,
+   "y": 515,
+   "w": 104,
+   "h": 84,
+   "label": "presetLarger"
+  },
+  {
+   "t": 7.4,
+   "type": "tap",
+   "x": 323,
+   "y": 457,
+   "w": 107,
+   "h": 121,
+   "label": "presetContrast"
+  },
+  {
+   "t": 9.985,
+   "type": "tap",
+   "x": 83,
+   "y": 605,
+   "w": 104,
+   "h": 84,
+   "label": "presetReading"
+  },
+  {
+   "t": 12.567,
+   "type": "tap",
+   "x": 193,
+   "y": 600,
+   "w": 104,
+   "h": 93,
+   "label": "presetCalm"
+  },
+  {
+   "t": 15.131,
+   "type": "tap",
+   "x": 193,
+   "y": 682,
+   "w": 324,
+   "h": 43,
+   "label": "customize"
+  },
+  {
+   "t": 16.766,
+   "type": "tap",
+   "x": 274,
+   "y": 542,
+   "w": 161,
+   "h": 54,
+   "label": "fontOpenDyslexic"
+  },
+  {
+   "t": 19.716,
+   "type": "tap",
+   "x": 352,
+   "y": 29,
+   "w": 44,
+   "h": 44,
+   "label": "closePanel"
+  }
+ ],
+ "error": null
+}

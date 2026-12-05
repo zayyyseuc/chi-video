@@ -1,0 +1,1906 @@
+{
+  "scenes": [
+    {
+      "file": "svg/01-arrival.svg",
+      "title": "初到会场",
+      "scene": 1,
+      "viewBox": [
+        -20,
+        -20,
+        764,
+        591
+      ],
+      "layers": {
+        "signpost": {
+          "id": "s01-signpost",
+          "pivot": null
+        },
+        "effects": {
+          "id": "s01-effects",
+          "pivot": null
+        },
+        "phone": {
+          "id": "s01-phone",
+          "pivot": [
+            406,
+            358
+          ]
+        },
+        "lin-forearm-a": {
+          "id": "s01-lin-forearm-a",
+          "pivot": [
+            269,
+            152
+          ]
+        },
+        "lin-head": {
+          "id": "s01-lin-head",
+          "pivot": [
+            359,
+            164
+          ]
+        },
+        "lin-arm-a": {
+          "id": "s01-lin-arm-a",
+          "pivot": [
+            316,
+            179
+          ]
+        },
+        "lin-forearm-b": {
+          "id": "s01-lin-forearm-b",
+          "pivot": [
+            417,
+            258
+          ]
+        },
+        "lin-arm-b": {
+          "id": "s01-lin-arm-b",
+          "pivot": [
+            397,
+            191
+          ]
+        },
+        "lin-leg-a": {
+          "id": "s01-lin-leg-a",
+          "pivot": [
+            328,
+            320
+          ]
+        },
+        "lin-leg-b": {
+          "id": "s01-lin-leg-b",
+          "pivot": [
+            374,
+            326
+          ]
+        },
+        "ground": {
+          "id": "s01-ground",
+          "pivot": null
+        },
+        "lin-torso": {
+          "id": "s01-lin-torso",
+          "pivot": [
+            356,
+            282
+          ]
+        },
+        "stage-ground": {
+          "id": "s01-stage-ground",
+          "pivot": null
+        },
+        "props": {
+          "id": "s01-props",
+          "pivot": null
+        },
+        "lin": {
+          "id": "s01-lin",
+          "pivot": [
+            356,
+            282
+          ]
+        },
+        "accents": {
+          "id": "s01-accents",
+          "pivot": null
+        }
+      },
+      "sha256": "980b31c68e6ff993f37719a50c5476247113290fb48e962be3f889a764315b50"
+    },
+    {
+      "file": "svg/02-access-preferences.svg",
+      "title": "设置无障碍需求",
+      "scene": 2,
+      "viewBox": [
+        -20,
+        -20,
+        764,
+        591
+      ],
+      "layers": {
+        "access-icons": {
+          "id": "s02-access-icons",
+          "pivot": null
+        },
+        "effects": {
+          "id": "s02-effects",
+          "pivot": null
+        },
+        "phone": {
+          "id": "s02-phone",
+          "pivot": [
+            253,
+            226
+          ]
+        },
+        "lin-head": {
+          "id": "s02-lin-head",
+          "pivot": [
+            354,
+            175
+          ]
+        },
+        "lin-forearm-b": {
+          "id": "s02-lin-forearm-b",
+          "pivot": [
+            319,
+            238
+          ]
+        },
+        "lin-forearm-a": {
+          "id": "s02-lin-forearm-a",
+          "pivot": [
+            329,
+            254
+          ]
+        },
+        "lin-arm-a": {
+          "id": "s02-lin-arm-a",
+          "pivot": [
+            365,
+            197
+          ]
+        },
+        "lin-leg-a": {
+          "id": "s02-lin-leg-a",
+          "pivot": [
+            343,
+            326
+          ]
+        },
+        "ground": {
+          "id": "s02-ground",
+          "pivot": null
+        },
+        "lin-torso": {
+          "id": "s02-lin-torso",
+          "pivot": [
+            341,
+            267
+          ]
+        },
+        "stage-ground": {
+          "id": "s02-stage-ground",
+          "pivot": null
+        },
+        "lin": {
+          "id": "s02-lin",
+          "pivot": [
+            341,
+            267
+          ]
+        },
+        "accents": {
+          "id": "s02-accents",
+          "pivot": null
+        }
+      },
+      "sha256": "731d000d6be18ed6674425cdeb7d04010a1ef4497a3832327f02d4094028b87d"
+    },
+    {
+      "file": "svg/03-session-choice.svg",
+      "title": "查看字幕与场次提醒",
+      "scene": 3,
+      "viewBox": [
+        -20,
+        -20,
+        764,
+        591
+      ],
+      "layers": {
+        "session-icons": {
+          "id": "s03-session-icons",
+          "pivot": null
+        },
+        "effects": {
+          "id": "s03-effects",
+          "pivot": null
+        },
+        "phone": {
+          "id": "s03-phone",
+          "pivot": [
+            439,
+            226
+          ]
+        },
+        "lin-head": {
+          "id": "s03-lin-head",
+          "pivot": [
+            342,
+            204
+          ]
+        },
+        "lin-forearm-a": {
+          "id": "s03-lin-forearm-a",
+          "pivot": [
+            300,
+            303
+          ]
+        },
+        "lin-arm-a": {
+          "id": "s03-lin-arm-a",
+          "pivot": [
+            285,
+            220
+          ]
+        },
+        "lin-forearm-b": {
+          "id": "s03-lin-forearm-b",
+          "pivot": [
+            394,
+            311
+          ]
+        },
+        "lin-arm-b": {
+          "id": "s03-lin-arm-b",
+          "pivot": [
+            366,
+            266
+          ]
+        },
+        "lin-leg-a": {
+          "id": "s03-lin-leg-a",
+          "pivot": [
+            283,
+            327
+          ]
+        },
+        "lin-leg-b": {
+          "id": "s03-lin-leg-b",
+          "pivot": [
+            351,
+            329
+          ]
+        },
+        "chair": {
+          "id": "s03-chair",
+          "pivot": null
+        },
+        "chair-brace": {
+          "id": "s03-chair-brace",
+          "pivot": null
+        },
+        "ground": {
+          "id": "s03-ground",
+          "pivot": null
+        },
+        "lin-torso": {
+          "id": "s03-lin-torso",
+          "pivot": [
+            337,
+            324
+          ]
+        },
+        "stage-ground": {
+          "id": "s03-stage-ground",
+          "pivot": null
+        },
+        "props": {
+          "id": "s03-props",
+          "pivot": null
+        },
+        "lin": {
+          "id": "s03-lin",
+          "pivot": [
+            337,
+            324
+          ]
+        },
+        "accents": {
+          "id": "s03-accents",
+          "pivot": null
+        }
+      },
+      "sha256": "ab66273f1ae8ed41c60a90e344cea90253894a70a83484fc0f027ec20bbadff3"
+    },
+    {
+      "file": "svg/04-compare-programs.svg",
+      "title": "和 Sam 比较日程",
+      "scene": 4,
+      "viewBox": [
+        -20,
+        -20,
+        764,
+        591
+      ],
+      "layers": {
+        "effects": {
+          "id": "s04-effects",
+          "pivot": null
+        },
+        "lin-phone": {
+          "id": "s04-lin-phone",
+          "pivot": [
+            230,
+            162
+          ]
+        },
+        "sam-phone": {
+          "id": "s04-sam-phone",
+          "pivot": [
+            425,
+            213
+          ]
+        },
+        "lin-head": {
+          "id": "s04-lin-head",
+          "pivot": [
+            145,
+            155
+          ]
+        },
+        "lin-forearm-a": {
+          "id": "s04-lin-forearm-a",
+          "pivot": [
+            61,
+            236
+          ]
+        },
+        "lin-arm-a": {
+          "id": "s04-lin-arm-a",
+          "pivot": [
+            96,
+            175
+          ]
+        },
+        "lin-forearm-b": {
+          "id": "s04-lin-forearm-b",
+          "pivot": [
+            211,
+            240
+          ]
+        },
+        "lin-arm-b": {
+          "id": "s04-lin-arm-b",
+          "pivot": [
+            178,
+            177
+          ]
+        },
+        "lin-leg-a": {
+          "id": "s04-lin-leg-a",
+          "pivot": [
+            110,
+            323
+          ]
+        },
+        "lin-leg-b": {
+          "id": "s04-lin-leg-b",
+          "pivot": [
+            170,
+            323
+          ]
+        },
+        "sam-head": {
+          "id": "s04-sam-head",
+          "pivot": [
+            433,
+            158
+          ]
+        },
+        "sam-forearm-a": {
+          "id": "s04-sam-forearm-a",
+          "pivot": [
+            355,
+            237
+          ]
+        },
+        "sam-arm-a": {
+          "id": "s04-sam-arm-a",
+          "pivot": [
+            392,
+            173
+          ]
+        },
+        "sam-forearm-b": {
+          "id": "s04-sam-forearm-b",
+          "pivot": [
+            498,
+            249
+          ]
+        },
+        "sam-arm-b": {
+          "id": "s04-sam-arm-b",
+          "pivot": [
+            487,
+            173
+          ]
+        },
+        "sam-leg-a": {
+          "id": "s04-sam-leg-a",
+          "pivot": [
+            414,
+            304
+          ]
+        },
+        "sam-leg-b": {
+          "id": "s04-sam-leg-b",
+          "pivot": [
+            460,
+            307
+          ]
+        },
+        "sam-torso": {
+          "id": "s04-sam-torso",
+          "pivot": [
+            433,
+            270
+          ]
+        },
+        "ground": {
+          "id": "s04-ground",
+          "pivot": null
+        },
+        "lin-torso": {
+          "id": "s04-lin-torso",
+          "pivot": [
+            132,
+            304
+          ]
+        },
+        "stage-ground": {
+          "id": "s04-stage-ground",
+          "pivot": null
+        },
+        "lin": {
+          "id": "s04-lin",
+          "pivot": [
+            132,
+            304
+          ]
+        },
+        "sam": {
+          "id": "s04-sam",
+          "pivot": [
+            433,
+            270
+          ]
+        },
+        "accents": {
+          "id": "s04-accents",
+          "pivot": null
+        }
+      },
+      "sha256": "02ae14f77018d682076af38c993587f034fe710c514bb641f8f00d56771db3c1"
+    },
+    {
+      "file": "svg/05-elevator-route.svg",
+      "title": "跟随无台阶路线走向电梯",
+      "scene": 5,
+      "viewBox": [
+        -20,
+        -20,
+        764,
+        591
+      ],
+      "layers": {
+        "phone": {
+          "id": "s05-phone",
+          "pivot": [
+            446,
+            216
+          ]
+        },
+        "effects": {
+          "id": "s05-effects",
+          "pivot": null
+        },
+        "lin-head": {
+          "id": "s05-lin-head",
+          "pivot": [
+            377,
+            213
+          ]
+        },
+        "lin-forearm-a": {
+          "id": "s05-lin-forearm-a",
+          "pivot": [
+            323,
+            287
+          ]
+        },
+        "lin-arm-a": {
+          "id": "s05-lin-arm-a",
+          "pivot": [
+            343,
+            238
+          ]
+        },
+        "lin-forearm-b": {
+          "id": "s05-lin-forearm-b",
+          "pivot": [
+            439,
+            273
+          ]
+        },
+        "lin-arm-b": {
+          "id": "s05-lin-arm-b",
+          "pivot": [
+            402,
+            240
+          ]
+        },
+        "lin-leg-a": {
+          "id": "s05-lin-leg-a",
+          "pivot": [
+            349,
+            344
+          ]
+        },
+        "lin-leg-b": {
+          "id": "s05-lin-leg-b",
+          "pivot": [
+            392,
+            345
+          ]
+        },
+        "elevator-indicators": {
+          "id": "s05-elevator-indicators",
+          "pivot": null
+        },
+        "elevator-buttons": {
+          "id": "s05-elevator-buttons",
+          "pivot": null
+        },
+        "elevator-jamb-left": {
+          "id": "s05-elevator-jamb-left",
+          "pivot": null
+        },
+        "elevator-jamb-right": {
+          "id": "s05-elevator-jamb-right",
+          "pivot": null
+        },
+        "elevator-header": {
+          "id": "s05-elevator-header",
+          "pivot": null
+        },
+        "ground": {
+          "id": "s05-ground",
+          "pivot": null
+        },
+        "lin-torso": {
+          "id": "s05-lin-torso",
+          "pivot": [
+            373,
+            334
+          ]
+        },
+        "stage-ground": {
+          "id": "s05-stage-ground",
+          "pivot": null
+        },
+        "props": {
+          "id": "s05-props",
+          "pivot": null
+        },
+        "lin": {
+          "id": "s05-lin",
+          "pivot": [
+            373,
+            334
+          ]
+        },
+        "accents": {
+          "id": "s05-accents",
+          "pivot": null
+        }
+      },
+      "sha256": "e5be60cac08264e4bad339989c7f8359e92b6ca2b07d02a49dbaf11882a0df4b"
+    },
+    {
+      "file": "svg/06-quiet-room.svg",
+      "title": "在安静室外休息",
+      "scene": 6,
+      "viewBox": [
+        -20,
+        -20,
+        764,
+        591
+      ],
+      "layers": {
+        "quiet-room-door": {
+          "id": "s06-quiet-room-door",
+          "pivot": null
+        },
+        "bag": {
+          "id": "s06-bag",
+          "pivot": [
+            136,
+            382
+          ]
+        },
+        "effects": {
+          "id": "s06-effects",
+          "pivot": null
+        },
+        "lin-head": {
+          "id": "s06-lin-head",
+          "pivot": [
+            263,
+            220
+          ]
+        },
+        "lin-forearm-a": {
+          "id": "s06-lin-forearm-a",
+          "pivot": [
+            208,
+            318
+          ]
+        },
+        "lin-arm-a": {
+          "id": "s06-lin-arm-a",
+          "pivot": [
+            221,
+            250
+          ]
+        },
+        "lin-forearm-b": {
+          "id": "s06-lin-forearm-b",
+          "pivot": [
+            312,
+            318
+          ]
+        },
+        "lin-arm-b": {
+          "id": "s06-lin-arm-b",
+          "pivot": [
+            302,
+            248
+          ]
+        },
+        "lin-leg-a": {
+          "id": "s06-lin-leg-a",
+          "pivot": [
+            230,
+            357
+          ]
+        },
+        "lin-leg-b": {
+          "id": "s06-lin-leg-b",
+          "pivot": [
+            289,
+            358
+          ]
+        },
+        "bench": {
+          "id": "s06-bench",
+          "pivot": [
+            234,
+            413
+          ]
+        },
+        "ground": {
+          "id": "s06-ground",
+          "pivot": null
+        },
+        "lin-torso": {
+          "id": "s06-lin-torso",
+          "pivot": [
+            262,
+            331
+          ]
+        },
+        "stage-ground": {
+          "id": "s06-stage-ground",
+          "pivot": null
+        },
+        "props": {
+          "id": "s06-props",
+          "pivot": null
+        },
+        "lin": {
+          "id": "s06-lin",
+          "pivot": [
+            262,
+            331
+          ]
+        },
+        "accents": {
+          "id": "s06-accents",
+          "pivot": null
+        }
+      },
+      "sha256": "25ae4ddf35607909f7fd7a9650a55686e76243fc78698547fd0400f3c3ad4e38"
+    },
+    {
+      "file": "svg/07-transition-time.svg",
+      "title": "为换场留出时间",
+      "scene": 7,
+      "viewBox": [
+        -20,
+        -20,
+        764,
+        591
+      ],
+      "layers": {
+        "clock": {
+          "id": "s07-clock",
+          "pivot": [
+            176,
+            96
+          ]
+        },
+        "effects": {
+          "id": "s07-effects",
+          "pivot": null
+        },
+        "schedule-slips": {
+          "id": "s07-schedule-slips",
+          "pivot": null
+        },
+        "schedule-emphasis": {
+          "id": "s07-schedule-emphasis",
+          "pivot": null
+        },
+        "laptop": {
+          "id": "s07-laptop",
+          "pivot": [
+            592,
+            300
+          ]
+        },
+        "lin-head": {
+          "id": "s07-lin-head",
+          "pivot": [
+            347,
+            168
+          ]
+        },
+        "lin-forearm-a": {
+          "id": "s07-lin-forearm-a",
+          "pivot": [
+            301,
+            214
+          ]
+        },
+        "lin-arm-a": {
+          "id": "s07-lin-arm-a",
+          "pivot": [
+            328,
+            208
+          ]
+        },
+        "lin-forearm-b": {
+          "id": "s07-lin-forearm-b",
+          "pivot": [
+            401,
+            260
+          ]
+        },
+        "lin-arm-b": {
+          "id": "s07-lin-arm-b",
+          "pivot": [
+            367,
+            187
+          ]
+        },
+        "lin-leg-a": {
+          "id": "s07-lin-leg-a",
+          "pivot": [
+            332,
+            298
+          ]
+        },
+        "lin-leg-b": {
+          "id": "s07-lin-leg-b",
+          "pivot": [
+            365,
+            310
+          ]
+        },
+        "table": {
+          "id": "s07-table",
+          "pivot": null
+        },
+        "ground": {
+          "id": "s07-ground",
+          "pivot": null
+        },
+        "lin-torso": {
+          "id": "s07-lin-torso",
+          "pivot": [
+            344,
+            302
+          ]
+        },
+        "stage-ground": {
+          "id": "s07-stage-ground",
+          "pivot": null
+        },
+        "props": {
+          "id": "s07-props",
+          "pivot": null
+        },
+        "lin": {
+          "id": "s07-lin",
+          "pivot": [
+            344,
+            302
+          ]
+        },
+        "accents": {
+          "id": "s07-accents",
+          "pivot": null
+        }
+      },
+      "sha256": "2f99403d0214fa1b6af6c1e7dfc0fefc327faa233aebcb59dfd347bee7a0e491"
+    },
+    {
+      "file": "svg/08-access-faq.svg",
+      "title": "查看无障碍 FAQ",
+      "scene": 8,
+      "viewBox": [
+        -20,
+        -20,
+        764,
+        591
+      ],
+      "layers": {
+        "status-icons": {
+          "id": "s08-status-icons",
+          "pivot": null
+        },
+        "effects": {
+          "id": "s08-effects",
+          "pivot": null
+        },
+        "phone": {
+          "id": "s08-phone",
+          "pivot": [
+            344,
+            161
+          ]
+        },
+        "lin-head": {
+          "id": "s08-lin-head",
+          "pivot": [
+            282,
+            153
+          ]
+        },
+        "lin-forearm-a": {
+          "id": "s08-lin-forearm-a",
+          "pivot": [
+            244,
+            230
+          ]
+        },
+        "lin-arm-a": {
+          "id": "s08-lin-arm-a",
+          "pivot": [
+            243,
+            177
+          ]
+        },
+        "lin-forearm-b": {
+          "id": "s08-lin-forearm-b",
+          "pivot": [
+            371,
+            207
+          ]
+        },
+        "lin-arm-b": {
+          "id": "s08-lin-arm-b",
+          "pivot": [
+            325,
+            170
+          ]
+        },
+        "lin-leg-a": {
+          "id": "s08-lin-leg-a",
+          "pivot": [
+            279,
+            282
+          ]
+        },
+        "lin-leg-b": {
+          "id": "s08-lin-leg-b",
+          "pivot": [
+            330,
+            283
+          ]
+        },
+        "ground": {
+          "id": "s08-ground",
+          "pivot": null
+        },
+        "lin-torso": {
+          "id": "s08-lin-torso",
+          "pivot": [
+            300,
+            281
+          ]
+        },
+        "stage-ground": {
+          "id": "s08-stage-ground",
+          "pivot": null
+        },
+        "lin": {
+          "id": "s08-lin",
+          "pivot": [
+            300,
+            281
+          ]
+        },
+        "accents": {
+          "id": "s08-accents",
+          "pivot": null
+        }
+      },
+      "sha256": "6e7e423e5e3ec52a7224718c2c8640521dc4f832226faf5d3e9d88e2395b1975"
+    },
+    {
+      "file": "svg/09-display-text.svg",
+      "title": "放大显示文字",
+      "scene": 9,
+      "viewBox": [
+        -20,
+        -20,
+        764,
+        591
+      ],
+      "layers": {
+        "size-icons": {
+          "id": "s09-size-icons",
+          "pivot": null
+        },
+        "effects": {
+          "id": "s09-effects",
+          "pivot": null
+        },
+        "size-emphasis": {
+          "id": "s09-size-emphasis",
+          "pivot": null
+        },
+        "phone": {
+          "id": "s09-phone",
+          "pivot": [
+            434,
+            208
+          ]
+        },
+        "lin-head": {
+          "id": "s09-lin-head",
+          "pivot": [
+            386,
+            159
+          ]
+        },
+        "lin-forearm-a": {
+          "id": "s09-lin-forearm-a",
+          "pivot": [
+            313,
+            251
+          ]
+        },
+        "lin-arm-a": {
+          "id": "s09-lin-arm-a",
+          "pivot": [
+            331,
+            185
+          ]
+        },
+        "lin-forearm-b": {
+          "id": "s09-lin-forearm-b",
+          "pivot": [
+            457,
+            254
+          ]
+        },
+        "lin-arm-b": {
+          "id": "s09-lin-arm-b",
+          "pivot": [
+            431,
+            182
+          ]
+        },
+        "lin-leg-a": {
+          "id": "s09-lin-leg-a",
+          "pivot": [
+            355,
+            318
+          ]
+        },
+        "lin-leg-b": {
+          "id": "s09-lin-leg-b",
+          "pivot": [
+            410,
+            320
+          ]
+        },
+        "ground": {
+          "id": "s09-ground",
+          "pivot": null
+        },
+        "lin-torso": {
+          "id": "s09-lin-torso",
+          "pivot": [
+            382,
+            279
+          ]
+        },
+        "stage-ground": {
+          "id": "s09-stage-ground",
+          "pivot": null
+        },
+        "lin": {
+          "id": "s09-lin",
+          "pivot": [
+            382,
+            279
+          ]
+        },
+        "accents": {
+          "id": "s09-accents",
+          "pivot": null
+        }
+      },
+      "sha256": "d1a31b81943fca4c50ba60fbab3af02a7c644e187f62d36b4b2f0e756ef2e0bc"
+    },
+    {
+      "file": "svg/10-voiceover.svg",
+      "title": "听手机读出场次内容",
+      "scene": 10,
+      "viewBox": [
+        -20,
+        -20,
+        764,
+        591
+      ],
+      "layers": {
+        "voice-waves": {
+          "id": "s10-voice-waves",
+          "pivot": null
+        },
+        "phone": {
+          "id": "s10-phone",
+          "pivot": [
+            224,
+            195
+          ]
+        },
+        "lin-head": {
+          "id": "s10-lin-head",
+          "pivot": [
+            323,
+            163
+          ]
+        },
+        "lin-forearm-a": {
+          "id": "s10-lin-forearm-a",
+          "pivot": [
+            315,
+            270
+          ]
+        },
+        "lin-arm-a": {
+          "id": "s10-lin-arm-a",
+          "pivot": [
+            335,
+            201
+          ]
+        },
+        "lin-forearm-b": {
+          "id": "s10-lin-forearm-b",
+          "pivot": [
+            288,
+            254
+          ]
+        },
+        "lin-arm-b": {
+          "id": "s10-lin-arm-b",
+          "pivot": [
+            312,
+            203
+          ]
+        },
+        "lin-leg-a": {
+          "id": "s10-lin-leg-a",
+          "pivot": [
+            291,
+            314
+          ]
+        },
+        "lin-leg-b": {
+          "id": "s10-lin-leg-b",
+          "pivot": [
+            365,
+            320
+          ]
+        },
+        "stool": {
+          "id": "s10-stool",
+          "pivot": [
+            350,
+            365
+          ]
+        },
+        "ground": {
+          "id": "s10-ground",
+          "pivot": null
+        },
+        "lin-torso": {
+          "id": "s10-lin-torso",
+          "pivot": [
+            354,
+            287
+          ]
+        },
+        "stage-ground": {
+          "id": "s10-stage-ground",
+          "pivot": null
+        },
+        "props": {
+          "id": "s10-props",
+          "pivot": null
+        },
+        "lin": {
+          "id": "s10-lin",
+          "pivot": [
+            354,
+            287
+          ]
+        },
+        "accents": {
+          "id": "s10-accents",
+          "pivot": null
+        }
+      },
+      "sha256": "983a0e79598be8f2b5758e40b0b9ad95eba02f06db5217bdce1fa792b47e20dc"
+    },
+    {
+      "file": "svg/11-keyboard.svg",
+      "title": "用键盘浏览页面",
+      "scene": 11,
+      "viewBox": [
+        -20,
+        -20,
+        764,
+        591
+      ],
+      "layers": {
+        "keyboard-emphasis": {
+          "id": "s11-keyboard-emphasis",
+          "pivot": null
+        },
+        "keyboard-emphasis-b": {
+          "id": "s11-keyboard-emphasis-b",
+          "pivot": null
+        },
+        "lin-head": {
+          "id": "s11-lin-head",
+          "pivot": [
+            394,
+            170
+          ]
+        },
+        "lin-forearm-a": {
+          "id": "s11-lin-forearm-a",
+          "pivot": [
+            320,
+            288
+          ]
+        },
+        "lin-arm-a": {
+          "id": "s11-lin-arm-a",
+          "pivot": [
+            360,
+            198
+          ]
+        },
+        "lin-forearm-b": {
+          "id": "s11-lin-forearm-b",
+          "pivot": [
+            473,
+            286
+          ]
+        },
+        "lin-arm-b": {
+          "id": "s11-lin-arm-b",
+          "pivot": [
+            437,
+            199
+          ]
+        },
+        "chair": {
+          "id": "s11-chair",
+          "pivot": [
+            392,
+            336
+          ]
+        },
+        "lin-leg-a": {
+          "id": "s11-lin-leg-a",
+          "pivot": [
+            362,
+            349
+          ]
+        },
+        "lin-leg-b": {
+          "id": "s11-lin-leg-b",
+          "pivot": [
+            433,
+            350
+          ]
+        },
+        "laptop": {
+          "id": "s11-laptop",
+          "pivot": [
+            397,
+            278
+          ]
+        },
+        "desk": {
+          "id": "s11-desk",
+          "pivot": null
+        },
+        "desk-right": {
+          "id": "s11-desk-right",
+          "pivot": null
+        },
+        "ground": {
+          "id": "s11-ground",
+          "pivot": null
+        },
+        "lin-torso": {
+          "id": "s11-lin-torso",
+          "pivot": [
+            398,
+            307
+          ]
+        },
+        "stage-ground": {
+          "id": "s11-stage-ground",
+          "pivot": null
+        },
+        "props": {
+          "id": "s11-props",
+          "pivot": null
+        },
+        "lin": {
+          "id": "s11-lin",
+          "pivot": [
+            398,
+            307
+          ]
+        },
+        "foreground": {
+          "id": "s11-foreground",
+          "pivot": null
+        },
+        "accents": {
+          "id": "s11-accents",
+          "pivot": null
+        }
+      },
+      "sha256": "c68c92c06d5f4751cec6d0e7e74433f2b81755d1c2e431b04d5a43e6752fb936"
+    },
+    {
+      "file": "svg/12-language-rtl.svg",
+      "title": "切换从右到左的阅读方向",
+      "scene": 12,
+      "viewBox": [
+        -20,
+        -20,
+        764,
+        591
+      ],
+      "layers": {
+        "rtl-icon": {
+          "id": "s12-rtl-icon",
+          "pivot": null
+        },
+        "effects": {
+          "id": "s12-effects",
+          "pivot": null
+        },
+        "rtl-emphasis": {
+          "id": "s12-rtl-emphasis",
+          "pivot": null
+        },
+        "phone": {
+          "id": "s12-phone",
+          "pivot": [
+            233,
+            190
+          ]
+        },
+        "lin-head": {
+          "id": "s12-lin-head",
+          "pivot": [
+            230,
+            146
+          ]
+        },
+        "lin-forearm-a": {
+          "id": "s12-lin-forearm-a",
+          "pivot": [
+            176,
+            240
+          ]
+        },
+        "lin-arm-a": {
+          "id": "s12-lin-arm-a",
+          "pivot": [
+            194,
+            171
+          ]
+        },
+        "lin-forearm-b": {
+          "id": "s12-lin-forearm-b",
+          "pivot": [
+            319,
+            211
+          ]
+        },
+        "lin-arm-b": {
+          "id": "s12-lin-arm-b",
+          "pivot": [
+            271,
+            174
+          ]
+        },
+        "lin-leg-a": {
+          "id": "s12-lin-leg-a",
+          "pivot": [
+            228,
+            289
+          ]
+        },
+        "lin-leg-b": {
+          "id": "s12-lin-leg-b",
+          "pivot": [
+            280,
+            292
+          ]
+        },
+        "ground": {
+          "id": "s12-ground",
+          "pivot": null
+        },
+        "lin-torso": {
+          "id": "s12-lin-torso",
+          "pivot": [
+            257,
+            269
+          ]
+        },
+        "stage-ground": {
+          "id": "s12-stage-ground",
+          "pivot": null
+        },
+        "lin": {
+          "id": "s12-lin",
+          "pivot": [
+            257,
+            269
+          ]
+        },
+        "accents": {
+          "id": "s12-accents",
+          "pivot": null
+        }
+      },
+      "sha256": "70cbfcd670d8ee743b19e087e226575800d071d87d4f7ce30dc45ae1f8b72e98"
+    },
+    {
+      "file": "svg/13-captioned-talk.svg",
+      "title": "听讲座并看字幕",
+      "scene": 13,
+      "viewBox": [
+        -20,
+        -20,
+        764,
+        591
+      ],
+      "layers": {
+        "effects": {
+          "id": "s13-effects",
+          "pivot": null
+        },
+        "lin-head": {
+          "id": "s13-lin-head",
+          "pivot": [
+            375,
+            224
+          ]
+        },
+        "projection": {
+          "id": "s13-projection",
+          "pivot": null
+        },
+        "notebook": {
+          "id": "s13-notebook",
+          "pivot": [
+            470,
+            322
+          ]
+        },
+        "lin-forearm-a": {
+          "id": "s13-lin-forearm-a",
+          "pivot": [
+            304,
+            318
+          ]
+        },
+        "lin-arm-a": {
+          "id": "s13-lin-arm-a",
+          "pivot": [
+            332,
+            247
+          ]
+        },
+        "lin-forearm-b": {
+          "id": "s13-lin-forearm-b",
+          "pivot": [
+            439,
+            320
+          ]
+        },
+        "lin-arm-b": {
+          "id": "s13-lin-arm-b",
+          "pivot": [
+            415,
+            247
+          ]
+        },
+        "chair": {
+          "id": "s13-chair",
+          "pivot": [
+            369,
+            378
+          ]
+        },
+        "lin-leg-a": {
+          "id": "s13-lin-leg-a",
+          "pivot": [
+            343,
+            356
+          ]
+        },
+        "lin-leg-b": {
+          "id": "s13-lin-leg-b",
+          "pivot": [
+            440,
+            351
+          ]
+        },
+        "ground": {
+          "id": "s13-ground",
+          "pivot": null
+        },
+        "lin-torso": {
+          "id": "s13-lin-torso",
+          "pivot": [
+            374,
+            336
+          ]
+        },
+        "stage-ground": {
+          "id": "s13-stage-ground",
+          "pivot": null
+        },
+        "props": {
+          "id": "s13-props",
+          "pivot": null
+        },
+        "lin": {
+          "id": "s13-lin",
+          "pivot": [
+            374,
+            336
+          ]
+        },
+        "foreground": {
+          "id": "s13-foreground",
+          "pivot": null
+        },
+        "accents": {
+          "id": "s13-accents",
+          "pivot": null
+        }
+      },
+      "sha256": "f12ef4aef3460df2104e0fd4ae9fd28c0bb5453f77f4674f3da4fd17eebb29bd"
+    },
+    {
+      "file": "svg/14-save-researcher.svg",
+      "title": "收藏 People 推荐的作者",
+      "scene": 14,
+      "viewBox": [
+        -20,
+        -20,
+        764,
+        591
+      ],
+      "layers": {
+        "effects": {
+          "id": "s14-effects",
+          "pivot": null
+        },
+        "bookmark-emphasis": {
+          "id": "s14-bookmark-emphasis",
+          "pivot": null
+        },
+        "phone": {
+          "id": "s14-phone",
+          "pivot": [
+            348,
+            201
+          ]
+        },
+        "lin-head": {
+          "id": "s14-lin-head",
+          "pivot": [
+            300,
+            158
+          ]
+        },
+        "lin-forearm-a": {
+          "id": "s14-lin-forearm-a",
+          "pivot": [
+            227,
+            252
+          ]
+        },
+        "lin-arm-a": {
+          "id": "s14-lin-arm-a",
+          "pivot": [
+            251,
+            182
+          ]
+        },
+        "lin-forearm-b": {
+          "id": "s14-lin-forearm-b",
+          "pivot": [
+            350,
+            263
+          ]
+        },
+        "lin-arm-b": {
+          "id": "s14-lin-arm-b",
+          "pivot": [
+            331,
+            179
+          ]
+        },
+        "lin-leg-a": {
+          "id": "s14-lin-leg-a",
+          "pivot": [
+            264,
+            309
+          ]
+        },
+        "lin-leg-b": {
+          "id": "s14-lin-leg-b",
+          "pivot": [
+            321,
+            306
+          ]
+        },
+        "ground": {
+          "id": "s14-ground",
+          "pivot": null
+        },
+        "lin-torso": {
+          "id": "s14-lin-torso",
+          "pivot": [
+            295,
+            282
+          ]
+        },
+        "stage-ground": {
+          "id": "s14-stage-ground",
+          "pivot": null
+        },
+        "lin": {
+          "id": "s14-lin",
+          "pivot": [
+            295,
+            282
+          ]
+        },
+        "accents": {
+          "id": "s14-accents",
+          "pivot": null
+        }
+      },
+      "sha256": "56f130d42a5c770a15ec54915acd643fccd1313829b4a1fa498e279a4dc613f4"
+    },
+    {
+      "file": "svg/15-ask-chi.svg",
+      "title": "向 Ask CHI 提问",
+      "scene": 15,
+      "viewBox": [
+        -20,
+        -20,
+        764,
+        591
+      ],
+      "layers": {
+        "question-bubble": {
+          "id": "s15-question-bubble",
+          "pivot": null
+        },
+        "source-link-bubble": {
+          "id": "s15-source-link-bubble",
+          "pivot": null
+        },
+        "effects": {
+          "id": "s15-effects",
+          "pivot": null
+        },
+        "phone": {
+          "id": "s15-phone",
+          "pivot": [
+            261,
+            206
+          ]
+        },
+        "lin-head": {
+          "id": "s15-lin-head",
+          "pivot": [
+            375,
+            201
+          ]
+        },
+        "lin-forearm-b": {
+          "id": "s15-lin-forearm-b",
+          "pivot": [
+            342,
+            295
+          ]
+        },
+        "lin-arm-b": {
+          "id": "s15-lin-arm-b",
+          "pivot": [
+            396,
+            220
+          ]
+        },
+        "lin-forearm-a": {
+          "id": "s15-lin-forearm-a",
+          "pivot": [
+            317,
+            284
+          ]
+        },
+        "lin-arm-a": {
+          "id": "s15-lin-arm-a",
+          "pivot": [
+            348,
+            249
+          ]
+        },
+        "lin-leg-a": {
+          "id": "s15-lin-leg-a",
+          "pivot": [
+            352,
+            330
+          ]
+        },
+        "lin-leg-b": {
+          "id": "s15-lin-leg-b",
+          "pivot": [
+            449,
+            337
+          ]
+        },
+        "stool": {
+          "id": "s15-stool",
+          "pivot": [
+            461,
+            388
+          ]
+        },
+        "ground": {
+          "id": "s15-ground",
+          "pivot": null
+        },
+        "lin-torso": {
+          "id": "s15-lin-torso",
+          "pivot": [
+            412,
+            316
+          ]
+        },
+        "stage-ground": {
+          "id": "s15-stage-ground",
+          "pivot": null
+        },
+        "props": {
+          "id": "s15-props",
+          "pivot": null
+        },
+        "lin": {
+          "id": "s15-lin",
+          "pivot": [
+            412,
+            316
+          ]
+        },
+        "accents": {
+          "id": "s15-accents",
+          "pivot": null
+        }
+      },
+      "sha256": "5b673d9e378ed1db3e1ab1a514cfd761b2dbc2b065a75116a95e5393f3a5a580"
+    },
+    {
+      "file": "svg/16-greet-attendee.svg",
+      "title": "向参会者挥手打招呼",
+      "scene": 16,
+      "viewBox": [
+        -20,
+        -20,
+        764,
+        591
+      ],
+      "layers": {
+        "effects": {
+          "id": "s16-effects",
+          "pivot": null
+        },
+        "lin-head": {
+          "id": "s16-lin-head",
+          "pivot": [
+            144,
+            153
+          ]
+        },
+        "lin-forearm-a": {
+          "id": "s16-lin-forearm-a",
+          "pivot": [
+            65,
+            231
+          ]
+        },
+        "lin-arm-a": {
+          "id": "s16-lin-arm-a",
+          "pivot": [
+            103,
+            173
+          ]
+        },
+        "lin-forearm-b": {
+          "id": "s16-lin-forearm-b",
+          "pivot": [
+            215,
+            211
+          ]
+        },
+        "lin-arm-b": {
+          "id": "s16-lin-arm-b",
+          "pivot": [
+            174,
+            168
+          ]
+        },
+        "lin-leg-a": {
+          "id": "s16-lin-leg-a",
+          "pivot": [
+            104,
+            292
+          ]
+        },
+        "lin-leg-b": {
+          "id": "s16-lin-leg-b",
+          "pivot": [
+            151,
+            290
+          ]
+        },
+        "guest-head": {
+          "id": "s16-guest-head",
+          "pivot": [
+            451,
+            114
+          ]
+        },
+        "guest-bag": {
+          "id": "s16-guest-bag",
+          "pivot": [
+            431,
+            134
+          ]
+        },
+        "guest-forearm-a": {
+          "id": "s16-guest-forearm-a",
+          "pivot": [
+            361,
+            193
+          ]
+        },
+        "guest-arm-a": {
+          "id": "s16-guest-arm-a",
+          "pivot": [
+            417,
+            143
+          ]
+        },
+        "guest-arm-b": {
+          "id": "s16-guest-arm-b",
+          "pivot": [
+            510,
+            145
+          ]
+        },
+        "guest-leg-a": {
+          "id": "s16-guest-leg-a",
+          "pivot": [
+            411,
+            316
+          ]
+        },
+        "guest-leg-b": {
+          "id": "s16-guest-leg-b",
+          "pivot": [
+            477,
+            319
+          ]
+        },
+        "guest-torso": {
+          "id": "s16-guest-torso",
+          "pivot": [
+            457,
+            265
+          ]
+        },
+        "ground": {
+          "id": "s16-ground",
+          "pivot": null
+        },
+        "lin-torso": {
+          "id": "s16-lin-torso",
+          "pivot": [
+            124,
+            272
+          ]
+        },
+        "stage-ground": {
+          "id": "s16-stage-ground",
+          "pivot": null
+        },
+        "lin": {
+          "id": "s16-lin",
+          "pivot": [
+            124,
+            272
+          ]
+        },
+        "guest": {
+          "id": "s16-guest",
+          "pivot": [
+            457,
+            265
+          ]
+        },
+        "accents": {
+          "id": "s16-accents",
+          "pivot": null
+        }
+      },
+      "sha256": "20d0242453e7dca2621905d9d3461196da87485f1c4dc02b9e9e300dffb7cf80"
+    }
+  ]
+}

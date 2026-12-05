@@ -1,0 +1,37 @@
+{
+ "clip": "myMoveNone",
+ "device": "mobile",
+ "fps": 30,
+ "width": 1170,
+ "height": 2532,
+ "css": {
+  "width": 390,
+  "height": 844
+ },
+ "duration": 6.363,
+ "duration_frames": 191,
+ "start_url": "my/",
+ "events": [
+  {
+   "t": 0.834,
+   "type": "scroll",
+   "from": 0,
+   "to": 424,
+   "t1": 2.454
+  },
+  {
+   "t": 2.454,
+   "type": "mark",
+   "label": "moveText",
+   "rects": [
+    {
+     "x": 16,
+     "y": 308,
+     "w": 358,
+     "h": 34
+    }
+   ]
+  }
+ ],
+ "error": null
+}

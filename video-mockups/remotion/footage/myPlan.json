@@ -1,0 +1,23 @@
+{
+ "clip": "myPlan",
+ "fps": 30,
+ "width": 1170,
+ "height": 2532,
+ "css": {
+  "width": 390,
+  "height": 844
+ },
+ "duration": 7.018,
+ "duration_frames": 211,
+ "start_url": "my/",
+ "events": [
+  {
+   "t": 2.005,
+   "type": "scroll",
+   "from": 0,
+   "to": 400,
+   "t1": 4.613
+  }
+ ],
+ "error": null
+}
